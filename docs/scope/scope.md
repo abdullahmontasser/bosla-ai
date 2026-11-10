@@ -9,26 +9,31 @@ _These are recommendations to keep your build orderly, not requirements. Skip an
 
 ## At a glance
 
-| #   | Feature                                    | Phase      | Status      |
-| --- | ------------------------------------------ | ---------- | ----------- |
-| 1   | Stack & architecture                       | Foundation | done        |
-| 2   | Coding standards & tooling                 | Foundation | done        |
-| 3   | Data model                                 | Foundation | done        |
-| 4   | Design system & bilingual UI foundation    | Foundation | done        |
-| 5   | AI provider configuration (BYOK)           | Foundation | done        |
-| 6   | Core resume tailoring thread               | Slice 1    | done        |
-| 7   | Resume parsing and ingestion               | Slice 2    | done        |
-| 8   | ATS resume engine and PDF export           | Slice 3    | done        |
-| 9   | Career outreach and interview prep         | Slice 4    | done        |
-| 10  | Job application kanban tracker             | Slice 5    | done        |
-| 11  | Public showcase and landing page           | Slice 6    | done        |
-| 12  | Account access and session controls        | Slice 7    | done        |
-| 13  | Workspace shell and navigation             | Slice 7    | done        |
-| 14  | Landing refinement and palette unification | Slice 7    | done        |
-| 15  | Candidate profile and photo management     | Slice 8    | done        |
-| 16  | Base resume health audit and improvements  | Slice 8    | done        |
-| 17  | Streamlined tailor studio and outreach     | Slice 8    | done        |
-| 18  | Dedicated career prep and STAR hub         | Slice 8    | in-progress |
+| #   | Feature                                       | Phase      | Status      |
+| --- | --------------------------------------------- | ---------- | ----------- |
+| 1   | Stack & architecture                          | Foundation | done        |
+| 2   | Coding standards & tooling                    | Foundation | done        |
+| 3   | Data model                                    | Foundation | done        |
+| 4   | Design system & bilingual UI foundation       | Foundation | done        |
+| 5   | AI provider configuration (BYOK)              | Foundation | done        |
+| 6   | Core resume tailoring thread                  | Slice 1    | done        |
+| 7   | Resume parsing and ingestion                  | Slice 2    | done        |
+| 8   | ATS resume engine and PDF export              | Slice 3    | done        |
+| 9   | Career outreach and interview prep            | Slice 4    | done        |
+| 10  | Job application kanban tracker                | Slice 5    | done        |
+| 11  | Public showcase and landing page              | Slice 6    | done        |
+| 12  | Account access and session controls           | Slice 7    | done        |
+| 13  | Workspace shell and navigation                | Slice 7    | done        |
+| 14  | Landing refinement and palette unification    | Slice 7    | done        |
+| 15  | Candidate profile and photo management        | Slice 8    | done        |
+| 16  | Base resume health audit and improvements     | Slice 8    | done        |
+| 17  | Streamlined tailor studio and outreach        | Slice 8    | done        |
+| 18  | Dedicated career prep and STAR hub            | Slice 8    | in-progress |
+| 19  | 3 tier tokens and editorial layout primitives | Slice 9    | done        |
+| 20  | Agentic UI foundation and tool calling        | Slice 9    | planned     |
+| 21  | Tailor studio monolith deconstruction         | Slice 9    | planned     |
+| 22  | Candidate profile and ingestion clean code    | Slice 9    | planned     |
+| 23  | Design system showcase and visual QA          | Slice 9    | planned     |
 
 ## Foundations
 
@@ -314,6 +319,53 @@ A dedicated focus page at /career-prep with a job selector over every tailored j
   - [ ] Vitest suites for normalizer, selector, generation merge, stale save, copy, and print, with build clean (all ACs)
 - [ ] Verify it: `/check verify dedicated career prep and STAR hub`
 - [ ] Test it: `/test dedicated career prep and STAR hub`
+
+## Slice 9: UI clean code architecture and 3 tier design system
+
+### 19. 3 tier tokens and editorial layout primitives · done
+
+spec [0017](../specs/0017-three-tier-tokens-and-editorial-primitives/index.md)
+Establish the 3 tier token system in globals.css (primitive palette, semantic surfaces, compound components) and build core editorial primitives (SplitWorkbench, Surface, WorkbenchSection) with Radix headless primitives.
+**Done when:** raw hex values are eliminated in favor of semantic tokens, 1px hairline dividers replace nested card borders, and layout primitives mirror symmetrically between RTL and LTR.
+
+- [x] Design it (spec): `/architect 3 tier tokens and editorial layout primitives`
+- [x] Build it: `/develop 3 tier tokens and editorial layout primitives`
+  - [x] Three tier token system in globals.css wired into Tailwind v4 @theme inline (AC-1)
+  - [x] Surface compound primitive with 4 elevation variants, hairline borders, and asChild slot (AC-2, AC-5)
+  - [x] WorkbenchSection compound container with 1px hairlines and auto generated ARIA IDs (AC-4, AC-5)
+  - [x] SplitWorkbench dual pane primitive with separate desktop/mobile states, CSS responsive render, and RTL drawer keyframes (AC-3, AC-5)
+  - [x] Vitest unit test suites for Surface, WorkbenchSection, and SplitWorkbench with RTL mirroring (AC-6)
+        code in src/components/ui/{surface,workbench-section,split-workbench}.tsx, src/app/globals.css
+- [x] Verify it: `/check verify 3 tier tokens and editorial layout primitives`
+- [ ] Test it: `/test 3 tier tokens and editorial layout primitives`
+
+### 20. Agentic UI foundation and tool calling · needs a decision
+
+Build the 4 AI agent UI primitives (AgentCopilotDrawer, AgentToolStepBadge, HitlApprovalBanner, MemoryFactPill) wired to the Vercel AI SDK tool calling protocol with optimistic approvals.
+**Done when:** the copilot drawer slides out cleanly in LTR and RTL, tool calling step progress renders live, and human in the loop approval cards handle accept and reject actions with optimistic updates.
+
+- [ ] Design it (spec): `/architect agentic UI foundation and tool calling`
+
+### 21. Tailor studio monolith deconstruction · needs a decision
+
+Deconstruct the 4181 line AdaptiveStudioWizard monolith into focused custom hooks (useTailorStream, useTailorHistory, useTailorSteps, useTailorPdfConfig) and compound presentational leaves adhering to the 120 line single responsibility rule.
+**Done when:** AdaptiveStudioWizard is replaced by modular sub components under 120 lines, streaming and PDF generation retain full parity, and all tailor test suites pass clean.
+
+- [ ] Design it (spec): `/architect tailor studio monolith deconstruction`
+
+### 22. Candidate profile and ingestion clean code · needs a decision
+
+Refactor the 1720 line ImportResumeModal and 951 line ExperienceCard into domain hooks (useResumeImport, useExperienceForm) and clean leaf cards on the editorial hairline grid.
+**Done when:** resume parsing and experience editing operate without nested card soup, modal state is decoupled into custom hooks, and zero physical direction classes remain.
+
+- [ ] Design it (spec): `/architect candidate profile and ingestion clean code`
+
+### 23. Design system showcase and visual QA · needs a decision
+
+Update the living design system workbench at /design-system to showcase the 3 tier tokens, layout primitives, and agentic UI components, backed by automated Vitest component suites and visual QA checks.
+**Done when:** /design-system renders interactive specimens for all tokens, compound primitives, and agent states across both Arabic and English with zero TypeScript errors and passing test suites.
+
+- [ ] Design it (spec): `/architect design system showcase and visual QA`
 
 ## Deferred
 

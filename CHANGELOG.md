@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Three tier token architecture in `src/app/globals.css` establishing Tier 1 primitives, Tier 2 semantic surfaces and text tokens (`--surface-canvas`, `--surface-panel`, `--surface-elevated`, `--surface-sunken`, `--border-hairline`), and Tier 3 workbench dimensions registered in Tailwind CSS v4 `@theme inline` (see spec 0017).
+- `Surface` compound primitive in `src/components/ui/surface.tsx` with four elevation variants, hairline borders, and Radix `Slot` delegation (see spec 0017).
+- `WorkbenchSection` compound editorial container in `src/components/ui/workbench-section.tsx` with 1px hairline dividers, sticky headers, logical end-aligned actions, and automatic ARIA label linking (see spec 0017).
+- `SplitWorkbench` responsive dual pane layout primitive in `src/components/ui/split-workbench.tsx` with independent desktop/mobile states, zero SSR hydration mismatch, logical placement, and direction-aware mobile Sheet drawer keyframes for Arabic RTL mirroring (see spec 0017).
+- Unit test suites in `src/components/ui/surface.test.tsx`, `workbench-section.test.tsx`, and `split-workbench.test.tsx` verifying accessibility roles, keyboard interactions, ARIA attributes, and RTL mirroring (see spec 0017).
+
 - Streamlined resume tailoring studio at `/[lang]/tailor` decoupled from inline profile editing with candidate headline badge and email verification status chip (see spec 0015).
 - Friendly missing profile alert banner with direct CTA to `/profile` and disabled tailoring generation when no master candidate profile exists (see spec 0015).
 - Composite index migration on `TailoredResume` for `[userId, language, createdAt(sort: Desc)]` and query optimization eliminating unused interview prep payload from initial data (see spec 0015).

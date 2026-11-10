@@ -3,6 +3,36 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
+  /* Tier 1: Primitives (Bosla warm gallery paper, ink, and deep forest green) */
+  --primitive-paper-canvas: #f3f1ea;
+  --primitive-paper-panel: #fbfaf5;
+  --primitive-paper-elevated: #fffdf8;
+  --primitive-paper-sunken: #eae7de;
+  --primitive-ink-primary: #0c130f;
+  --primitive-ink-secondary: #4c5851;
+  --primitive-ink-muted: #66716a;
+  --primitive-forest-accent: #0a6b4b;
+  --primitive-forest-foreground: #f7fbf8;
+  --primitive-border-hairline: rgba(12, 19, 15, 0.12);
+  --primitive-border-subtle: rgba(12, 19, 15, 0.06);
+
+  /* Tier 2: Semantic Tokens (Light mode) */
+  --surface-canvas: var(--primitive-paper-canvas);
+  --surface-panel: var(--primitive-paper-panel);
+  --surface-elevated: var(--primitive-paper-elevated);
+  --surface-sunken: var(--primitive-paper-sunken);
+  --border-hairline: var(--primitive-border-hairline);
+  --border-subtle: var(--primitive-border-subtle);
+  --text-primary: var(--primitive-ink-primary);
+  --text-secondary: var(--primitive-ink-secondary);
+  --text-muted: var(--primitive-ink-muted);
+  --text-accent: var(--primitive-forest-accent);
+
+  /* Tier 3: Component Scoped Tokens */
+  --workbench-sidebar-width: 20rem;
+  --workbench-header-height: 3.5rem;
+  --workbench-backdrop: rgba(12, 19, 15, 0.4);
+
   /* Warm gallery paper and deep green, the Bosla identity across every surface. */
   --background: #f3f1ea;
   --foreground: #0c130f;
@@ -47,6 +77,34 @@
 }
 
 .dark {
+  /* Tier 1: Primitives (Noir, charcoal, and mint signal) */
+  --primitive-noir-canvas: #070908;
+  --primitive-noir-panel: #0b0f0d;
+  --primitive-noir-elevated: #0d1210;
+  --primitive-noir-sunken: #0f1411;
+  --primitive-noir-ink-primary: #f3f5f1;
+  --primitive-noir-ink-secondary: #98a39c;
+  --primitive-noir-ink-muted: #87928b;
+  --primitive-mint-accent: #45d99a;
+  --primitive-mint-foreground: #05110b;
+  --primitive-noir-border-hairline: rgba(235, 245, 238, 0.09);
+  --primitive-noir-border-subtle: rgba(235, 245, 238, 0.05);
+
+  /* Tier 2: Semantic Tokens (Dark mode) */
+  --surface-canvas: var(--primitive-noir-canvas);
+  --surface-panel: var(--primitive-noir-panel);
+  --surface-elevated: var(--primitive-noir-elevated);
+  --surface-sunken: var(--primitive-noir-sunken);
+  --border-hairline: var(--primitive-noir-border-hairline);
+  --border-subtle: var(--primitive-noir-border-subtle);
+  --text-primary: var(--primitive-noir-ink-primary);
+  --text-secondary: var(--primitive-noir-ink-secondary);
+  --text-muted: var(--primitive-noir-ink-muted);
+  --text-accent: var(--primitive-mint-accent);
+
+  /* Tier 3: Component Scoped Tokens */
+  --workbench-backdrop: rgba(0, 0, 0, 0.6);
+
   --background: #070908;
   --foreground: #f3f5f1;
   --card: #0b0f0d;
@@ -89,6 +147,18 @@
 }
 
 @theme inline {
+  --color-surface-canvas: var(--surface-canvas);
+  --color-surface-panel: var(--surface-panel);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-border-hairline: var(--border-hairline);
+  --color-border-subtle: var(--border-subtle);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-text-accent: var(--text-accent);
+  --spacing-workbench-sidebar: var(--workbench-sidebar-width);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -232,4 +302,45 @@ body {
   .landing-shell *::after {
     scroll-behavior: auto !important;
   }
+}
+
+/* Direction aware slide animations for SplitWorkbench mobile drawer */
+[data-slot='workbench-drawer'] {
+  --slide-from-x: -100%;
+}
+
+[dir='rtl'] [data-slot='workbench-drawer'][data-side='start'],
+[dir='ltr'] [data-slot='workbench-drawer'][data-side='end'] {
+  --slide-from-x: 100%;
+}
+
+[dir='rtl'] [data-slot='workbench-drawer'][data-side='end'],
+[dir='ltr'] [data-slot='workbench-drawer'][data-side='start'] {
+  --slide-from-x: -100%;
+}
+
+@keyframes workbench-drawer-in {
+  from {
+    transform: translateX(var(--slide-from-x));
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes workbench-drawer-out {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(var(--slide-from-x));
+  }
+}
+
+.animate-workbench-drawer-in {
+  animation: workbench-drawer-in 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-workbench-drawer-out {
+  animation: workbench-drawer-out 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }

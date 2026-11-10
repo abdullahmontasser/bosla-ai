@@ -21,6 +21,9 @@ Foundational UI components, layout primitives, and theme controls for Bosla AI.
 - `src/components/ui/language-switcher.tsx`: Locale selector dropdown preserving search queries and hash fragments.
 - `src/components/ui/theme-switcher.tsx`: Dark, light, and system theme selector with zero unstyled flash.
 - `src/components/ui/rtl-icon.tsx`: SVG wrapper applying `rtl:rotate-180` to directional icons.
+- `src/components/ui/surface.tsx`: Surface elevation compound primitive (canvas, panel, elevated, sunken) with hairline borders and Radix Slot delegation.
+- `src/components/ui/workbench-section.tsx`: Editorial workbench container (Root, Header, Title, Actions, Content) with 1px hairlines and linked ARIA IDs.
+- `src/components/ui/split-workbench.tsx`: Dual pane layout primitive (Root, Sidebar, Main, Toggle) with independent desktop and mobile states, responsive CSS rendering, and RTL drawer keyframes.
 - `src/components/ats/`: ATS match score card, category subscores, skills gap badges, Google XYZ bullet list, and PDF export button.
 - `src/components/outreach/`: Cold outreach message cards, connection note editor with character counters, and one click copy.
 - `src/components/interview-prep/`: STAR response cards and interviewer questions list, the editing surfaces of the dedicated career prep hub.
@@ -52,6 +55,7 @@ Foundational UI components, layout primitives, and theme controls for Bosla AI.
 - [0013. Candidate profile and photo management](../../docs/specs/0013-candidate-profile-and-photo-management/index.md)
 - [0014. Base resume health audit and improvement](../../docs/specs/0014-base-resume-health-audit/index.md)
 - [0015. Streamlined tailor studio and outreach](../../docs/specs/0015-streamlined-tailor-studio-and-outreach/index.md)
+- [0017. Three tier tokens and editorial layout primitives](../../docs/specs/0017-three-tier-tokens-and-editorial-primitives/index.md)
 
 ## Quality Assurance & Visual QA
 
