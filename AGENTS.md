@@ -47,9 +47,13 @@ Stored in `docs/specs/`. Format: `docs/specs/NNNN-title/index.md`.
 
 - Always import and use the Prisma client singleton from `src/lib/prisma`, never create a direct instance with `new PrismaClient()`
 - Next.js App Router: prefer Server Components by default, use `'use client'` only when browser interaction or state is needed
-- Bilingual first: design layout primitives with support for right to left Arabic and left to right English
-- Design system: build all UI to `design.md` (art direction and the maximalist product bar); token values live in CSS.
-- Tests: write unit tests using Vitest, placed beside implementation files with `.test.ts` extension
+- Bilingual first: design layout primitives with support for right to left Arabic and left to right English using CSS logical properties (`ms-*`, `me-*`, `ps-*`, `pe-*`, `start-*`, `end-*`, `text-start`). Never write physical `ml-`, `mr-`, `pl-`, `pr-`, `left-`, or `right-`
+- Design system: build all UI to `design.md` adhering strictly to the 3-Tier Design System Tokens (Tier 1: Primitives, Tier 2: Semantics, Tier 3: Components & CVA variants in globals.css)
+- 120-line UI rule: any `.tsx` file exceeding 120 lines must be decomposed into a Layout Shell, a Presentational Leaf, or a dedicated Custom Hook
+- Logic separation: isolate data fetching, stream parsing, and business logic into dedicated Custom Hooks (`src/hooks/` or `src/features/*/hooks/`); keep JSX purely presentational
+- Zero nested card soup: never nest `<Card>` inside `<Card>`; use 1px editorial hairline dividers (`border-border-hairline` / `divide-border-hairline`) and compound primitives (`SplitWorkbench`, `Surface`)
+- Compound component pattern: model complex components with Radix-like compound primitives (`Root`, `Header`, `Title`, `Body`, `Footer`) rather than bulky multi-prop APIs
+- Tests: write unit tests using Vitest, placed beside implementation files with `.test.ts` / `.test.tsx` extension
 
 ## Agent skills
 

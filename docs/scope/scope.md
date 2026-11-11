@@ -30,7 +30,7 @@ _These are recommendations to keep your build orderly, not requirements. Skip an
 | 17  | Streamlined tailor studio and outreach        | Slice 8    | done        |
 | 18  | Dedicated career prep and STAR hub            | Slice 8    | in-progress |
 | 19  | 3 tier tokens and editorial layout primitives | Slice 9    | done        |
-| 20  | Agentic UI foundation and tool calling        | Slice 9    | planned     |
+| 20  | Agentic UI foundation and tool calling        | Slice 9    | in-progress |
 | 21  | Tailor studio monolith deconstruction         | Slice 9    | planned     |
 | 22  | Candidate profile and ingestion clean code    | Slice 9    | planned     |
 | 23  | Design system showcase and visual QA          | Slice 9    | planned     |
@@ -339,12 +339,22 @@ Establish the 3 tier token system in globals.css (primitive palette, semantic su
 - [x] Verify it: `/check verify 3 tier tokens and editorial layout primitives`
 - [ ] Test it: `/test 3 tier tokens and editorial layout primitives`
 
-### 20. Agentic UI foundation and tool calling · needs a decision
+### 20. Agentic UI foundation and tool calling · in-progress
 
+spec [0018](../specs/0018-agentic-ui-foundation-and-tool-calling/index.md)
+code in [src/components/ui/agent-copilot-drawer.tsx](../../src/components/ui/agent-copilot-drawer.tsx), [src/hooks/use-agent-chat.ts](../../src/hooks/use-agent-chat.ts), [src/app/api/agent/route.ts](../../src/app/api/agent/route.ts)
 Build the 4 AI agent UI primitives (AgentCopilotDrawer, AgentToolStepBadge, HitlApprovalBanner, MemoryFactPill) wired to the Vercel AI SDK tool calling protocol with optimistic approvals.
 **Done when:** the copilot drawer slides out cleanly in LTR and RTL, tool calling step progress renders live, and human in the loop approval cards handle accept and reject actions with optimistic updates.
 
-- [ ] Design it (spec): `/architect agentic UI foundation and tool calling`
+- [x] Design it (spec): `/architect agentic UI foundation and tool calling`
+- [x] Build it: `/develop agentic UI foundation and tool calling`
+  - [x] TypeScript contracts, tool registry, and /api/agent route with Vercel AI SDK tool calling protocol (AC-5)
+  - [x] useAgentChat hook with tool invocation tracking, sequential queue, and scoped local storage cache (AC-3, AC-5)
+  - [x] AgentToolStepBadge, HitlApprovalBanner, and MemoryFactPill primitives with directional RTL mirroring (AC-2, AC-3, AC-4, AC-6)
+  - [x] AgentCopilotDrawer compound primitive with non modal desktop mode, mobile modal drawer, and WorkbenchAgentAdapter (AC-1, AC-6)
+  - [x] Vitest component and hook test suites verifying LTR/RTL layout, optimistic rollbacks, and error recovery (AC-6)
+- [ ] Verify it: `/check verify agentic UI foundation and tool calling`
+- [x] Test it: `/test agentic UI foundation and tool calling`
 
 ### 21. Tailor studio monolith deconstruction · needs a decision
 
@@ -372,6 +382,7 @@ Update the living design system workbench at /design-system to showcase the 3 ti
 Out of scope for the current build pass, kept so the plan stays honest.
 
 - **Interactive AI voice mock interviews**: real time voice practice sessions · needs a decision
+- **Agent persistent database audit logs**: permanent audit logging table (AgentAuditLog) in PostgreSQL · from spec 0018
 - **Tracker prep deep links**: surface the career prep deep link on application cards missing prep · from spec 0016
 - **Browser extension**: direct job posting capture from job boards · needs a decision
 - **Automated job application bots**: auto apply scripts for job platforms · needs a decision

@@ -8,6 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Agentic UI compound primitives in `src/components/ui/` (`AgentCopilotDrawer`, `AgentToolStepBadge`, `HitlApprovalBanner`, `MemoryFactPill`) integrating Vercel AI SDK tool calling with three-tier design tokens and bidirectional RTL transforms (see spec 0018).
+- Responsive `AgentCopilotDrawer` supporting non-modal desktop side-by-side inspection and mobile modal drawer adaptation with hardware-accelerated `--drawer-slide-from` keyframes and explicit `dir` propagation (see spec 0018).
+- `AgentToolStepBadge` displaying a 5-state tool lifecycle (`idle`, `calling`, `awaiting_approval`, `completed`, `failed`) with localized tool registry labels and execution timer frozen during approval requests (see spec 0018).
+- `HitlApprovalBanner` human-in-the-loop approval card presenting structured before/after diffs with `<bdi>` bidirectional text isolation, optimistic workbench mutations, and immediate rollback on failure (see spec 0018).
+- `MemoryFactPill` candidate career memory chip enabling inline value editing and profile persistence across skills, target roles, salary, experience, and preferences (see spec 0018).
+- Dedicated `/api/agent` endpoint using Vercel AI SDK `streamText` partitioned by execution tier, per-user rate limiting, and route navigation entity guards (see spec 0018).
+- Vitest unit test suites covering drawer slide transforms, mobile mode transitions, multi-tool approval queues, optimistic rollbacks, and network drop recovery (see spec 0018).
+
 - Three tier token architecture in `src/app/globals.css` establishing Tier 1 primitives, Tier 2 semantic surfaces and text tokens (`--surface-canvas`, `--surface-panel`, `--surface-elevated`, `--surface-sunken`, `--border-hairline`), and Tier 3 workbench dimensions registered in Tailwind CSS v4 `@theme inline` (see spec 0017).
 - `Surface` compound primitive in `src/components/ui/surface.tsx` with four elevation variants, hairline borders, and Radix `Slot` delegation (see spec 0017).
 - `WorkbenchSection` compound editorial container in `src/components/ui/workbench-section.tsx` with 1px hairline dividers, sticky headers, logical end-aligned actions, and automatic ARIA label linking (see spec 0017).
