@@ -1,7 +1,7 @@
 # 0018. Agentic UI foundation and tool calling
 
 **Date**: 2026-11-11
-**Status**: In Progress
+**Status**: Accepted
 
 ## Summary
 
@@ -38,9 +38,9 @@ Reasoning and options: see [rationale.md](rationale.md).
 
 ## Feature design
 
-### 1. Data model sketch (Client TypeScript contracts)
+### 1. Data model and client contracts
 
-Zero database migrations are required for this slice. The agentic foundation operates on the client, bridging to workbench state and existing database entities through defined contracts.
+Conversation state remains client side. Accepted career facts are stored in the default language-specific profile using the `career_memory` JSONB column. The migration adds this column with an empty array default. Workbench changes use authenticated server actions and existing resume and application records.
 
 ```typescript
 export type ToolStepStatus = 'idle' | 'calling' | 'awaiting_approval' | 'completed' | 'failed'
@@ -100,7 +100,12 @@ export interface AgentContextPayload {
 
 export interface WorkbenchAgentAdapter {
   getCurrentSnapshot: (targetPath: string) => string | undefined
-  applyMutation: (targetPath: string, value: string) => Promise<{ rollback: () => void }>
+  applyMutation: (
+    targetPath: string,
+    value: string,
+    toolName?: string,
+  ) => Promise<{ rollback: () => void }>
+  saveMemoryFact?: (fact: MemoryFact) => Promise<void>
 }
 
 export interface ToolMetadata {
@@ -144,7 +149,7 @@ export interface ToolMetadata {
 | Approve HITL Action       | Optimistic UI update and server persistence               | `WorkbenchAgentAdapter.applyMutation` updating workbench immediately, then invoking profile or resume API                                 |
 | Reject HITL Action        | Refusal notification to AI model                          | Client callback delivering `{ approved: false, reason: 'rejected_by_user' }` via `addToolResult`                                          |
 | Render Memory Fact        | Fact chip category, key, value, metadata                  | `saveMemoryFact` tool call payload, with `id` mapped from `toolCallId`, client ISO `createdAt`, and `sourceMessageId` from active message |
-| Save Fact to Profile      | Updated candidate profile record                          | Client mutation invoking `/api/profile` with accepted fact payload                                                                        |
+| Save Fact to Profile      | Updated candidate profile record                          | Authenticated `saveAgentMemoryFact` server action updating the candidate profile                                                          |
 
 ### 5. Key invariants
 
@@ -162,7 +167,7 @@ export interface ToolMetadata {
 ### 6. Security model
 
 - Every request to `/api/agent` validates user authentication via Auth.js `auth()`. Unauthenticated requests receive HTTP 401.
-- All server side tool executions (`inspectJobPosting`) query Prisma with strict filtering by `session.user.id`. The agent cannot inspect or mutate records belonging to other candidates.
+- All server side tool executions (`inspectJobPosting`) query Prisma with strict filtering by `session.user.id`. Resume inspection and all persistence actions also filter by the authenticated user. The agent cannot inspect or mutate records belonging to other candidates.
 - External job posting descriptions are treated as untrusted text: input strings are sanitized and delimited in prompt construction to prevent indirect prompt injection.
 - Rate limiting is enforced per authenticated user identifier, responding with HTTP 429 when thresholds are exceeded.
 - Client payloads are validated with Zod schemas on both client and server boundaries before execution.
@@ -215,4 +220,8 @@ The build plan follows the Tracer Bullet approach, standing up a thin vertical s
 ## Follow-up
 
 - [ ] Add persistent database audit logging table (`AgentAuditLog`) in PostgreSQL when multi agent collaboration and workspace analytics are introduced in future slices.
-- [ ] Connect the `AgentCopilotDrawer` to the living design system workbench at `/design-system` under Slice 9 Feature 23.
+- [x] Connect the `AgentCopilotDrawer` to the living design system workbench at `/design-system` under Slice 9 Feature 23. The showcase uses local sample data.
+
+## Workbench integration
+
+The Tailor Studio supports approved summary edits on completed resumes. The Tracker supports approved stage changes for the selected application. Both persist accepted memory facts to the default profile for the active language. Changes are validated and scoped to the signed-in candidate. Stale proposals are rejected when the workbench snapshot changes. See [verification](verify.md) for tested flows and limitations.

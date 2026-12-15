@@ -344,3 +344,43 @@ body {
 .animate-workbench-drawer-out {
   animation: workbench-drawer-out 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
+
+[data-slot='agent-copilot-drawer'] {
+  --drawer-slide-from: 100%;
+}
+
+[data-slot='agent-copilot-drawer'][dir='rtl'] {
+  --drawer-slide-from: -100%;
+}
+
+@keyframes agent-copilot-in {
+  from {
+    transform: translate3d(var(--drawer-slide-from), 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes agent-copilot-out {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(var(--drawer-slide-from), 0, 0);
+  }
+}
+
+[data-slot='agent-copilot-drawer'][data-state='open'] {
+  animation: agent-copilot-in 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+[data-slot='agent-copilot-drawer'][data-state='closed'] {
+  animation: agent-copilot-out 0.2s ease-in both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-slot='agent-copilot-drawer'] {
+    animation: none !important;
+  }
+}

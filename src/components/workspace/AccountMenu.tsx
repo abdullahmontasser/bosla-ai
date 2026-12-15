@@ -14,6 +14,7 @@ import {
 } from '@/components/ui/dropdown-menu'
 import { AvatarCropModal } from '@/components/profile/AvatarCropModal'
 import { signOutAction } from '@/app/actions/auth'
+import { clearStoredAgentChats } from '@/lib/agent-chat-storage'
 import { cn } from '@/lib/utils'
 
 export interface AccountMenuProps {
@@ -174,6 +175,7 @@ export function AccountMenu({
             onSelect={(event) => {
               event.preventDefault()
               startTransition(async () => {
+                clearStoredAgentChats()
                 await signOutAction(lang)
               })
             }}

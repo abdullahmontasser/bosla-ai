@@ -30,7 +30,7 @@ _These are recommendations to keep your build orderly, not requirements. Skip an
 | 17  | Streamlined tailor studio and outreach        | Slice 8    | done        |
 | 18  | Dedicated career prep and STAR hub            | Slice 8    | in-progress |
 | 19  | 3 tier tokens and editorial layout primitives | Slice 9    | done        |
-| 20  | Agentic UI foundation and tool calling        | Slice 9    | in-progress |
+| 20  | Agentic UI foundation and tool calling        | Slice 9    | done        |
 | 21  | Tailor studio monolith deconstruction         | Slice 9    | planned     |
 | 22  | Candidate profile and ingestion clean code    | Slice 9    | planned     |
 | 23  | Design system showcase and visual QA          | Slice 9    | planned     |
@@ -311,14 +311,14 @@ A dedicated focus page at /career-prep with a job selector over every tailored j
 **Done when:** you can pick any past tailored application or follow a deep link from tailoring to practice job specific STAR interview questions in a dedicated focus view, with custom questions, a full sheet copy, and a clean printable sheet.
 
 - [x] Design it (spec): `/architect dedicated career prep and STAR hub`
-- [ ] Build it: `/develop dedicated career prep and STAR hub`
-  - [ ] Schema v2 with tolerant read, career prep read helpers with grounded banner flag, and load more read action (AC-1, AC-4, AC-5, AC-10)
-  - [ ] Hub page, URL driven selection with fallback notice, generate CTA, and engine merge with stale save 409 guard (AC-2, AC-8, AC-4, AC-5)
-  - [ ] Focus view editing, copy full sheet, and the print route with redirect safety (AC-3, AC-6, AC-7)
-  - [ ] Workspace nav link, bilingual dictionaries, and the studio tab handoff conversion (AC-8, AC-11, AC-12)
-  - [ ] Vitest suites for normalizer, selector, generation merge, stale save, copy, and print, with build clean (all ACs)
+- [x] Build it: `/develop dedicated career prep and STAR hub`
+  - [x] Schema v2 with tolerant read, career prep read helpers with grounded banner flag, and load more read action (AC-1, AC-4, AC-5, AC-10)
+  - [x] Hub page, URL driven selection with fallback notice, generate CTA, and engine merge with stale save 409 guard (AC-2, AC-8, AC-4, AC-5)
+  - [x] Focus view editing, copy full sheet, and the print route with redirect safety (AC-3, AC-6, AC-7)
+  - [x] Workspace nav link, bilingual dictionaries, and the studio tab handoff conversion (AC-8, AC-11, AC-12)
+  - [x] Vitest suites for normalizer, selector, generation merge, stale save, copy, and print, with build clean (all ACs)
 - [ ] Verify it: `/check verify dedicated career prep and STAR hub`
-- [ ] Test it: `/test dedicated career prep and STAR hub`
+- [x] Test it: `/test dedicated career prep and STAR hub`
 
 ## Slice 9: UI clean code architecture and 3 tier design system
 
@@ -337,9 +337,9 @@ Establish the 3 tier token system in globals.css (primitive palette, semantic su
   - [x] Vitest unit test suites for Surface, WorkbenchSection, and SplitWorkbench with RTL mirroring (AC-6)
         code in src/components/ui/{surface,workbench-section,split-workbench}.tsx, src/app/globals.css
 - [x] Verify it: `/check verify 3 tier tokens and editorial layout primitives`
-- [ ] Test it: `/test 3 tier tokens and editorial layout primitives`
+- [x] Test it: `/test 3 tier tokens and editorial layout primitives`
 
-### 20. Agentic UI foundation and tool calling · in-progress
+### 20. Agentic UI foundation and tool calling · done
 
 spec [0018](../specs/0018-agentic-ui-foundation-and-tool-calling/index.md)
 code in [src/components/ui/agent-copilot-drawer.tsx](../../src/components/ui/agent-copilot-drawer.tsx), [src/hooks/use-agent-chat.ts](../../src/hooks/use-agent-chat.ts), [src/app/api/agent/route.ts](../../src/app/api/agent/route.ts)
@@ -353,7 +353,7 @@ Build the 4 AI agent UI primitives (AgentCopilotDrawer, AgentToolStepBadge, Hitl
   - [x] AgentToolStepBadge, HitlApprovalBanner, and MemoryFactPill primitives with directional RTL mirroring (AC-2, AC-3, AC-4, AC-6)
   - [x] AgentCopilotDrawer compound primitive with non modal desktop mode, mobile modal drawer, and WorkbenchAgentAdapter (AC-1, AC-6)
   - [x] Vitest component and hook test suites verifying LTR/RTL layout, optimistic rollbacks, and error recovery (AC-6)
-- [ ] Verify it: `/check verify agentic UI foundation and tool calling`
+- [x] Verify it: `/check verify agentic UI foundation and tool calling`
 - [x] Test it: `/test agentic UI foundation and tool calling`
 
 ### 21. Tailor studio monolith deconstruction · needs a decision

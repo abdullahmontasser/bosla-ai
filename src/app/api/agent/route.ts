@@ -77,7 +77,12 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: msg }, { status: 400 })
   }
 
-  const systemPrompt = buildAgentSystemPrompt(context.page, context.locale, context.entityId)
+  const systemPrompt = buildAgentSystemPrompt(
+    context.page,
+    context.locale,
+    context.entityId,
+    context.activeJobId,
+  )
   const trimmedMessages: UIMessage[] = (rawMessages as UIMessage[]).slice(-20)
 
   let modelMessages

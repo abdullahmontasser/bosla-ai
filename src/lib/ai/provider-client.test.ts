@@ -3,17 +3,15 @@ import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { getProviderModel } from './provider-client'
 import type { DecryptedProviderSetting } from '@/lib/db/provider-settings'
 
-const mockOpenAIModel = vi.fn()
+const mockOpenAIModel = Object.assign(vi.fn(), { chat: vi.fn() })
 const mockAnthropicModel = vi.fn()
 const mockGoogleModel = vi.fn()
 const mockGroqModel = vi.fn()
-const mockOllamaModel = vi.fn()
 
 const mockCreateOpenAI = vi.fn((..._args: unknown[]) => mockOpenAIModel)
 const mockCreateAnthropic = vi.fn((..._args: unknown[]) => mockAnthropicModel)
 const mockCreateGoogle = vi.fn((..._args: unknown[]) => mockGoogleModel)
 const mockCreateGroq = vi.fn((..._args: unknown[]) => mockGroqModel)
-const mockCreateOllama = vi.fn((..._args: unknown[]) => mockOllamaModel)
 
 vi.mock('@ai-sdk/openai', () => ({
   createOpenAI: (args: unknown) => mockCreateOpenAI(args),
@@ -29,10 +27,6 @@ vi.mock('@ai-sdk/google', () => ({
 
 vi.mock('@ai-sdk/groq', () => ({
   createGroq: (args: unknown) => mockCreateGroq(args),
-}))
-
-vi.mock('ollama-ai-provider', () => ({
-  createOllama: (args: unknown) => mockCreateOllama(args),
 }))
 
 describe('getProviderModel (covers: AC-5)', () => {
@@ -121,8 +115,11 @@ describe('getProviderModel (covers: AC-5)', () => {
 
     getProviderModel(setting)
 
-    expect(mockCreateOllama).toHaveBeenCalledWith({ baseURL: 'http://my-ollama:11434/api' })
-    expect(mockOllamaModel).toHaveBeenCalledWith('llama3:latest')
+    expect(mockCreateOpenAI).toHaveBeenCalledWith({
+      baseURL: 'http://my-ollama:11434/v1',
+      apiKey: 'ollama',
+    })
+    expect(mockOpenAIModel.chat).toHaveBeenCalledWith('llama3:latest')
   })
 
   it('falls back to default ollama baseUrl when none provided', () => {
@@ -138,8 +135,11 @@ describe('getProviderModel (covers: AC-5)', () => {
 
     getProviderModel(setting)
 
-    expect(mockCreateOllama).toHaveBeenCalledWith({ baseURL: 'http://localhost:11434/api' })
-    expect(mockOllamaModel).toHaveBeenCalledWith('llama3.2')
+    expect(mockCreateOpenAI).toHaveBeenCalledWith({
+      baseURL: 'http://localhost:11434/v1',
+      apiKey: 'ollama',
+    })
+    expect(mockOpenAIModel.chat).toHaveBeenCalledWith('llama3.2')
   })
 
   it('throws for an unsupported provider', () => {

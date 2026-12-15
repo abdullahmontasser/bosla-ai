@@ -23,7 +23,7 @@ Build four reusable compound UI primitives (AgentCopilotDrawer, AgentToolStepBad
 **Pros**:
 
 - Delivers an intuitive balance between automated AI velocity and human data safety.
-- Eliminates database schema churn by keeping conversation state client centric.
+- Keeps conversation state client centric while storing accepted facts on the existing profile.
 - Provides modular, highly reusable primitives that mount cleanly across any workspace view via WorkbenchAgentAdapter.
 - Non modal desktop drawer enables effortless side by side comparison between AI proposals and current resume sections.
 
@@ -66,3 +66,7 @@ Implement the drawer and tool calling components directly inside the Tailor Stud
 We selected Option 1 because it matches the project Tracer Bullet build approach and respects the three tier design system established in spec 0017.
 
 By categorizing tools into read only analysis tools and mutating tools, we give the candidate complete sovereignty over their data without subjecting them to approval fatigue on simple lookups. Keeping conversational and step state on the client via Vercel AI SDK useChat avoids premature database complexity, allowing us to validate the end to end user experience quickly. The compound component architecture and WorkbenchAgentAdapter pattern ensure that every studio page can mount the copilot drawer with a lightweight page adapter, guaranteeing visual consistency and architectural decoupling across the entire Bosla AI platform. Non modal desktop mounting ensures candidates can review their documents in context, while bidirectional logical styling guarantees seamless Arabic and English parity.
+
+## Persistence decision
+
+Accepted memory facts need to survive a session. A small profile migration adds a JSONB array for these facts. Resume summaries and application stages use existing records with authenticated, user-scoped writes. Conversation history remains local. Persistent tool audit logs are deferred until a future slice needs them.

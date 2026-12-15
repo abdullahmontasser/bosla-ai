@@ -19,7 +19,7 @@ export default async function TrackerPage({ params }: TrackerPageProps) {
     notFound()
   }
 
-  await requireSession(lang, `/${lang}/tracker`)
+  const session = await requireSession(lang, `/${lang}/tracker`)
 
   const [dict, activeResumeLang] = await Promise.all([
     getDictionary(lang),
@@ -49,7 +49,7 @@ export default async function TrackerPage({ params }: TrackerPageProps) {
             </div>
 
             <Suspense fallback={<TrackerContentSkeleton />}>
-              <TrackerContent lang={lang} dict={dict} />
+              <TrackerContent lang={lang} dict={dict} userId={session.user?.id} />
             </Suspense>
           </div>
         </main>

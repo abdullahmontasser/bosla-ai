@@ -87,12 +87,15 @@ export function AgentCopilotDrawerRoot({
   // Detect desktop viewport (>= 1024px) for non modal operation via useSyncExternalStore
   const isDesktop = useSyncExternalStore(
     (callback) => {
-      if (typeof window === 'undefined') return () => {}
+      if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return () => {}
       const mediaQuery = window.matchMedia('(min-width: 1024px)')
       mediaQuery.addEventListener('change', callback)
       return () => mediaQuery.removeEventListener('change', callback)
     },
-    () => (typeof window !== 'undefined' ? window.matchMedia('(min-width: 1024px)').matches : true),
+    () =>
+      typeof window === 'undefined' || typeof window.matchMedia !== 'function'
+        ? true
+        : window.matchMedia('(min-width: 1024px)').matches,
     () => true,
   )
 
@@ -200,14 +203,11 @@ export function AgentCopilotDrawerContent({ className, children }: AgentCopilotD
       <DialogPrimitive.Content
         dir={dir}
         style={slideStyle}
+        data-slot="agent-copilot-drawer"
         data-testid="agent-copilot-content"
         data-mode={isDesktop ? 'non-modal' : 'modal'}
         className={cn(
-          'fixed inset-y-0 end-0 z-50 flex flex-col bg-card text-card-foreground border-s border-border shadow-2xl transition-transform duration-300 ease-in-out focus:outline-none',
-          'data-[state=open]:translate-x-0',
-          isArabic
-            ? 'data-[state=closed]:-translate-x-full'
-            : 'data-[state=closed]:translate-x-full',
+          'fixed inset-y-0 end-0 z-50 flex flex-col bg-card text-card-foreground border-s border-border shadow-2xl focus:outline-none',
           width,
           className,
         )}

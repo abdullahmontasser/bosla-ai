@@ -11,6 +11,10 @@ export const InspectJobPostingArgsSchema = z.object({
   jobPostingId: z.string().min(1, 'Job posting ID is required'),
 })
 
+export const InspectResumeSummaryArgsSchema = z.object({
+  resumeId: z.string().min(1),
+})
+
 export const TailorResumeSectionArgsSchema = z.object({
   targetPath: z.string().min(1, 'Target path is required'),
   targetLabel: z.string().min(1, 'Target label is required'),
@@ -40,12 +44,20 @@ export const SuggestInterviewQuestionsArgsSchema = z.object({
 
 export const UpdateApplicationStageArgsSchema = z.object({
   applicationId: z.string().min(1, 'Application ID is required'),
-  newStage: z.string().min(1, 'Stage is required'),
+  newStage: z.enum(['SAVED', 'APPLIED', 'INTERVIEWING', 'OFFER', 'REJECTED']),
   targetLabel: z.string().optional(),
 })
 
 export const AgentRequestSchema = z.object({
-  messages: z.array(z.any()),
+  messages: z
+    .array(
+      z.looseObject({
+        id: z.string().min(1),
+        role: z.enum(['user', 'assistant']),
+        parts: z.array(z.looseObject({ type: z.string().min(1) })),
+      }),
+    )
+    .max(200),
   context: AgentContextPayloadSchema,
 })
 

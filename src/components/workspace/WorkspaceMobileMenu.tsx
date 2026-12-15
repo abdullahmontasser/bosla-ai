@@ -4,6 +4,7 @@ import { useRef } from 'react'
 import { LogOut, Menu, X } from 'lucide-react'
 import { WorkspaceNav } from './WorkspaceNav'
 import { signOutAction } from '@/app/actions/auth'
+import { clearStoredAgentChats } from '@/lib/agent-chat-storage'
 
 interface WorkspaceMobileMenuProps {
   lang: string
@@ -42,6 +43,7 @@ export function WorkspaceMobileMenu({ lang, labels }: WorkspaceMobileMenuProps) 
           type="button"
           onClick={() => {
             close()
+            clearStoredAgentChats()
             void signOutAction(lang)
           }}
           className="flex min-h-11 w-full items-center gap-2 rounded-[7px] px-3 text-start text-sm text-destructive transition-colors hover:bg-destructive/10"

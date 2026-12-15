@@ -1,6 +1,6 @@
 'use client'
 
-import { useMemo, useEffect, useCallback } from 'react'
+import { useMemo, useEffect, useCallback, useRef } from 'react'
 import type { UIMessage } from 'ai'
 import type { AgentContextPayload } from '@/types/agent'
 
@@ -35,8 +35,14 @@ export function useAgentStorage(
     return initialMessages
   }, [cacheKey, initialMessages])
 
+  const restoredKey = useRef<string | null>(null)
   useEffect(() => {
     if (typeof window === 'undefined') return
+    if (restoredKey.current !== cacheKey) {
+      restoredKey.current = cacheKey
+      setMessages(restoredInitialMessages)
+      return
+    }
     if (!messages || messages.length === 0) return
     try {
       const sliceToCache = messages.slice(-MAX_CACHED_MESSAGES)
@@ -44,7 +50,7 @@ export function useAgentStorage(
     } catch (e) {
       console.warn('Failed to save agent chat to local storage:', e)
     }
-  }, [messages, cacheKey])
+  }, [messages, cacheKey, restoredInitialMessages, setMessages])
 
   const clearStorage = useCallback(() => {
     if (typeof window !== 'undefined') {

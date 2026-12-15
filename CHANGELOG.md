@@ -8,6 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Connected the Copilot to Tailor Studio and the Tracker. You can approve resume summary edits and application stage changes in their workbenches (see spec 0018).
+- Added a local Copilot example to the design system and a profile column for accepted career facts. The profile change requires a Prisma migration (see spec 0018).
+
 - Agentic UI compound primitives in `src/components/ui/` (`AgentCopilotDrawer`, `AgentToolStepBadge`, `HitlApprovalBanner`, `MemoryFactPill`) integrating Vercel AI SDK tool calling with three-tier design tokens and bidirectional RTL transforms (see spec 0018).
 - Responsive `AgentCopilotDrawer` supporting non-modal desktop side-by-side inspection and mobile modal drawer adaptation with hardware-accelerated `--drawer-slide-from` keyframes and explicit `dir` propagation (see spec 0018).
 - `AgentToolStepBadge` displaying a 5-state tool lifecycle (`idle`, `calling`, `awaiting_approval`, `completed`, `failed`) with localized tool registry labels and execution timer frozen during approval requests (see spec 0018).
@@ -118,6 +121,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated public page metadata with localized titles, descriptions, structured data, and social preview fields for both languages (see spec 0010).
 - Applied a warm gallery light palette and a noir dark palette to the landing page while keeping resume paper surfaces light and readable in both themes (see spec 0010).
 - Softened landing motion with calmer easing, shorter travel, lighter parallax, and no brightness pulsing between workflow panels (see spec 0010).
+
+### Fixed
+
+- Updated the Ollama connection to use its OpenAI compatible chat endpoint with the current AI SDK.
+- Restored saved Copilot conversations by user and workbench, cleared them on sign out, and handled older resume bullet formats when reopening a draft.
 
 ### Security
 

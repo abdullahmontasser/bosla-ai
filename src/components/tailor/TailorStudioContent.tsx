@@ -135,6 +135,7 @@ export function TailorStudioContent({
 
   return (
     <StudioContainer
+      userId={data.session?.user?.id}
       key={`${resumeLanguage}-${data.profile?.id || 'none'}-${data.latestTailoredResume?.id || 'none'}`}
       initialProfile={data.profile}
       initialActiveProvider={data.activeProvider}

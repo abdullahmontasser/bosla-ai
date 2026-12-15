@@ -51,6 +51,17 @@ export interface TailoredResumeContentSnapshot {
   }>
 }
 
+export function getResumeBulletText(bullet: unknown): string {
+  if (typeof bullet === 'string') return bullet
+  if (!bullet || typeof bullet !== 'object') return ''
+  const item = bullet as { tailored?: unknown; rewritten?: unknown; original?: unknown }
+  return (
+    [item.tailored, item.rewritten, item.original].find(
+      (value): value is string => typeof value === 'string' && value.length > 0,
+    ) || ''
+  )
+}
+
 export function buildTailoringSystemPrompt(language: 'EN' | 'AR' = 'EN'): string {
   if (language === 'AR') {
     return `أنت مستشار توظيف محترف وكاتب سير ذاتية خبير باللغة العربية.
@@ -267,7 +278,7 @@ export function formatSnapshotAsText(
     for (const exp of snapshot.tailoredExperiences) {
       if (Array.isArray(exp.bullets)) {
         for (const b of exp.bullets) {
-          const text = typeof b?.tailored === 'string' ? b.tailored.trim() : ''
+          const text = getResumeBulletText(b).trim()
           if (text) bullets.push(`- ${text}`)
         }
       }

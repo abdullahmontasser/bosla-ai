@@ -9,12 +9,14 @@ import { Button } from '@/components/ui/button'
 import { Sparkles, Square, AlertCircle, ArrowUpRight, History } from 'lucide-react'
 import Link from 'next/link'
 import type { Dictionary, TailorDictionary } from '@/lib/i18n/types'
-import type { TailoredResumeContentSnapshot } from '@/lib/ai/tailor-prompt'
+import { getResumeBulletText, type TailoredResumeContentSnapshot } from '@/lib/ai/tailor-prompt'
 import { TailoredHistoryDrawer } from './TailoredHistoryDrawer'
 import { TemplatePreviewModal, type ResumeTemplateId } from './TemplatePreviewModal'
 import { AdaptiveStudioWizard } from './AdaptiveStudioWizard'
+import { TailorCopilot } from './TailorCopilot'
 
 export interface StudioContainerProps {
+  userId?: string
   initialProfile?: {
     id: string
     headline?: string | null
@@ -81,6 +83,7 @@ export interface StudioContainerProps {
 }
 
 export function StudioContainer({
+  userId,
   initialProfile,
   initialActiveProvider = null,
   initialDefaultModel = null,
@@ -324,11 +327,14 @@ export function StudioContainer({
         return {
           companyName: exp.companyName,
           jobTitle: exp.jobTitle,
-          bullets: (exp.bullets || []).map((b, bIdx) => ({
-            original: origExp?.bullets?.[bIdx] || b.tailored,
-            rewritten: b.tailored,
-            tailored: b.tailored,
-          })),
+          bullets: (exp.bullets || []).map((b, bIdx) => {
+            const text = getResumeBulletText(b)
+            return {
+              original: origExp?.bullets?.[bIdx] || text,
+              rewritten: text,
+              tailored: text,
+            }
+          }),
         }
       })
     }
@@ -437,6 +443,17 @@ export function StudioContainer({
             </Link>
           </Button>
         </div>
+      )}
+
+      {status === 'COMPLETED' && tailoredResumeId && (
+        <TailorCopilot
+          key={tailoredResumeId}
+          resumeId={tailoredResumeId}
+          streamText={streamText}
+          locale={lang}
+          userId={userId}
+          onUpdate={setStreamText}
+        />
       )}
 
       {/* Primary Distilled Experience: Adaptive Step-Flow Studio */}

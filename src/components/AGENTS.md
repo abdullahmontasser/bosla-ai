@@ -31,6 +31,7 @@ Foundational UI components, layout primitives, and theme controls for Bosla AI.
 - `src/components/ui/agent-tool-step-badge.tsx`: 5-state lifecycle tool execution badge with frozen elapsed execution timer and selective horizontal RTL mirroring.
 - `src/components/ui/hitl-approval-banner.tsx`: Structured human-in-the-loop diff banner with ground-truth snapshot comparison, optimistic mutations, and `<bdi>` isolation.
 - `src/components/ui/memory-fact-pill.tsx`: Extracted career memory fact chip with category indicators, inline edit validation, and accept/dismiss triage.
+- Copilot workbench integrations use adapters in `src/hooks/agent/` and authenticated actions in `src/app/actions/agent-actions.ts` for approved writes.
 - `src/components/ats/`: ATS match score card, category subscores, skills gap badges, Google XYZ bullet list, and PDF export button.
 - `src/components/outreach/`: Cold outreach message cards, connection note editor with character counters, and one click copy.
 - `src/components/interview-prep/`: STAR response cards and interviewer questions list, the editing surfaces of the dedicated career prep hub.

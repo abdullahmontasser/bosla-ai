@@ -24,9 +24,10 @@ export interface TrackerContentProps {
   lang: string
   dict: Dictionary
   initialApplications?: ApplicationWithRelations[] | null
+  userId?: string
 }
 
-export function TrackerContent({ lang, dict, initialApplications }: TrackerContentProps) {
+export function TrackerContent({ lang, dict, initialApplications, userId }: TrackerContentProps) {
   const [applications, setApplications] = useState<ApplicationWithRelations[] | null>(
     initialApplications ?? null,
   )
@@ -68,5 +69,7 @@ export function TrackerContent({ lang, dict, initialApplications }: TrackerConte
     return <TrackerContentSkeleton />
   }
 
-  return <KanbanContainer initialApplications={applications} lang={lang} dict={dict} />
+  return (
+    <KanbanContainer initialApplications={applications} lang={lang} dict={dict} userId={userId} />
+  )
 }

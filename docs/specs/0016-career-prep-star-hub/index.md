@@ -1,7 +1,7 @@
 # 0016. Dedicated career prep and STAR hub
 
 **Date**: 2026-10-30
-**Status**: Proposed
+**Status**: In Progress
 
 ## Summary
 

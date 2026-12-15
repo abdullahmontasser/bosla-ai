@@ -55,7 +55,12 @@ export interface HitlApprovalRequest {
 
 export interface WorkbenchAgentAdapter {
   getCurrentSnapshot: (targetPath: string) => string | undefined
-  applyMutation: (targetPath: string, value: string) => Promise<{ rollback: () => void }>
+  applyMutation: (
+    targetPath: string,
+    value: string,
+    toolName?: string,
+  ) => Promise<{ rollback: () => void }>
+  saveMemoryFact?: (fact: MemoryFact) => Promise<void>
 }
 
 export interface ToolMetadata {
@@ -66,6 +71,11 @@ export interface ToolMetadata {
 }
 
 export const AGENT_TOOLS_REGISTRY: Record<string, ToolMetadata> = {
+  inspectResumeSummary: {
+    toolName: 'inspectResumeSummary',
+    label: { ar: 'قراءة ملخص السيرة', en: 'Read resume summary' },
+    isMutating: false,
+  },
   inspectJobPosting: {
     toolName: 'inspectJobPosting',
     label: {

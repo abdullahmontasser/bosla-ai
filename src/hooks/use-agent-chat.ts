@@ -94,7 +94,11 @@ export function useAgentChat({
       if ('dynamic' in toolCall && toolCall.dynamic) return
       const toolName = toolCall.toolName
       const toolCallId = toolCall.toolCallId
-      const callArgs = (toolCall as unknown as { args?: Record<string, unknown> }).args || {}
+      const callArgs =
+        (toolCall as unknown as { input?: Record<string, unknown>; args?: Record<string, unknown> })
+          .input ||
+        (toolCall as unknown as { args?: Record<string, unknown> }).args ||
+        {}
 
       registerToolCall(toolName, toolCallId, callArgs)
 
@@ -144,7 +148,7 @@ export function useAgentChat({
     acceptMemoryFact,
     rejectMemoryFact,
     editMemoryFact,
-  } = useMemoryFacts(addToolOutput)
+  } = useMemoryFacts(addToolOutput, adapter?.saveMemoryFact, messages)
 
   const sendMessage = useCallback(
     async (text: string) => {

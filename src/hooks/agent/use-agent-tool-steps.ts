@@ -43,7 +43,7 @@ export function useAgentToolSteps(
 
         const toolCallId = part.toolCallId
         const toolMeta = AGENT_TOOLS_REGISTRY[toolName]
-        const isMutating = toolMeta ? toolMeta.isMutating : false
+        const isMutating = Boolean(toolMeta?.isMutating || toolName === 'saveMemoryFact')
 
         let derivedStatus: ToolStepStatus = isMutating ? 'awaiting_approval' : 'calling'
         if (
@@ -112,7 +112,7 @@ export function useAgentToolSteps(
   const registerToolCall = useCallback(
     (toolName: string, toolCallId: string, args: Record<string, unknown> = {}) => {
       const toolMeta = AGENT_TOOLS_REGISTRY[toolName]
-      const isMutating = toolMeta ? toolMeta.isMutating : false
+      const isMutating = Boolean(toolMeta?.isMutating || toolName === 'saveMemoryFact')
       const now = Date.now()
 
       setToolSteps((prev) => {

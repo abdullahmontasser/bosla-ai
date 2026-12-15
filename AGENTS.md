@@ -70,6 +70,7 @@ Stored in `docs/specs/`. Format: `docs/specs/NNNN-title/index.md`.
 
 ## Context files
 
+- [src/hooks/agent/AGENTS.md](src/hooks/agent/AGENTS.md): Copilot state, approvals, storage, and workbench adapters
 - [src/components/AGENTS.md](src/components/AGENTS.md): UI component library, bilingual primitives, and accessibility conventions
 
 _Drafted by /audit from the repo, worth a quick human pass. Edit freely: once a line stops matching this draft, later runs treat it as curated and will flag rather than overwrite it._

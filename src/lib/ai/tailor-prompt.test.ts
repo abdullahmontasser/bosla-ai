@@ -4,9 +4,16 @@ import {
   buildTailoringUserPrompt,
   parseTailoredStream,
   createTailoredSnapshot,
+  getResumeBulletText,
 } from './tailor-prompt'
 
 describe('Tailor Prompt Engine (covers: AC-6, AC-10)', () => {
+  it('normalizes legacy and current resume bullets', () => {
+    expect(getResumeBulletText('Built APIs')).toBe('Built APIs')
+    expect(getResumeBulletText({ rewritten: 'Built APIs' })).toBe('Built APIs')
+    expect(getResumeBulletText({ tailored: 'Built APIs', rewritten: 'Old' })).toBe('Built APIs')
+    expect(getResumeBulletText(null)).toBe('')
+  })
   it('builds English system prompt with anti-hallucination policy and delimiters', () => {
     const prompt = buildTailoringSystemPrompt('EN')
     expect(prompt).toContain('ZERO HALLUCINATION POLICY')

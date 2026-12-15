@@ -15,6 +15,7 @@ import {
   Activity,
 } from 'lucide-react'
 import { getDictionary } from '@/lib/i18n/get-dictionary'
+import { AgentShowcase } from '@/components/ui/agent-showcase'
 import { isSupportedLocale, getDirection } from '@/lib/i18n/config'
 import {
   Button,
@@ -91,6 +92,7 @@ export default async function DesignSystemPage({ params }: { params: Promise<{ l
 
       {/* Main Container */}
       <main className="container mx-auto max-w-6xl px-4 py-12 sm:px-6 space-y-16">
+        <AgentShowcase locale={lang} />
         {/* Hero Workbench Section */}
         <div className="relative rounded-[8px] border border-border bg-card p-6 sm:p-10">
           {/* Cobalt handwritten annotation badge */}

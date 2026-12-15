@@ -2,7 +2,6 @@ import { createOpenAI } from '@ai-sdk/openai'
 import { createAnthropic } from '@ai-sdk/anthropic'
 import { createGoogleGenerativeAI } from '@ai-sdk/google'
 import { createGroq } from '@ai-sdk/groq'
-import { createOllama } from 'ollama-ai-provider'
 import type { DecryptedProviderSetting } from '@/lib/db/provider-settings'
 import type { streamText } from 'ai'
 import { DEFAULT_PROVIDER_MODELS } from './provider-models'
@@ -42,11 +41,10 @@ export function getProviderModel(
     }
 
     case 'OLLAMA': {
-      const baseURL = setting.endpointUrl?.replace(/\/$/, '') || 'http://localhost:11434/api'
-      const ollama = createOllama({
-        baseURL,
-      })
-      return ollama(modelName) as unknown as Parameters<typeof streamText>[0]['model']
+      const endpoint = (setting.endpointUrl || 'http://localhost:11434').replace(/\/+$/, '')
+      const baseURL = endpoint.replace(/\/(api|v1)$/, '') + '/v1'
+      const ollama = createOpenAI({ baseURL, apiKey: 'ollama' })
+      return ollama.chat(modelName)
     }
 
     default:

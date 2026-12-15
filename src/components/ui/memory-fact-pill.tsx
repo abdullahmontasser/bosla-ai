@@ -133,6 +133,8 @@ export function MemoryFactPill({
       data-fact-id={fact.id}
       data-category={fact.category}
       data-status={fact.status}
+      data-source-message-id={fact.sourceMessageId}
+      data-created-at={fact.createdAt}
       className={cn(
         'inline-flex flex-wrap items-center gap-1.5 rounded-[2px] border px-2.5 py-1 text-xs transition-colors select-none text-start',
         isPending && 'border-border bg-card shadow-2xs hover:border-foreground/30',
@@ -212,6 +214,11 @@ export function MemoryFactPill({
       </div>
 
       {/* Accepted indicator */}
+      {fact.error && (
+        <span role="alert" className="text-xs text-destructive">
+          {fact.error}
+        </span>
+      )}
       {isAccepted && (
         <span className="inline-flex items-center gap-0.5 text-[10px] font-medium text-emerald-700 dark:text-emerald-300 ms-1">
           <BookmarkCheck className="h-3 w-3" />

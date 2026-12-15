@@ -1,6 +1,7 @@
 import { prisma } from '@/lib/prisma'
 import {
   InspectJobPostingArgsSchema,
+  InspectResumeSummaryArgsSchema,
   TailorResumeSectionArgsSchema,
   SaveMemoryFactArgsSchema,
   SuggestInterviewQuestionsArgsSchema,
@@ -9,6 +10,17 @@ import {
 
 export function getAgentTools(userId: string) {
   return {
+    inspectResumeSummary: {
+      description: 'Read the summary of a completed tailored resume owned by the candidate.',
+      inputSchema: InspectResumeSummaryArgsSchema,
+      execute: async ({ resumeId }: { resumeId: string }) => {
+        const resume = await prisma.tailoredResume.findFirst({
+          where: { id: resumeId, userId, status: 'COMPLETED' },
+          select: { tailoredSummary: true },
+        })
+        return resume ? { summary: resume.tailoredSummary || '' } : { error: 'Resume unavailable' }
+      },
+    },
     inspectJobPosting: {
       description:
         'Inspect the full details of a saved job posting to tailor resumes or generate targeted advice.',
@@ -37,7 +49,12 @@ export function getAgentTools(userId: string) {
             id: posting.id,
             title: posting.title,
             companyName: posting.companyName,
-            description: posting.rawDescription.slice(0, 4000),
+            description: `<untrusted_job_description>\n${posting.rawDescription
+              .slice(0, 4000)
+              .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '')
+              .replace(/&/g, '&amp;')
+              .replace(/</g, '&lt;')
+              .replace(/>/g, '&gt;')}\n</untrusted_job_description>`,
           }
         } catch (err) {
           console.error('inspectJobPosting tool error:', err)

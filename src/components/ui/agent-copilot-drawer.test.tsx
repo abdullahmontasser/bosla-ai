@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import * as React from 'react'
-import { render, screen, fireEvent } from '@testing-library/react'
+import { render, screen, fireEvent, waitFor } from '@testing-library/react'
+import { readFileSync } from 'node:fs'
 import { AgentCopilotDrawer } from './agent-copilot-drawer'
 import type { UseAgentChatReturn } from '@/hooks/use-agent-chat'
 import type { AgentContextPayload } from '@/types/agent'
@@ -75,6 +76,23 @@ describe('AgentCopilotDrawer compound primitive (covers: AC-1, AC-6)', () => {
     expect(overlay).toBeNull()
   })
 
+  it('allows focus to move to the workbench while the desktop drawer is open', async () => {
+    render(
+      <>
+        <button>Workbench action</button>
+        <AgentCopilotDrawer.Root defaultOpen context={mockContext} chat={mockChat}>
+          <AgentCopilotDrawer.Content>
+            <AgentCopilotDrawer.Header />
+          </AgentCopilotDrawer.Content>
+        </AgentCopilotDrawer.Root>
+      </>,
+    )
+    const action = screen.getByRole('button', { name: 'Workbench action' })
+    action.focus()
+    await waitFor(() => expect(document.activeElement).toBe(action))
+    expect(document.body.style.overflow).not.toBe('hidden')
+  })
+
   it('renders modal drawer with backdrop on mobile viewports (< 1024px)', () => {
     window.matchMedia = vi.fn().mockImplementation((query) => ({
       matches: false, // mobile viewport
@@ -106,6 +124,9 @@ describe('AgentCopilotDrawer compound primitive (covers: AC-1, AC-6)', () => {
   })
 
   it('configures hardware accelerated --drawer-slide-from custom property for LTR and RTL', () => {
+    const css = readFileSync('src/app/globals.css', 'utf8')
+    expect(css).toContain("[data-slot='agent-copilot-drawer'][dir='rtl']")
+    expect(css).toContain('translate3d(var(--drawer-slide-from), 0, 0)')
     // 1. LTR
     const { unmount } = render(
       <AgentCopilotDrawer.Root

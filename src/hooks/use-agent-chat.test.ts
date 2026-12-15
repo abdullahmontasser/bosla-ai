@@ -10,7 +10,12 @@ const mockSendMessage = vi.fn()
 const mockRegenerate = vi.fn()
 let capturedOnToolCall:
   | ((args: {
-      toolCall: { toolCallId: string; toolName: string; args: Record<string, unknown> }
+      toolCall: {
+        toolCallId: string
+        toolName: string
+        args?: Record<string, unknown>
+        input?: Record<string, unknown>
+      }
     }) => Promise<void>)
   | undefined
 let capturedOnError: ((err: Error) => void) | undefined
@@ -18,7 +23,12 @@ let capturedOnError: ((err: Error) => void) | undefined
 vi.mock('@ai-sdk/react', () => ({
   useChat: (options: {
     onToolCall?: (args: {
-      toolCall: { toolCallId: string; toolName: string; args: Record<string, unknown> }
+      toolCall: {
+        toolCallId: string
+        toolName: string
+        args?: Record<string, unknown>
+        input?: Record<string, unknown>
+      }
     }) => Promise<void>
     onError?: (err: Error) => void
     messages?: unknown[]
@@ -159,7 +169,11 @@ describe('useAgentChat hook (covers: AC-3, AC-5, AC-6)', () => {
     })
 
     expect(success).toBe(true)
-    expect(mockAdapter.applyMutation).toHaveBeenCalledWith('summary', 'Approved new text')
+    expect(mockAdapter.applyMutation).toHaveBeenCalledWith(
+      'summary',
+      'Approved new text',
+      'tailorResumeSection',
+    )
     expect(mockAddToolOutput).toHaveBeenCalledWith(
       expect.objectContaining({
         tool: 'tailorResumeSection',
@@ -303,10 +317,12 @@ describe('useAgentChat hook (covers: AC-3, AC-5, AC-6)', () => {
   })
 
   it('triage memory facts: enqueues, edits inline, accepts, and rejects', async () => {
+    const saveMemoryFact = vi.fn().mockResolvedValue(undefined)
     const { result } = renderHook(() =>
       useAgentChat({
         userId: 'user_1',
         context: mockContext,
+        adapter: { getCurrentSnapshot: vi.fn(), applyMutation: vi.fn(), saveMemoryFact },
       }),
     )
 
@@ -340,6 +356,9 @@ describe('useAgentChat hook (covers: AC-3, AC-5, AC-6)', () => {
       await result.current.acceptMemoryFact('call_fact_1')
     })
     expect(result.current.memoryFacts[0].status).toBe('accepted')
+    expect(saveMemoryFact).toHaveBeenCalledWith(
+      expect.objectContaining({ value: 'Next.js 16 App Router' }),
+    )
     expect(mockAddToolOutput).toHaveBeenCalledWith(
       expect.objectContaining({
         tool: 'saveMemoryFact',
@@ -381,5 +400,126 @@ describe('useAgentChat hook (covers: AC-3, AC-5, AC-6)', () => {
 
     expect(result.current.toolSteps[0].status).toBe('failed')
     expect(result.current.toolSteps[0].error).toContain('Network connection dropped')
+  })
+
+  it('queues SDK input calls and rejects stale proposals after another approval', async () => {
+    let snapshot = 'Before'
+    const applyMutation = vi.fn(async (_path: string, value: string) => {
+      snapshot = value
+      return {
+        rollback: () => {
+          snapshot = 'Before'
+        },
+      }
+    })
+    const adapter = { getCurrentSnapshot: () => snapshot, applyMutation }
+    const { result } = renderHook(() => useAgentChat({ context: mockContext, adapter }))
+    await act(async () => {
+      for (const id of ['first', 'second']) {
+        await capturedOnToolCall?.({
+          toolCall: {
+            toolName: 'tailorResumeSection',
+            toolCallId: id,
+            input: { targetPath: 'summary', targetLabel: 'Summary', content: id },
+          },
+        })
+      }
+    })
+    expect(result.current.approvalQueue).toHaveLength(2)
+    await act(async () => {
+      expect(await result.current.approveRequest('first')).toBe(true)
+    })
+    await act(async () => {
+      expect(await result.current.approveRequest('second')).toBe(false)
+    })
+    expect(applyMutation).toHaveBeenCalledTimes(1)
+    expect(result.current.activeApproval?.error).toContain('workbench changed')
+  })
+
+  it('keeps a persisted change when delivering the tool result fails', async () => {
+    const rollback = vi.fn()
+    const adapter = {
+      getCurrentSnapshot: () => 'Before',
+      applyMutation: vi.fn().mockResolvedValue({ rollback }),
+    }
+    const { result } = renderHook(() => useAgentChat({ context: mockContext, adapter }))
+    await act(async () => {
+      await capturedOnToolCall?.({
+        toolCall: {
+          toolName: 'tailorResumeSection',
+          toolCallId: 'call',
+          input: { targetPath: 'summary', targetLabel: 'Summary', content: 'After' },
+        },
+      })
+    })
+    mockAddToolOutput.mockImplementationOnce(() => {
+      throw new Error('Transport failed')
+    })
+    await act(async () => {
+      expect(await result.current.approveRequest('call')).toBe(true)
+    })
+    expect(rollback).not.toHaveBeenCalled()
+    expect(result.current.approvalQueue[0].status).toBe('approved')
+  })
+
+  it('continues a queue of independent application changes in order', async () => {
+    const stages: Record<string, string> = { 'application:a': 'SAVED', 'application:b': 'APPLIED' }
+    const applyMutation = vi.fn(async (path: string, value: string) => {
+      const previous = stages[path]
+      stages[path] = value
+      return {
+        rollback: () => {
+          stages[path] = previous
+        },
+      }
+    })
+    const adapter = { getCurrentSnapshot: (path: string) => stages[path], applyMutation }
+    const { result } = renderHook(() =>
+      useAgentChat({
+        context: { page: 'tracker', locale: 'en' },
+        adapter,
+      }),
+    )
+    await act(async () => {
+      for (const id of ['a', 'b']) {
+        await capturedOnToolCall?.({
+          toolCall: {
+            toolName: 'updateApplicationStage',
+            toolCallId: id,
+            input: { applicationId: id, newStage: 'OFFER' },
+          },
+        })
+      }
+    })
+    expect(result.current.activeApproval?.toolCallId).toBe('a')
+    await act(async () => {
+      expect(await result.current.approveRequest('a')).toBe(true)
+    })
+    expect(result.current.activeApproval?.toolCallId).toBe('b')
+    await act(async () => {
+      expect(await result.current.approveRequest('b')).toBe(true)
+    })
+    expect(stages).toEqual({ 'application:a': 'OFFER', 'application:b': 'OFFER' })
+    expect(result.current.activeApproval).toBeUndefined()
+  })
+
+  it('retries a failed inspection after a stream error', async () => {
+    const { result } = renderHook(() => useAgentChat({ context: mockContext }))
+    await act(async () => {
+      await capturedOnToolCall?.({
+        toolCall: {
+          toolName: 'inspectJobPosting',
+          toolCallId: 'inspect',
+          input: { jobPostingId: 'job' },
+        },
+      })
+    })
+    act(() => capturedOnError?.(new Error('Offline')))
+    expect(result.current.toolSteps[0].status).toBe('failed')
+    await act(async () => {
+      await result.current.retryToolStep('inspect')
+    })
+    expect(result.current.toolSteps[0].status).toBe('calling')
+    expect(mockRegenerate).toHaveBeenCalledOnce()
   })
 })

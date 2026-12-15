@@ -38,11 +38,13 @@ import { QuickAddApplicationModal } from './QuickAddApplicationModal'
 import { ApplicationDetailsDrawer } from './ApplicationDetailsDrawer'
 import { sortableKeyboardCoordinates } from '@dnd-kit/sortable'
 import { AlertCircle } from 'lucide-react'
+import { TrackerCopilot } from './TrackerCopilot'
 
 export interface KanbanContainerProps {
   initialApplications: ApplicationWithRelations[]
   lang: string
   dict: Dictionary
+  userId?: string
 }
 
 type OptimisticAction =
@@ -68,12 +70,20 @@ type OptimisticAction =
 
 const COLUMN_ORDER: ApplicationStatus[] = ['SAVED', 'APPLIED', 'INTERVIEWING', 'OFFER', 'REJECTED']
 
-export function KanbanContainer({ initialApplications = [], lang, dict }: KanbanContainerProps) {
+export function KanbanContainer({
+  initialApplications = [],
+  lang,
+  dict,
+  userId,
+}: KanbanContainerProps) {
   const isRtl = lang === 'ar'
   const t = (dict.tracker ?? {}) as Record<string, string | undefined>
 
   // Master server synchronized cards state
   const [cards, setCards] = useState<ApplicationWithRelations[]>(initialApplications || [])
+  const updateCopilotCard = useCallback((card: ApplicationWithRelations) => {
+    setCards((previous) => previous.map((item) => (item.id === card.id ? card : item)))
+  }, [])
   const [, startTransition] = useTransition()
 
   // Optimistic Cards State with React 19 useOptimistic (AC-4)
@@ -502,6 +512,14 @@ export function KanbanContainer({ initialApplications = [], lang, dict }: Kanban
 
   return (
     <div className="space-y-6" data-testid="kanban-tracker-container">
+      {userId && (
+        <TrackerCopilot
+          cards={cards}
+          locale={isRtl ? 'ar' : 'en'}
+          userId={userId}
+          onUpdate={updateCopilotCard}
+        />
+      )}
       {/* Error Toast Notification Banner (AC-4) */}
       {errorMessage && (
         <div
