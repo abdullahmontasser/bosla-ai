@@ -5,12 +5,15 @@ interface MockNextAuthConfig {
   providers?: Array<{
     id?: string
     name?: string
-    authorize?: (credentials: Record<string, unknown>) => Promise<Record<string, unknown> | null>
+    authorize?: (
+      credentials: Record<string, unknown>,
+      request: Request,
+    ) => Promise<Record<string, unknown> | null>
   }>
   callbacks?: {
     jwt?: (params: {
       token: Record<string, unknown>
-      user?: { id?: string }
+      user?: { id?: string; authVersion?: number }
     }) => Promise<Record<string, unknown>>
     session?: (params: {
       session: { user: { email?: string; id?: string }; expires: string }
@@ -40,13 +43,21 @@ vi.mock('@auth/prisma-adapter', () => ({
   PrismaAdapter: vi.fn(() => ({})),
 }))
 
+vi.mock('@/lib/auth/admission', () => ({
+  admissionKey: vi.fn((key: string) => key),
+  clearAdmission: vi.fn(),
+  MINUTE: 60_000,
+  reserveAdmission: vi.fn().mockResolvedValue([]),
+  trustedSource: vi.fn(() => 'fixture'),
+}))
+
 vi.mock('next-auth/providers/credentials', () => ({
   default: vi.fn((options) => options),
 }))
 
 vi.mock('next-auth', () => ({
   default: vi.fn((config) => {
-    capturedConfig = config
+    capturedConfig = config()
     return {
       handlers: {},
       auth: vi.fn(),
@@ -77,7 +88,7 @@ describe('Auth.js v5 credentials configuration (covers: AC-1)', () => {
 
     const token = await jwtCallback({
       token: {},
-      user: { id: 'usr_test_999' },
+      user: { id: 'usr_test_999', authVersion: 0 },
     })
 
     expect(token.sub).toBe('usr_test_999')
@@ -103,7 +114,8 @@ describe('Auth.js v5 credentials configuration (covers: AC-1)', () => {
       if (!provider?.authorize) {
         throw new Error('Authorize function not found on provider')
       }
-      return provider.authorize
+      return (credentials: Record<string, unknown>) =>
+        provider.authorize!(credentials, new Request('https://fixture.example.test'))
     }
 
     it('returns null when credentials are empty or incomplete', async () => {
@@ -125,6 +137,7 @@ describe('Auth.js v5 credentials configuration (covers: AC-1)', () => {
       expect(result).toBeNull()
       expect(prisma.user.findUnique).toHaveBeenCalledWith({
         where: { email: 'missing@careercraft.ai' },
+        select: expect.objectContaining({ authVersion: true, passwordHash: true }),
       })
     })
 
@@ -173,6 +186,7 @@ describe('Auth.js v5 credentials configuration (covers: AC-1)', () => {
         email: 'demo@careercraft.ai',
         name: 'Demo User',
         image: 'https://example.com/avatar.png',
+        authVersion: 3,
         passwordHash: '$2a$10$realhash',
       } as never)
       vi.mocked(bcrypt.compare).mockResolvedValueOnce(true as never)
@@ -187,6 +201,7 @@ describe('Auth.js v5 credentials configuration (covers: AC-1)', () => {
         email: 'demo@careercraft.ai',
         name: 'Demo User',
         image: 'https://example.com/avatar.png',
+        authVersion: 3,
       })
     })
   })

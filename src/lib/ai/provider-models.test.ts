@@ -1,6 +1,5 @@
 import { describe, it, expect } from 'vitest'
 import {
-  validateEndpointUrl,
   filterOpenAiModels,
   filterAnthropicModels,
   filterGeminiModels,
@@ -10,49 +9,6 @@ import {
 } from './provider-models'
 
 describe('provider-models utilities', () => {
-  describe('validateEndpointUrl (SSRF defense, covers: AC-3)', () => {
-    it('accepts valid localhost and remote http/https urls', () => {
-      expect(validateEndpointUrl('http://localhost:11434').valid).toBe(true)
-      expect(validateEndpointUrl('http://127.0.0.1:11434').valid).toBe(true)
-      expect(validateEndpointUrl('https://ollama.my-domain.com').valid).toBe(true)
-    })
-
-    it('blocks cloud metadata IP 169.254.169.254', () => {
-      const res = validateEndpointUrl('http://169.254.169.254/latest/meta-data')
-      expect(res.valid).toBe(false)
-      expect(res.error).toMatch(/metadata/i)
-    })
-
-    it('blocks other 169.254.* addresses', () => {
-      const res = validateEndpointUrl('http://169.254.1.1:8080')
-      expect(res.valid).toBe(false)
-      expect(res.error).toMatch(/metadata/i)
-    })
-
-    it('blocks internal database ports like 5432 and 3306', () => {
-      const pgRes = validateEndpointUrl('http://localhost:5432')
-      expect(pgRes.valid).toBe(false)
-      expect(pgRes.error).toMatch(/5432/i)
-
-      const mysqlRes = validateEndpointUrl('http://127.0.0.1:3306')
-      expect(mysqlRes.valid).toBe(false)
-      expect(mysqlRes.error).toMatch(/3306/i)
-
-      const redisRes = validateEndpointUrl('http://127.0.0.1:6379')
-      expect(redisRes.valid).toBe(false)
-      expect(redisRes.error).toMatch(/6379/i)
-    })
-
-    it('blocks non http/https protocols', () => {
-      expect(validateEndpointUrl('ftp://localhost:11434').valid).toBe(false)
-      expect(validateEndpointUrl('javascript:alert(1)').valid).toBe(false)
-    })
-
-    it('rejects malformed URLs', () => {
-      expect(validateEndpointUrl('not-a-valid-url').valid).toBe(false)
-    })
-  })
-
   describe('model filtering (covers: AC-2)', () => {
     it('filters OpenAI models to chat/generation models only', () => {
       const raw = [

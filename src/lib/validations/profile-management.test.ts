@@ -1,6 +1,5 @@
 import { describe, it, expect } from 'vitest'
 import {
-  AvatarUpdateInputSchema,
   IdentityUpdateInputSchema,
   WorkExperienceCreateSchema,
   EducationCreateSchema,
@@ -10,37 +9,6 @@ import {
 } from './profile'
 
 describe('Profile Validation Schemas (covers: AC-2, AC-4, AC-5)', () => {
-  describe('AvatarUpdateInputSchema (AC-2)', () => {
-    it('accepts null to remove photo', () => {
-      const res = AvatarUpdateInputSchema.safeParse({ image: null })
-      expect(res.success).toBe(true)
-    })
-
-    it('accepts valid small base64 WebP image data URI', () => {
-      const smallDataUri =
-        'data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoBAAEAAQAcJaACdLoAAP7/2wAA'
-      const res = AvatarUpdateInputSchema.safeParse({ image: smallDataUri })
-      expect(res.success).toBe(true)
-    })
-
-    it('rejects non-image data URIs', () => {
-      const invalidUri = 'data:text/plain;base64,SGVsbG8gV29ybGQ='
-      const res = AvatarUpdateInputSchema.safeParse({ image: invalidUri })
-      expect(res.success).toBe(false)
-      if (!res.success) {
-        expect(res.error.issues[0]?.message).toContain('Avatar must be a valid image')
-      }
-    })
-
-    it('rejects image payloads exceeding 50 KB cap', () => {
-      // 51201 bytes = approx 68268 base64 chars
-      const bigBase64 = 'A'.repeat(70000)
-      const bigDataUri = `data:image/webp;base64,${bigBase64}`
-      const res = AvatarUpdateInputSchema.safeParse({ image: bigDataUri })
-      expect(res.success).toBe(false)
-    })
-  })
-
   describe('IdentityUpdateInputSchema (AC-4)', () => {
     it('validates required profileId and fullName', () => {
       const valid = {

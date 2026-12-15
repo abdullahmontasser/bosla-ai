@@ -1,5 +1,6 @@
 'use client'
 
+import { AccountAvatarImage } from '@/components/ui/AccountAvatarImage'
 import * as React from 'react'
 import { useTransition } from 'react'
 import Link from 'next/link'
@@ -75,17 +76,7 @@ export function AccountMenu({
               className="flex w-full items-center gap-2 rounded-full border border-border/70 bg-card/50 p-1 text-start transition-all hover:border-primary/40 hover:bg-accent/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               <div className="flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-full border border-border bg-card text-[10px] font-bold text-foreground">
-                {currentImage ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={currentImage}
-                    alt=""
-                    className="h-full w-full object-cover"
-                    referrerPolicy="no-referrer"
-                  />
-                ) : (
-                  <span aria-hidden>{initials(name, email)}</span>
-                )}
+                <AccountAvatarImage src={currentImage} initials={initials(name, email)} />
               </div>
               <div className="min-w-0 flex-1 px-1">
                 <span className="block truncate text-xs font-semibold text-foreground">
@@ -103,17 +94,7 @@ export function AccountMenu({
               aria-label={isAr ? 'قائمة الحساب' : 'Account menu'}
               className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-full border border-border bg-card text-[10px] font-bold text-foreground transition-colors hover:border-primary/40 hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
             >
-              {currentImage ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  src={currentImage}
-                  alt=""
-                  className="h-full w-full object-cover"
-                  referrerPolicy="no-referrer"
-                />
-              ) : (
-                <span aria-hidden>{initials(name, email)}</span>
-              )}
+              <AccountAvatarImage src={currentImage} initials={initials(name, email)} />
             </button>
           )}
         </DropdownMenuTrigger>

@@ -1,12 +1,13 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { connection } from 'next/server'
 import { ArrowLeft } from 'lucide-react'
 import { isSupportedLocale } from '@/lib/i18n/config'
 import { BrandMark } from '@/components/landing/BrandMark'
 import { LanguageSwitcher, ThemeSwitcher } from '@/components/ui'
 import { VerifyEmailCard } from '@/components/auth/VerifyEmailCard'
-import { verifyEmailToken } from '@/lib/auth/email-verification'
+import { canVerifyEmail } from '@/lib/auth/email-verification'
 import { getAuthCopy } from '@/components/auth/copy'
 
 export const instant = false
@@ -32,20 +33,8 @@ export default async function VerifyEmailPage({ params, searchParams }: VerifyEm
   const token = typeof query.token === 'string' ? query.token : ''
   const copy = getAuthCopy(lang)
 
-  let status: 'success' | 'failed' | 'expired' = 'failed'
-  let errorMessage: string | undefined
-
-  if (email && token) {
-    const res = await verifyEmailToken(email, token)
-    if (res.success) {
-      status = 'success'
-    } else {
-      status = res.error?.includes('expired') ? 'expired' : 'failed'
-      errorMessage = res.error
-    }
-  } else {
-    errorMessage = 'Missing verification parameters. Request a new verification link below.'
-  }
+  await connection()
+  const available = await canVerifyEmail(email, token)
 
   return (
     <div className="flex min-h-svh flex-col bg-background text-foreground">
@@ -84,7 +73,11 @@ export default async function VerifyEmailPage({ params, searchParams }: VerifyEm
             </Link>
           </div>
 
-          <VerifyEmailCard lang={lang} email={email} status={status} errorMessage={errorMessage} />
+          <VerifyEmailCard
+            lang={lang}
+            email={available ? email : undefined}
+            token={available ? token : undefined}
+          />
         </div>
       </main>
     </div>

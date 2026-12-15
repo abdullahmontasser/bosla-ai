@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { connection } from 'next/server'
 import { auth } from '@/auth'
 import { getOrCreateDefaultProfile } from '@/lib/db/profiles'
+import { avatarSource } from '@/lib/profile/avatar-source'
 import { prisma } from '@/lib/prisma'
 import type { Language } from '@prisma/client'
 
@@ -29,7 +30,7 @@ export async function GET(request: NextRequest) {
 
     return NextResponse.json(
       {
-        user,
+        user: user && { ...user, image: avatarSource(user.id, user.image) },
         profile: {
           id: profile.id,
           language: profile.language,

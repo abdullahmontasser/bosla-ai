@@ -26,6 +26,10 @@ vi.mock('bcryptjs', () => ({
   },
 }))
 
+vi.mock('@/lib/auth/account-mail', () => ({
+  requestAccountMail: vi.fn().mockResolvedValue({ success: true }),
+}))
+
 vi.mock('next/headers', () => ({
   headers: vi.fn().mockResolvedValue(new Headers({ 'x-forwarded-for': '127.0.0.1' })),
 }))
@@ -39,14 +43,14 @@ describe('signInCredentials Server Action (covers: AC-1, AC-2)', () => {
     const res1 = await signInCredentials('', 'password')
     expect(res1).toEqual({
       success: false,
-      error: 'Missing email or password',
+      error: 'Check the email and password',
       code: 'invalid_input',
     })
 
     const res2 = await signInCredentials('demo@careercraft.ai', '')
     expect(res2).toEqual({
       success: false,
-      error: 'Missing email or password',
+      error: 'Check the email and password',
       code: 'invalid_input',
     })
   })

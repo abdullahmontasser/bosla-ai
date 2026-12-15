@@ -29,7 +29,8 @@ const mockDict = {
   apiKey: 'API Key',
   apiKeyPlaceholder: 'Enter API key...',
   endpointUrl: 'Endpoint URL',
-  endpointUrlPlaceholder: 'http://localhost:11434',
+  ollamaDisabled: 'Ollama is disabled.',
+  ollamaReconfigure: 'Reconnect Ollama at the approved address.',
   validateAndFetch: 'Validate & Fetch Models',
   validating: 'Validating...',
   selectModel: 'Select Default Model',
@@ -91,20 +92,21 @@ describe('ProviderCard component', () => {
     expect(screen.getByText('Active')).toBeDefined()
   })
 
-  it('renders Ollama card with endpoint URL input instead of password key input (covers: AC-1)', () => {
+  it('displays the approved Ollama endpoint without an editable URL (covers: AC-1)', () => {
     const state: ProviderCardState = {
       provider: 'OLLAMA',
       isConfigured: false,
       maskedKey: null,
       defaultModel: 'llama3.2',
-      endpointUrl: 'http://localhost:11434',
+      endpointUrl: 'http://127.0.0.1:11434',
       isActive: false,
     }
 
     render(<ProviderCard initialState={state} dictionary={mockDict} />)
 
     expect(screen.getByText('Ollama')).toBeDefined()
-    expect(screen.getByLabelText('Endpoint URL')).toBeDefined()
+    expect(screen.getByText('http://127.0.0.1:11434')).toBeDefined()
+    expect(screen.queryByRole('textbox')).toBeNull()
     expect(screen.queryByLabelText('API Key')).toBeNull()
   })
 

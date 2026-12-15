@@ -1,5 +1,6 @@
 'use client'
 
+import { AccountAvatarImage } from '@/components/ui/AccountAvatarImage'
 import React, { useState, useEffect, useRef } from 'react'
 import { useRouter } from 'next/navigation'
 import { Sparkles, AlertCircle, CheckCircle2, Camera, Languages } from 'lucide-react'
@@ -632,16 +633,11 @@ export function ProfileHub({
             {/* Interactive Avatar with Hover Camera Trigger */}
             <div className="relative group shrink-0">
               <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-full border border-border bg-gradient-to-br from-primary/20 via-primary/10 to-transparent text-xs font-bold text-primary shadow-xs transition-transform duration-200 group-hover:scale-105">
-                {user.image ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
-                    src={user.image}
-                    alt={profile.fullName || user.name || (isAr ? 'مرشح' : 'Candidate')}
-                    className="h-full w-full object-cover"
-                  />
-                ) : (
-                  <span aria-hidden="true">{initials}</span>
-                )}
+                <AccountAvatarImage
+                  src={user.image}
+                  initials={initials}
+                  alt={profile.fullName || user.name || (isAr ? 'مرشح' : 'Candidate')}
+                />
               </div>
               <button
                 type="button"

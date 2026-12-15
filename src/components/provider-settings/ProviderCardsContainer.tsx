@@ -13,7 +13,7 @@ export const DEFAULT_CARDS: ProviderCardState[] = (
   isConfigured: false,
   maskedKey: null,
   defaultModel: null,
-  endpointUrl: provider === 'OLLAMA' ? 'http://localhost:11434' : null,
+  endpointUrl: null,
   isActive: false,
 }))
 

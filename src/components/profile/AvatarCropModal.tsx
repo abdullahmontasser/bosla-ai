@@ -1,5 +1,6 @@
 'use client'
 
+import { AccountAvatarImage } from '@/components/ui/AccountAvatarImage'
 import React, { useState, useRef, useEffect, useCallback } from 'react'
 import { Upload, ZoomIn, ZoomOut, RotateCcw, Trash2, Camera, AlertCircle } from 'lucide-react'
 import {
@@ -316,12 +317,7 @@ export function AvatarCropModal({
             <div className="flex w-full flex-col items-center gap-4">
               {/* Current photo or monogram preview */}
               <div className="relative flex h-28 w-28 items-center justify-center overflow-hidden rounded-full border-2 border-dashed border-border bg-gradient-to-br from-primary/15 via-primary/5 to-transparent text-[28px] font-bold text-primary shadow-inner">
-                {currentImage ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={currentImage} alt="" className="h-full w-full object-cover" />
-                ) : (
-                  <span>{userInitials}</span>
-                )}
+                <AccountAvatarImage src={currentImage} initials={userInitials} />
               </div>
 
               {/* Upload trigger button */}

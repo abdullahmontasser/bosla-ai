@@ -1,3 +1,5 @@
+import { Prisma } from '@prisma/client'
+import { projectApplicationResume } from './applications'
 import { prisma } from '@/lib/prisma'
 import { CreateJobPostingSchema, type CreateJobPostingInput } from '@/lib/validations/job-posting'
 
@@ -30,8 +32,8 @@ export async function getJobPostingsByUser(userId: string) {
     include: {
       _count: {
         select: {
-          applications: true,
-          tailoredResumes: true,
+          applications: { where: { userId } },
+          tailoredResumes: { where: { userId } },
         },
       },
     },
@@ -45,23 +47,30 @@ export async function getJobPostingsByUser(userId: string) {
  * Retrieves a single job posting by ID, strictly scoped to userId.
  */
 export async function getJobPostingById(userId: string, jobPostingId: string) {
-  return prisma.jobPosting.findFirst({
-    where: {
-      id: jobPostingId,
-      userId,
-    },
-    include: {
-      applications: true,
-      tailoredResumes: {
-        select: {
-          id: true,
-          title: true,
-          atsScore: true,
-          createdAt: true,
+  const posting = await prisma.$transaction(
+    (db) =>
+      db.jobPosting.findFirst({
+        where: { id: jobPostingId, userId },
+        include: {
+          applications: {
+            where: { userId },
+            include: { tailoredResume: { select: { userId: true, jobPostingId: true } } },
+          },
+          tailoredResumes: {
+            where: { userId },
+            select: { id: true, title: true, atsScore: true, createdAt: true },
+          },
         },
-      },
-    },
-  })
+      }),
+    { isolationLevel: 'RepeatableRead' },
+  )
+  if (!posting) return null
+  return {
+    ...posting,
+    applications: posting.applications.map(({ tailoredResume, ...application }) =>
+      projectApplicationResume(application, tailoredResume),
+    ),
+  }
 }
 
 /**
@@ -69,27 +78,15 @@ export async function getJobPostingById(userId: string, jobPostingId: string) {
  * Rejects deletion if active applications link to this job posting (AC-8).
  */
 export async function deleteJobPosting(userId: string, jobPostingId: string) {
-  const existingApp = await prisma.application.findFirst({
-    where: {
-      userId,
-      jobPostingId,
-    },
-  })
-
-  if (existingApp) {
-    throw new Error(
-      'Cannot delete job posting because it is linked to an active job application card. Remove the application card first.',
-    )
+  try {
+    const result = await prisma.jobPosting.deleteMany({ where: { id: jobPostingId, userId } })
+    return result.count > 0
+  } catch (error) {
+    if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === 'P2003') {
+      throw new Error('This job posting is in use and could not be deleted.')
+    }
+    throw error
   }
-
-  const result = await prisma.jobPosting.deleteMany({
-    where: {
-      id: jobPostingId,
-      userId,
-    },
-  })
-
-  return result.count > 0
 }
 
 /**

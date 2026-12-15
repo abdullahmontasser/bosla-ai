@@ -34,6 +34,7 @@ describe('Provider Settings Server Actions', () => {
   const mockUserId = 'usr_test_123'
 
   beforeEach(() => {
+    vi.stubEnv('OLLAMA_BASE_URL', 'http://127.0.0.1:11434')
     vi.clearAllMocks()
     process.env.ENCRYPTION_KEY = generateEncryptionKey()
   })
@@ -118,7 +119,7 @@ describe('Provider Settings Server Actions', () => {
           iv: null,
           authTag: null,
           defaultModel: 'llama3.2',
-          endpointUrl: 'http://localhost:11434',
+          endpointUrl: 'http://127.0.0.1:11434',
           isActive: false,
           createdAt: new Date(),
           updatedAt: new Date(),
@@ -137,7 +138,7 @@ describe('Provider Settings Server Actions', () => {
 
         const ollama = res.find((r) => r.provider === 'OLLAMA')
         expect(ollama?.isConfigured).toBe(true)
-        expect(ollama?.endpointUrl).toBe('http://localhost:11434')
+        expect(ollama?.endpointUrl).toBe('http://127.0.0.1:11434')
         expect(ollama?.maskedKey).toBeNull()
       }
     })
@@ -220,7 +221,7 @@ describe('Provider Settings Server Actions', () => {
         'http://169.254.169.254/latest/meta-data',
       )
       expect(res).toEqual({
-        error: 'Forbidden endpoint host (metadata address blocked)',
+        error: 'Ollama is unavailable. Check the approved endpoint in settings.',
       })
       expect(mockFetch).not.toHaveBeenCalled()
     })
@@ -331,7 +332,7 @@ describe('Provider Settings Server Actions', () => {
         'http://localhost:5432',
       )
       expect(res).toEqual({
-        error: 'Forbidden endpoint port (5432 is a restricted service port)',
+        error: 'Ollama is unavailable. Check the approved endpoint in settings.',
       })
       expect(prisma.userProviderSetting.upsert).not.toHaveBeenCalled()
     })

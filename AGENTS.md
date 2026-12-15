@@ -47,6 +47,8 @@ Stored in `docs/specs/`. Format: `docs/specs/NNNN-title/index.md`.
 ## Rules
 
 - Always import and use the Prisma client singleton from `src/lib/prisma`, never create a direct instance with `new PrismaClient()`
+- Keep account email tokens private to delivery and confirmation. Use `src/lib/auth` for shared credential admission and session revocation. Use session ownership when reading or changing tracker relations.
+- Use the approved destination and transport in `src/lib/ai/ollama-config.ts` and `src/lib/ai/ollama-transport.ts` for Ollama requests. See [account protection release evidence](docs/specs/0022-account-data-protection-repairs/release-evidence.md) for hosted checks.
 - Next.js App Router: prefer Server Components by default, use `'use client'` only when browser interaction or state is needed
 - Bilingual first: design layout primitives with support for right to left Arabic and left to right English using CSS logical properties (`ms-*`, `me-*`, `ps-*`, `pe-*`, `start-*`, `end-*`, `text-start`). Never write physical `ml-`, `mr-`, `pl-`, `pr-`, `left-`, or `right-`
 - Design system: build all UI to `design.md` adhering strictly to the 3-Tier Design System Tokens (Tier 1: Primitives, Tier 2: Semantics, Tier 3: Components & CVA variants in globals.css)
@@ -70,6 +72,8 @@ Stored in `docs/specs/`. Format: `docs/specs/NNNN-title/index.md`.
   MCP servers: @modelcontextprotocol/server-postgres (recommended)
 
 ## Context files
+
+- [src/lib/profile/AGENTS.md](src/lib/profile/AGENTS.md) documents avatar storage, public delivery, and browser image sources.
 
 - [src/hooks/agent/AGENTS.md](src/hooks/agent/AGENTS.md): Copilot state, approvals, storage, and workbench adapters
 - [src/components/AGENTS.md](src/components/AGENTS.md): UI component library, bilingual primitives, and accessibility conventions

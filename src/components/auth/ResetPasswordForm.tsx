@@ -87,7 +87,7 @@ export function ResetPasswordForm({ lang, token }: ResetPasswordFormProps) {
     if (res.success) {
       setSuccess(true)
     } else {
-      setError(res.error ?? copy.errors.unknown)
+      setError(res.code === 'invalid_link' ? copy.resetLinkInvalid : copy.errors.unknown)
     }
   }
 

@@ -1,0 +1,34 @@
+# Ollama access
+
+## Summary
+
+The person who runs the deployment decides whether the app may reach an Ollama service and gives it one exact address. A user can select a model at that address. This slice covers **AC-6** in the [repair plan](index.md).
+
+## Destination and settings
+
+`OLLAMA_BASE_URL` is a server only setting. When it is absent or invalid, Ollama is unavailable. Accept only an exact `http` origin with a canonical dotted decimal IPv4 literal, an explicit port from 1024 to 65535, and no credentials, query, fragment or path except root. Limit addresses to `127.0.0.1` or an RFC 1918 private address. Reject every other address family and textual alias at the deployment setting boundary. For a local install use `http://127.0.0.1:11434`. A hosted deployment may enable the feature only with a private isolated service and a network policy allowing the app to reach the exact configured address and port. Operator ownership of the destination includes approval of the model data sent to that service.
+
+The provider settings page shows availability and the approved destination to the signed in user when enabled. Remove the editable Ollama URL. Keep the existing endpoints and action argument shape for older clients. A submitted endpoint, if present, must match the configured origin after parsing. A user settings row keeps `endpointUrl` as the canonical origin the user selected and `defaultModel` as their chosen model. The stored URL records which deployment destination the user selected and is never a dial target.
+
+Treat missing endpoints and older values that fail canonical comparison as unavailable for inference, including old `localhost` strings. Keep their model choices and active flags visible with a reconfiguration state. The user explicitly saves the approved current destination before activation or inference. A disabled or stale active provider must surface the normal provider unavailable state and must not silently send material to another provider. Cloud providers continue to source settings from each user's encrypted record and the SDK's existing cloud destinations.
+
+| Surface                                             | Input and access                                                | Values and outcomes                                                                                                                                                                                                                                    |
+| --------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Provider settings page, `getProviderConfigurations` | Signed in account                                               | Enabled status and approved endpoint from deployment config, selection from the account's setting, availability from their comparison.                                                                                                                 |
+| `validateAndFetchModels`                            | Signed in account, provider and optional legacy URL             | Models from the approved service's discovery response, using the existing model name filter. Invalid or disabled returns a generic Ollama unavailable state with zero outbound calls. An enabled service failure returns its generic connection error. |
+| `saveProviderSetting`, `setActiveProvider`          | Signed in account, model and existing action input              | Valid binding and model stored under the account. Activation checks the stored binding against enabled deployment settings before updating flags.                                                                                                      |
+| `getActiveProviderSettings`, `getProviderModel`     | Account owned setting selected by the normal AI action or route | Compare current config against stored binding immediately before model creation and again in the per request transport. Inference destination derives solely from config. Use the existing provider unavailable contracts at call sites.               |
+
+## Transport
+
+Use one Node server transport for discovery and the custom `fetch` option of the existing OpenAI compatible Ollama client. Allow only GET `/api/tags` and POST `/v1/chat/completions` on the configured origin, with no query. Validate the final method, origin and path on every SDK call and retry. Dial the configured IP and port directly using the Node HTTP client with an explicit direct agent, without ambient proxy settings, DNS resolution or redirect following. The configured origin and fixed path are the only inputs to the connection. A redirect, unexpected status or disallowed SDK request is an upstream failure. Never forward cloud credentials to Ollama, and strip redirect and cookie headers from the response exposed to the caller.
+
+Use a three second connect and response header deadline and propagate caller cancellation. For discovery cap the body at 256 KiB and the request at five seconds total. For inference cap request and response bodies at 4 MiB each, with a 15 second stream idle limit and a 120 second total deadline per model call. Enforce response bounds while reading, including streamed responses without a length header. Cancel the body and destroy the underlying request on limit, upstream failure or abort. Use `maxRetries: 0` in AI SDK call options when the resolved provider is Ollama. Keep cloud retry policy intact. Return bounded, generic errors to the client and record outcome categories without URL, key, prompt or response body.
+
+## Build and verification
+
+Trace one synthetic local service through discovery and the existing SDK chat interface. Assert request source and method, and test the application settings action and a normal inference route. In transport tests, substitute a mock dial function and assert zero attempted contact outside the configured destination, including on disallowed input, redirects and a stale stored binding. Prove hostname and unsupported address forms fail before any DNS or transport work. Cover unavailable config, signal cancellation, response size and stream deadlines, and verify the normal cloud provider path. Review every current caller of `getProviderModel` so no Ollama path uses an unguarded client. Verify network policy in an isolated deployment with fixtures only.
+
+## Rationale
+
+One numeric destination keeps local operation and gives the deployment a finite network contract. It avoids DNS changes between validation and connection. Supporting user entered hosts would need a separate design for name resolution, connection pinning and outbound filtering.

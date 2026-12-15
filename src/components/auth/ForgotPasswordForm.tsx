@@ -2,10 +2,11 @@
 
 import * as React from 'react'
 import Link from 'next/link'
-import { AlertCircle, ArrowLeft, ArrowRight, CheckCircle2, Loader2, Mail } from 'lucide-react'
+import { AlertCircle, ArrowLeft, ArrowRight, Loader2, Mail } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { requestPasswordResetAction } from '@/app/actions/password-reset-actions'
+import { PasswordResetAcknowledgement } from './PasswordResetAcknowledgement'
 import { getAuthCopy } from './copy'
 
 export interface ForgotPasswordFormProps {
@@ -17,7 +18,6 @@ export function ForgotPasswordForm({ lang }: ForgotPasswordFormProps) {
   const [email, setEmail] = React.useState('')
   const [pending, setPending] = React.useState(false)
   const [submitted, setSubmitted] = React.useState(false)
-  const [previewUrl, setPreviewUrl] = React.useState<string | null>(null)
   const [error, setError] = React.useState<string | null>(null)
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -32,58 +32,19 @@ export function ForgotPasswordForm({ lang }: ForgotPasswordFormProps) {
     setPending(true)
     setError(null)
 
-    const res = await requestPasswordResetAction(email, lang)
-    setPending(false)
-
-    if (res.success) {
-      setSubmitted(true)
-      if (res.previewUrl) {
-        setPreviewUrl(res.previewUrl)
-      }
-    } else {
-      setError(res.error ?? copy.errors.unknown)
+    try {
+      const res = await requestPasswordResetAction(email, lang)
+      if (res.success) setSubmitted(true)
+      else setError(copy.emailValidation.invalid)
+    } catch {
+      setError(copy.errors.unknown)
+    } finally {
+      setPending(false)
     }
   }
 
   if (submitted) {
-    return (
-      <div className="space-y-5 rounded-[10px] border border-border/80 bg-card p-6 text-center">
-        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
-          <CheckCircle2 className="h-6 w-6" aria-hidden />
-        </div>
-
-        <div className="space-y-1.5">
-          <h2 className="text-[17px] font-bold text-foreground">{copy.forgotPasswordSentTitle}</h2>
-          <p className="text-[13px] leading-relaxed text-muted-foreground">
-            {copy.forgotPasswordSentLead}
-          </p>
-        </div>
-
-        {previewUrl ? (
-          <div className="rounded-[8px] border border-dashed border-primary/40 bg-primary/5 p-3.5 text-start">
-            <p className="text-[11px] font-bold uppercase tracking-wider text-primary">
-              Development Preview Link
-            </p>
-            <a
-              href={previewUrl}
-              className="mt-1.5 block break-all text-[12.5px] font-medium text-foreground underline hover:text-primary"
-            >
-              {previewUrl}
-            </a>
-          </div>
-        ) : null}
-
-        <div className="pt-2">
-          <Link
-            href={`/${lang}/login`}
-            className="inline-flex items-center gap-2 text-[13px] font-semibold text-primary underline-offset-4 hover:underline"
-          >
-            <ArrowLeft className="h-4 w-4 rtl:rotate-180" aria-hidden />
-            <span>{copy.backToLogin}</span>
-          </Link>
-        </div>
-      </div>
-    )
+    return <PasswordResetAcknowledgement copy={copy} lang={lang} />
   }
 
   return (

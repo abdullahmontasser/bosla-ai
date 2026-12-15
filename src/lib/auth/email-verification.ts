@@ -1,144 +1,68 @@
-import { randomBytes } from 'node:crypto'
+import { createHash } from 'node:crypto'
 import { prisma } from '@/lib/prisma'
-import { checkRateLimit, hashClientIdentifier } from '@/lib/telemetry/rate-limiter'
-import { sendVerificationEmail, isEmailConfigured } from '@/lib/email/send-email'
+import {
+  AccountEmailSchema,
+  findCanonicalAccount,
+  isAccountToken,
+  withCanonicalAccount,
+} from './account-record'
 
-const VERIFY_TOKEN_TTL_MS = 24 * 60 * 60 * 1000 // 24 hours
-const VERIFY_RATE_LIMIT_MS = 30 * 60 * 1000 // 30 mins
+export const APP_VERIFICATION_PREFIX = 'bosla-email-v1:'
 
-export interface VerificationTokenResult {
-  success: boolean
-  error?: string
-  previewUrl?: string
+export function hashVerificationToken(userId: string, rawToken: string) {
+  const digest = createHash('sha256')
+    .update(JSON.stringify([APP_VERIFICATION_PREFIX, userId, rawToken]))
+    .digest('hex')
+  return APP_VERIFICATION_PREFIX + digest
 }
 
-export interface VerifyEmailResult {
-  success: boolean
-  error?: string
-}
-
-/**
- * Creates or refreshes a verification token for an email address.
- */
-export async function createEmailVerificationToken(
-  email: string,
-  baseUrl = 'http://localhost:3000',
-  lang = 'en',
-): Promise<VerificationTokenResult> {
-  const normalizedEmail = email.trim().toLowerCase()
-  if (!normalizedEmail) {
-    return { success: false, error: 'Email is required' }
-  }
-
-  // Rate limit check
-  const rateLimitKey = hashClientIdentifier(`verify_req:${normalizedEmail}`)
-  const limitCheck = checkRateLimit(rateLimitKey, 3, VERIFY_RATE_LIMIT_MS)
-  if (!limitCheck.allowed) {
-    return {
-      success: false,
-      error: 'Too many verification requests. Please wait a few minutes.',
-    }
-  }
-
-  // Check user exists
-  const user = await prisma.user.findUnique({
-    where: { email: normalizedEmail },
-    select: { id: true, emailVerified: true },
-  })
-
-  if (!user) {
-    return { success: false, error: 'Account not found' }
-  }
-
-  if (user.emailVerified) {
-    return { success: true }
-  }
-
-  // Delete any old verification tokens for this email
-  await prisma.verificationToken.deleteMany({
-    where: { identifier: normalizedEmail },
-  })
-
-  // Generate 32-byte secure token
-  const token = randomBytes(32).toString('hex')
-  const expires = new Date(Date.now() + VERIFY_TOKEN_TTL_MS)
-
-  await prisma.verificationToken.create({
-    data: {
-      identifier: normalizedEmail,
-      token,
-      expires,
-    },
-  })
-
-  const previewUrl = `${baseUrl}/${lang}/verify-email?token=${token}&email=${encodeURIComponent(normalizedEmail)}`
-
-  // Dispatch email in production or via configured provider
-  await sendVerificationEmail({
-    to: normalizedEmail,
-    verifyUrl: previewUrl,
-    lang,
-  }).catch((err) => {
-    console.error('[Email Verification Send Error]', err)
-  })
-
-  const exposePreview = process.env.NODE_ENV !== 'production' || !isEmailConfigured()
-
-  return {
-    success: true,
-    previewUrl: exposePreview ? previewUrl : undefined,
+export async function canVerifyEmail(email: unknown, token: unknown): Promise<boolean> {
+  const parsed = AccountEmailSchema.safeParse(email)
+  if (!parsed.success || !isAccountToken(token)) return false
+  try {
+    const account = await findCanonicalAccount(parsed.data)
+    if (!account || account.emailVerified) return false
+    const [available] = await prisma.$queryRaw<{ eligible: boolean }[]>`
+      SELECT EXISTS (
+        SELECT 1 FROM verification_tokens WHERE identifier = ${account.email}
+          AND token = ${hashVerificationToken(account.id, token)}
+          AND expires > clock_timestamp() AT TIME ZONE 'UTC'
+      ) AS eligible
+    `
+    return available.eligible
+  } catch {
+    console.warn('[account-verification] eligibility_failed')
+    return false
   }
 }
 
-/**
- * Verifies email address using the provided token.
- */
-export async function verifyEmailToken(email: string, token: string): Promise<VerifyEmailResult> {
-  const normalizedEmail = email.trim().toLowerCase()
-  if (!normalizedEmail || !token) {
-    return { success: false, error: 'Missing email or verification token' }
-  }
+export async function verifyEmailToken(
+  email: unknown,
+  token: unknown,
+): Promise<{ success: boolean }> {
+  const parsed = AccountEmailSchema.safeParse(email)
+  if (!parsed.success || !isAccountToken(token)) return { success: false }
 
-  const record = await prisma.verificationToken.findUnique({
-    where: {
-      identifier_token: {
-        identifier: normalizedEmail,
-        token,
-      },
-    },
-  })
-
-  if (!record) {
-    return { success: false, error: 'Invalid or expired verification link' }
-  }
-
-  if (new Date() > record.expires) {
-    await prisma.verificationToken.delete({
-      where: {
-        identifier_token: {
-          identifier: normalizedEmail,
-          token,
-        },
-      },
+  try {
+    const verified = await withCanonicalAccount(parsed.data, async (db, account) => {
+      if (account.emailVerified) return false
+      const [claim] = await db.$queryRaw<{ now: Date }[]>`
+        WITH claim_time AS MATERIALIZED (SELECT clock_timestamp() AT TIME ZONE 'UTC' AS now)
+        DELETE FROM verification_tokens USING claim_time
+        WHERE identifier = ${account.email} AND token = ${hashVerificationToken(account.id, token)}
+          AND expires > claim_time.now
+        RETURNING claim_time.now
+      `
+      if (!claim) return false
+      await db.user.update({ where: { id: account.id }, data: { emailVerified: claim.now } })
+      await db.verificationToken.deleteMany({
+        where: { identifier: account.email, token: { startsWith: APP_VERIFICATION_PREFIX } },
+      })
+      return true
     })
-    return { success: false, error: 'Verification link has expired. Request a new one.' }
+    return { success: verified === true }
+  } catch {
+    console.warn('[account-verification] update_failed')
+    return { success: false }
   }
-
-  // Mark user verified and delete token
-  await prisma.$transaction([
-    prisma.user.update({
-      where: { email: normalizedEmail },
-      data: { emailVerified: new Date() },
-    }),
-    prisma.verificationToken.delete({
-      where: {
-        identifier_token: {
-          identifier: normalizedEmail,
-          token,
-        },
-      },
-    }),
-  ])
-
-  return { success: true }
 }

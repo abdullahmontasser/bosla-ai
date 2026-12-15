@@ -49,13 +49,12 @@ describe('agent actions', () => {
   })
 
   it('moves an application using the session user and target column order', async () => {
-    mocks.applicationFind.mockResolvedValue({ sortOrder: 2000 })
     mocks.move.mockResolvedValue({ id: 'app' })
     expect(await moveAgentApplication('app', 'OFFER')).toEqual({
       success: true,
       application: { id: 'app' },
     })
-    expect(mocks.move).toHaveBeenCalledWith('user-1', 'app', 'OFFER', 3000)
+    expect(mocks.move).toHaveBeenCalledWith('user-1', 'app', 'OFFER')
   })
 
   it('saves facts only to the user default profile', async () => {

@@ -3,7 +3,6 @@
 import { auth } from '@/auth'
 import { prisma } from '@/lib/prisma'
 import { updateApplicationStatusAndOrder } from '@/lib/db/applications'
-import { calculateSortOrder } from '@/lib/kanban-utils'
 import { SaveMemoryFactArgsSchema, UpdateApplicationStageArgsSchema } from '@/lib/validations/agent'
 import { z } from 'zod'
 
@@ -14,16 +13,10 @@ export async function moveAgentApplication(applicationId: string, newStage: stri
   if (!parsed.success) return { success: false as const, error: 'Invalid application stage' }
 
   try {
-    const last = await prisma.application.findFirst({
-      where: { userId: session.user.id, status: parsed.data.newStage },
-      orderBy: { sortOrder: 'desc' },
-      select: { sortOrder: true },
-    })
     const application = await updateApplicationStatusAndOrder(
       session.user.id,
       applicationId,
       parsed.data.newStage,
-      calculateSortOrder(last?.sortOrder, null),
     )
     return { success: true as const, application }
   } catch {

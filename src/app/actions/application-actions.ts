@@ -31,10 +31,10 @@ export async function getApplications(): Promise<{
   try {
     const applications = await dbGetApplications(session.user.id)
     return { success: true, applications }
-  } catch (err) {
+  } catch {
     return {
       success: false,
-      error: err instanceof Error ? err.message : 'Failed to fetch applications',
+      error: 'Failed to fetch applications',
       applications: [],
     }
   }

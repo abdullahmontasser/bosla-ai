@@ -34,7 +34,7 @@ _These are recommendations to keep your build orderly, not requirements. Skip an
 | 21  | Tailor studio monolith deconstruction         | Slice 9    | done        |
 | 22  | Candidate profile and ingestion clean code    | Slice 9    | done        |
 | 23  | Design system showcase and visual QA          | Slice 9    | done        |
-| 24  | Account and data protection repairs           | Slice 10   | planned     |
+| 24  | Account and data protection repairs           | Slice 10   | in-progress |
 | 25  | Site reliability and output accuracy          | Slice 10   | planned     |
 
 ## Foundations
@@ -408,13 +408,27 @@ Update the living design system workbench at /design-system to showcase the 3 ti
 
 ## Slice 10: Audit follow up
 
-### 24. Account and data protection repairs · planned · GA · needs a decision
+### 24. Account and data protection repairs · in-progress · GA
+
+spec [0022](../specs/0022-account-data-protection-repairs/index.md)
 
 Close the account, tenant and provider security findings in the [audit backlog](../audits/codebase-optimization/2026-12-15-evidence-audit/14-prioritized-backlog.md) (OPT-007, OPT-008, OPT-009, OPT-016, OPT-017, OPT-019). Include the Astra review finding about untrusted language values entering account email HTML.
 
 **Done when:** users cannot access another account's records, recovery links remain private and single use, account emails use safe links, and login, uploads and provider access respect the intended security boundaries. Verify the affected flows with synthetic accounts and inputs.
 
-- [ ] Design it (spec): `/architect account and data protection repairs`
+- [x] Design it (spec): `/architect account and data protection repairs`
+- [ ] Build it: `/develop account and data protection repairs`
+  - [x] Protect localized recovery and verification mail, commit token claims, and revoke old sessions. AC-1, AC-2, AC-7.
+  - [x] Enforce tracker relation ownership and prevent exposure through legacy links. AC-3.
+  - [x] Serve validated raster avatars and enforce shared credential admission. AC-4, AC-5.
+  - [x] Limit Ollama discovery and inference to the deployment approved destination. AC-6.
+  - [ ] Capture release evidence with synthetic accounts, inputs and provider fixtures. AC-1 through AC-7.
+- [ ] Verify it: `/check verify account and data protection repairs`
+- [ ] Test it: `/test account and data protection repairs`
+- [ ] Review it (fresh model): `/check review account and data protection repairs`
+- [x] Document it: `/document account and data protection repairs`
+
+code in [account auth](../../src/lib/auth), [tracker](../../src/lib/db/applications.ts), [avatar route](../../src/app/api/profile/avatar/route.ts), and [Ollama transport](../../src/lib/ai/ollama-transport.ts)
 
 ### 25. Site reliability and output accuracy · planned · needs a decision
 
@@ -434,6 +448,7 @@ Out of scope for the current build pass, kept so the plan stays honest.
 - **Browser extension**: direct job posting capture from job boards · needs a decision
 - **Automated job application bots**: auto apply scripts for job platforms · needs a decision
 - **Team workspace sharing**: mentor and peer review sharing · needs a decision
+- **OAuth email based account linking policy**: review provider email trust and the first link flow · from spec 0022
 - **Resume health score history and trends**: past audit snapshots and a score chart · from spec 0014
 
 ## Legend

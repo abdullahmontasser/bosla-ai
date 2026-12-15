@@ -48,6 +48,10 @@ interface AuthCopy {
   verifyEmailTitle: string
   verifyEmailSuccess: string
   verifyEmailFailed: string
+  verifyEmailPrompt: string
+  verifyEmailSent: string
+  resetLinkInvalid: string
+  resetLinkRequestNew: string
   goToWorkspace: string
   resendVerification: string
   terms: string
@@ -140,7 +144,11 @@ const en: AuthCopy = {
   resetSuccess: 'Your password has been reset successfully. You can now sign in.',
   verifyEmailTitle: 'Verify your email',
   verifyEmailSuccess: 'Your email address has been verified successfully.',
-  verifyEmailFailed: 'Verification link has expired or is invalid.',
+  verifyEmailFailed: 'This verification link is invalid, expired, or already used.',
+  verifyEmailPrompt: 'Confirm that this email address belongs to you.',
+  verifyEmailSent: 'If this address can be verified, you’ll receive an email with instructions.',
+  resetLinkInvalid: 'This reset link is invalid, expired, or already used.',
+  resetLinkRequestNew: 'Request a new password reset link.',
   goToWorkspace: 'Go to workspace',
   resendVerification: 'Resend verification email',
   terms:
@@ -236,7 +244,11 @@ const ar: AuthCopy = {
   resetSuccess: 'تمت إعادة تعيين كلمة المرور بنجاح. يمكنك الآن تسجيل الدخول.',
   verifyEmailTitle: 'تأكيد البريد الإلكتروني',
   verifyEmailSuccess: 'تم تأكيد بريدك الإلكتروني بنجاح.',
-  verifyEmailFailed: 'رابط التأكيد منتهي الصلاحية أو غير صالح.',
+  verifyEmailFailed: 'رابط التأكيد غير صالح أو انتهت صلاحيته أو اتستخدم قبل كده.',
+  verifyEmailPrompt: 'أكد إن عنوان البريد الإلكتروني ده يخصك.',
+  verifyEmailSent: 'لو العنوان ده ممكن تأكيده، هيوصلك بريد فيه الخطوات.',
+  resetLinkInvalid: 'رابط إعادة التعيين غير صالح أو انتهت صلاحيته أو اتستخدم قبل كده.',
+  resetLinkRequestNew: 'اطلب رابط جديد لإعادة تعيين كلمة المرور.',
   goToWorkspace: 'الانتقال إلى مساحة العمل',
   resendVerification: 'إعادة إرسال بريد التأكيد',
   terms: 'بالمتابعة أنت توافق على استخدام بوصلة بمسؤولية والحفاظ على سرية بيانات حسابك.',

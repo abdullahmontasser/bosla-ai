@@ -858,6 +858,7 @@ export async function generateHealthRewriteAction(
     try {
       const { object } = await generateObject({
         model,
+        ...(settings.provider === 'OLLAMA' && { maxRetries: 0 }),
         schema: HealthRewriteSchema,
         system: prompts.system,
         prompt: prompts.prompt,

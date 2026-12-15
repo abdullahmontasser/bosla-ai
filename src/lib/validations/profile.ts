@@ -87,21 +87,6 @@ export const IdentityUpdateInputSchema = z.object({
 
 export type IdentityUpdateInput = z.infer<typeof IdentityUpdateInputSchema>
 
-export const AvatarUpdateInputSchema = z.object({
-  image: z
-    .string()
-    .nullable()
-    .refine((val) => {
-      if (val === null || val === '') return true
-      if (!val.startsWith('data:image/')) return false
-      const base64Data = val.split(',')[1] || ''
-      const sizeInBytes = (base64Data.length * 3) / 4
-      return sizeInBytes <= 51200 // 50 KB cap
-    }, 'Avatar must be a valid image under 50 KB'),
-})
-
-export type AvatarUpdateInput = z.infer<typeof AvatarUpdateInputSchema>
-
 export const WorkExperienceCreateSchema = z.object({
   profileId: z.string().min(1, 'Profile ID is required'),
   companyName: z.string().trim().min(1, 'Company name is required'),

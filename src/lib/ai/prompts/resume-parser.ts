@@ -120,6 +120,7 @@ export async function parseResumeWithAi(
   try {
     const { object } = await generateObject({
       model,
+      ...(activeSetting.provider === 'OLLAMA' && { maxRetries: 0 }),
       schema: ResumeExtractionSchema,
       system: RESUME_PARSER_SYSTEM_PROMPT,
       prompt: `Please extract the candidate details from the following resume text:\n\n${rawText}`,

@@ -161,6 +161,7 @@ export async function generateOutreachAction(
 
     const { object } = await generateObject({
       model,
+      ...(activeSettings[0].provider === 'OLLAMA' && { maxRetries: 0 }),
       schema: AiOutreachGeneratedSchema,
       system,
       prompt,
@@ -352,6 +353,7 @@ export async function regenerateOutreachVariantAction(
     if (variant === 'connectionNote') {
       const { object } = await generateObject({
         model,
+        ...(activeSettings[0].provider === 'OLLAMA' && { maxRetries: 0 }),
         schema: AiSingleVariantConnectionNoteSchema,
         system,
         prompt,
@@ -364,6 +366,7 @@ export async function regenerateOutreachVariantAction(
     } else {
       const { object } = await generateObject({
         model,
+        ...(activeSettings[0].provider === 'OLLAMA' && { maxRetries: 0 }),
         schema: AiSingleVariantPitchSchema,
         system,
         prompt,

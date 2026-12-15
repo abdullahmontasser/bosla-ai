@@ -3,8 +3,9 @@ import Credentials from 'next-auth/providers/credentials'
 import GitHub from 'next-auth/providers/github'
 import Google from 'next-auth/providers/google'
 import LinkedIn from 'next-auth/providers/linkedin'
-import { PrismaAdapter } from '@auth/prisma-adapter'
-import bcrypt from 'bcryptjs'
+import { authorizeCredentials } from '@/lib/auth/credentials'
+import { versionedSessionConfig } from '@/lib/auth/session-version'
+import { avatarSource } from '@/lib/profile/avatar-source'
 import { prisma } from '@/lib/prisma'
 
 export type OAuthProviderId = 'github' | 'google' | 'linkedin'
@@ -42,8 +43,13 @@ function oauthProviders(env: Record<string, string | undefined>): NextAuthConfig
   return providers
 }
 
-export const { handlers, auth, signIn, signOut } = NextAuth({
-  adapter: PrismaAdapter(prisma),
+export const { handlers, auth, signIn, signOut } = NextAuth(() => ({
+  ...versionedSessionConfig(),
+  logger: {
+    error(error) {
+      if (error.name !== 'CredentialsSignin') console.warn('[auth] request_failed')
+    },
+  },
   session: { strategy: 'jwt' },
   pages: {
     signIn: '/en/login',
@@ -56,65 +62,35 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
         email: { label: 'Email', type: 'email' },
         password: { label: 'Password', type: 'password' },
       },
-      async authorize(credentials) {
-        if (!credentials?.email || !credentials?.password) {
-          return null
-        }
-
-        const email = String(credentials.email).toLowerCase().trim()
-        const password = String(credentials.password)
-
-        const user = await prisma.user.findUnique({
-          where: { email },
-        })
-
-        if (!user || !user.passwordHash) {
-          return null
-        }
-
-        const isValid = await bcrypt.compare(password, user.passwordHash)
-        if (!isValid) {
-          return null
-        }
-
-        const safeImage =
-          user.image && (user.image.startsWith('data:') || user.image.length > 512)
-            ? `/api/profile/avatar?u=${user.id}`
-            : user.image
-
-        return {
-          id: user.id,
-          email: user.email,
-          name: user.name,
-          image: safeImage,
-        }
-      },
+      authorize: authorizeCredentials,
     }),
     ...oauthProviders(process.env),
   ],
   callbacks: {
-    jwt({ token, user }) {
+    async jwt({ token, user, account }) {
       if (user?.id) {
+        const snapshot = 'authVersion' in user ? user.authVersion : undefined
+        const version =
+          typeof snapshot === 'number'
+            ? snapshot
+            : account?.type === 'credentials'
+              ? undefined
+              : (
+                  await prisma.user.findUnique({
+                    where: { id: user.id },
+                    select: { authVersion: true },
+                  })
+                )?.authVersion
+        if (version === undefined) return null
         token.sub = user.id
+        token.authVersion = version
       }
-      if (
-        typeof token.picture === 'string' &&
-        (token.picture.startsWith('data:') || token.picture.length > 512)
-      ) {
-        token.picture = `/api/profile/avatar?u=${token.sub}`
-      }
+      if (token.sub) token.picture = avatarSource(token.sub, token.picture)
       return token
     },
     session({ session, token }) {
       if (session.user && token.sub) {
         session.user.id = token.sub
-      }
-      if (
-        session.user &&
-        (session.user.image?.startsWith('data:') ||
-          (session.user.image && session.user.image.length > 512))
-      ) {
-        session.user.image = `/api/profile/avatar?u=${session.user.id}`
       }
       return session
     },
@@ -129,4 +105,4 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       return baseUrl
     },
   },
-})
+}))

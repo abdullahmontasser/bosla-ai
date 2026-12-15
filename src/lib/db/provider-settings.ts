@@ -1,3 +1,4 @@
+import { isApprovedOllamaBinding, OLLAMA_UNAVAILABLE } from '@/lib/ai/ollama-config'
 import { prisma } from '@/lib/prisma'
 import { encryptSecret, decryptSecret } from '@/lib/crypto'
 import type { AiProvider } from '@prisma/client'
@@ -44,11 +45,15 @@ export async function upsertProviderSetting(userId: string, input: UpsertProvide
 
   const validated = UpsertProviderSettingSchema.parse(validatedInput)
 
+  if (validated.provider === 'OLLAMA' && !isApprovedOllamaBinding(validated.endpointUrl)) {
+    throw new Error(OLLAMA_UNAVAILABLE)
+  }
+
   let encryptedKey: string | null = null
   let iv: string | null = null
   let authTag: string | null = null
 
-  if (validated.rawApiKey) {
+  if (validated.provider !== 'OLLAMA' && validated.rawApiKey) {
     const encrypted = encryptSecret(validated.rawApiKey)
     encryptedKey = encrypted.encryptedKey
     iv = encrypted.iv
@@ -101,10 +106,15 @@ export async function getActiveProviderSettings(
     },
   })
 
-  return settings.map((setting) => {
+  const available = (setting: (typeof settings)[number]) =>
+    setting.provider !== 'OLLAMA' || isApprovedOllamaBinding(setting.endpointUrl)
+
+  if (settings[0] && !available(settings[0])) return []
+
+  return settings.filter(available).map((setting) => {
     let apiKey: string | null = null
 
-    if (setting.encryptedKey && setting.iv && setting.authTag) {
+    if (setting.provider !== 'OLLAMA' && setting.encryptedKey && setting.iv && setting.authTag) {
       try {
         apiKey = decryptSecret(setting.encryptedKey, setting.iv, setting.authTag)
       } catch {

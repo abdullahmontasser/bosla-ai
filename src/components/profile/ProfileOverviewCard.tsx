@@ -1,5 +1,6 @@
 'use client'
 
+import { AccountAvatarImage } from '@/components/ui/AccountAvatarImage'
 import React, { useState } from 'react'
 import { Camera, Mail, Phone, MapPin, Globe, Sparkles, ExternalLink } from 'lucide-react'
 import { Card, CardContent } from '@/components/ui/card'
@@ -97,12 +98,7 @@ export function ProfileOverviewCard({
             {/* Compact Avatar with hover trigger */}
             <div className="relative group shrink-0">
               <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border border-border/80 bg-gradient-to-br from-primary/20 via-primary/10 to-transparent text-lg font-bold text-primary shadow-2xs transition-transform duration-300 group-hover:scale-102">
-                {user.image ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={user.image} alt={activeName} className="h-full w-full object-cover" />
-                ) : (
-                  <span aria-hidden>{initials}</span>
-                )}
+                <AccountAvatarImage src={user.image} alt={activeName} initials={initials} />
               </div>
 
               <button

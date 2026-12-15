@@ -262,7 +262,8 @@ export interface Dictionary {
     apiKey: string
     apiKeyPlaceholder: string
     endpointUrl: string
-    endpointUrlPlaceholder: string
+    ollamaDisabled: string
+    ollamaReconfigure: string
     validateAndFetch: string
     validating: string
     selectModel: string

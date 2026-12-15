@@ -3,7 +3,9 @@ import { createAnthropic } from '@ai-sdk/anthropic'
 import { createGoogleGenerativeAI } from '@ai-sdk/google'
 import { createGroq } from '@ai-sdk/groq'
 import type { DecryptedProviderSetting } from '@/lib/db/provider-settings'
-import type { streamText } from 'ai'
+import { wrapLanguageModel, type streamText } from 'ai'
+import { approvedOllamaOrigin, isApprovedOllamaBinding, OLLAMA_UNAVAILABLE } from './ollama-config'
+import { ollamaFetch } from './ollama-transport'
 import { DEFAULT_PROVIDER_MODELS } from './provider-models'
 
 export function getProviderModel(
@@ -41,13 +43,54 @@ export function getProviderModel(
     }
 
     case 'OLLAMA': {
-      const endpoint = (setting.endpointUrl || 'http://localhost:11434').replace(/\/+$/, '')
-      const baseURL = endpoint.replace(/\/(api|v1)$/, '') + '/v1'
-      const ollama = createOpenAI({ baseURL, apiKey: 'ollama' })
-      return ollama.chat(modelName)
+      const origin = approvedOllamaOrigin()
+      if (!origin || !isApprovedOllamaBinding(setting.endpointUrl))
+        throw new Error(OLLAMA_UNAVAILABLE)
+      const ollama = createOpenAI({
+        baseURL: origin + '/v1',
+        apiKey: 'ollama',
+        fetch: ollamaFetch(origin),
+      })
+      return wrapLanguageModel({
+        model: ollama.chat(modelName),
+        middleware: {
+          specificationVersion: 'v4',
+          async wrapGenerate({ doGenerate }) {
+            return safeOllamaResult(doGenerate)
+          },
+          async wrapStream({ doStream }) {
+            const result = await safeOllamaResult(doStream)
+            const stream = result.stream.pipeThrough(
+              new TransformStream({
+                transform(part, controller) {
+                  if (part.type === 'error') {
+                    controller.enqueue({ type: 'error', error: ollamaResponseError() })
+                  } else {
+                    controller.enqueue(part)
+                  }
+                },
+              }),
+            )
+            return { ...result, stream }
+          },
+        },
+      })
     }
 
     default:
       throw new Error(`Unsupported AI provider: ${String(setting.provider)}`)
+  }
+}
+
+function ollamaResponseError() {
+  console.warn('[ollama] model_response_failed')
+  return new Error(OLLAMA_UNAVAILABLE)
+}
+
+async function safeOllamaResult<T>(run: () => PromiseLike<T>) {
+  try {
+    return await run()
+  } catch {
+    throw ollamaResponseError()
   }
 }

@@ -6,10 +6,11 @@ import {
   deleteJobPosting,
 } from './job-postings'
 import { prisma } from '@/lib/prisma'
-import type { JobPosting, Application } from '@prisma/client'
+import { Prisma, type JobPosting } from '@prisma/client'
 
 vi.mock('@/lib/prisma', () => ({
   prisma: {
+    $transaction: vi.fn((run) => run(prisma)),
     jobPosting: {
       create: vi.fn(),
       findMany: vi.fn(),
@@ -85,16 +86,15 @@ describe('Job Postings Repository (covers: AC-5, AC-8)', () => {
   })
 
   it('rejects deleting job posting when active application is attached (covers: AC-8)', async () => {
-    vi.mocked(prisma.application.findFirst).mockResolvedValueOnce({
-      id: 'app_1',
-      userId: 'user_1',
-      jobPostingId: 'job_1',
-    } as unknown as Application)
-
-    await expect(deleteJobPosting('user_1', 'job_1')).rejects.toThrow(
-      /Cannot delete job posting because it is linked to an active job application card/,
+    vi.mocked(prisma.jobPosting.deleteMany).mockRejectedValueOnce(
+      new Prisma.PrismaClientKnownRequestError('Foreign key', {
+        code: 'P2003',
+        clientVersion: 'test',
+      }),
     )
-    expect(prisma.jobPosting.deleteMany).not.toHaveBeenCalled()
+    await expect(deleteJobPosting('user_1', 'job_1')).rejects.toThrow(
+      'This job posting is in use and could not be deleted.',
+    )
   })
 
   it('allows deleting job posting when no applications reference it (covers: AC-8)', async () => {

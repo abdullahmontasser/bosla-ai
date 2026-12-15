@@ -123,6 +123,7 @@ export async function generateInterviewPrepAction(
 
     const { object } = await generateObject({
       model,
+      ...(activeSettings[0].provider === 'OLLAMA' && { maxRetries: 0 }),
       schema: AiInterviewPrepFullSchema,
       system,
       prompt,
@@ -346,6 +347,7 @@ export async function regenerateInterviewQuestionAction(
 
     const { object } = await generateObject({
       model,
+      ...(activeSettings[0].provider === 'OLLAMA' && { maxRetries: 0 }),
       schema: AiInterviewQuestionGeneratedSchema,
       system,
       prompt,

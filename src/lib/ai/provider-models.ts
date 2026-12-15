@@ -16,61 +16,6 @@ export const DEFAULT_PROVIDER_MODELS: Record<AiProvider, string> = {
   OLLAMA: 'llama3.2',
 }
 
-const BLOCKED_HOSTS = new Set([
-  '169.254.169.254',
-  'metadata.google.internal',
-  'metadata',
-  'instance-data',
-])
-
-const BLOCKED_PORTS = new Set([
-  22, // SSH
-  25, // SMTP
-  465, // SMTPS
-  587, // Submission
-  3306, // MySQL
-  5432, // PostgreSQL
-  6379, // Redis
-  11211, // Memcached
-  27017, // MongoDB
-  9200, // Elasticsearch
-  9300, // Elasticsearch
-])
-
-/**
- * Validates an Ollama endpoint URL to protect against SSRF.
- * Blocks cloud metadata IPs and sensitive internal database/service ports.
- */
-export function validateEndpointUrl(url: string): { valid: boolean; error?: string } {
-  if (!url || typeof url !== 'string') {
-    return { valid: false, error: 'Endpoint URL is required' }
-  }
-
-  let parsed: URL
-  try {
-    parsed = new URL(url)
-  } catch {
-    return { valid: false, error: 'Invalid URL format' }
-  }
-
-  if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
-    return { valid: false, error: 'URL protocol must be http or https' }
-  }
-
-  const hostname = parsed.hostname.toLowerCase().replace(/^\[|\]$/g, '')
-
-  if (BLOCKED_HOSTS.has(hostname) || hostname.startsWith('169.254.')) {
-    return { valid: false, error: 'Forbidden endpoint host (metadata address blocked)' }
-  }
-
-  const port = parsed.port ? parseInt(parsed.port, 10) : parsed.protocol === 'https:' ? 443 : 80
-  if (BLOCKED_PORTS.has(port)) {
-    return { valid: false, error: `Forbidden endpoint port (${port} is a restricted service port)` }
-  }
-
-  return { valid: true }
-}
-
 /**
  * Filters OpenAI models down to chat and text generation models.
  */

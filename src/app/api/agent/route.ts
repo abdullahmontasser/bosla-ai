@@ -69,6 +69,17 @@ export async function POST(req: NextRequest) {
     )
   }
 
+  const isOllama = activeSettings[0].provider === 'OLLAMA'
+  if (
+    isOllama &&
+    rawMessages.some((message) => message.parts.some((part) => part.type === 'file'))
+  ) {
+    return NextResponse.json(
+      { error: 'Ollama currently supports text messages only' },
+      { status: 400 },
+    )
+  }
+
   let model
   try {
     model = getProviderModel(activeSettings[0])
@@ -101,6 +112,7 @@ export async function POST(req: NextRequest) {
   try {
     const result = streamText({
       model,
+      ...(isOllama && { maxRetries: 0 }),
       system: systemPrompt,
       messages: modelMessages,
       abortSignal: req.signal,
@@ -111,7 +123,7 @@ export async function POST(req: NextRequest) {
       stream: toUIMessageStream({ stream: result.stream }),
     })
   } catch (err) {
-    console.error('Failed to initiate agent stream:', err)
+    console.error('Failed to initiate agent stream:', isOllama ? 'provider_failed' : err)
     return NextResponse.json({ error: 'Failed to start AI agent stream' }, { status: 502 })
   }
 }

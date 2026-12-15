@@ -6,6 +6,7 @@ import { requireSession } from '@/lib/auth/require-session'
 import { WorkspaceHeader } from '@/components/workspace'
 import { getOrCreateDefaultProfile } from '@/lib/db/profiles'
 import { getActiveResumeLanguage } from '@/lib/i18n/resume-language'
+import { avatarSource } from '@/lib/profile/avatar-source'
 import { prisma } from '@/lib/prisma'
 import { ProfileHub, type ProfileData } from '@/components/profile/ProfileHub'
 import { HealthProfileCard } from '@/components/health/HealthProfileCard'
@@ -57,7 +58,7 @@ export default async function ProfilePage({
       id: userId,
       name: user?.name,
       email: user?.email || '',
-      image: user?.image,
+      image: user ? avatarSource(user.id, user.image) : null,
     },
     profile: {
       id: profile.id,

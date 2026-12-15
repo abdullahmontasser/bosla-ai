@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { NextRequest } from 'next/server'
 import { GET as getProfile } from './route'
+import sharp from 'sharp'
 import { PATCH as updateAvatar } from './avatar/route'
 import { PUT as updateIdentity } from './identity/route'
 import { POST as createExperience } from './experiences/route'
@@ -163,8 +164,12 @@ describe('Profile API Route Handlers (covers: AC-1, AC-2, AC-4, AC-5, AC-7)', ()
         user: { id: 'usr_test_1' },
       } as never)
 
-      const validUri =
-        'data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoBAAEAAQAcJaACdLoAAP7/2wAA'
+      const pixels = await sharp({
+        create: { width: 8, height: 8, channels: 3, background: '#123456' },
+      })
+        .webp()
+        .toBuffer()
+      const validUri = 'data:image/webp;base64,' + pixels.toString('base64')
       vi.mocked(profileDb.updateUserAvatar).mockResolvedValueOnce({
         id: 'usr_test_1',
         image: validUri,
@@ -179,8 +184,11 @@ describe('Profile API Route Handlers (covers: AC-1, AC-2, AC-4, AC-5, AC-7)', ()
 
       const json = await res.json()
       expect(json.success).toBe(true)
-      expect(json.image).toBe(validUri)
-      expect(profileDb.updateUserAvatar).toHaveBeenCalledWith('usr_test_1', validUri)
+      expect(json.image).toMatch(/^\/api\/profile\/avatar\?u=usr_test_1&v=2/)
+      expect(profileDb.updateUserAvatar).toHaveBeenCalledWith(
+        'usr_test_1',
+        expect.stringMatching(/^data:image\/webp;base64,/),
+      )
     })
 
     it('allows removing the avatar photo', async () => {

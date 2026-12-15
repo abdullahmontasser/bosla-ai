@@ -33,7 +33,10 @@ export async function enhanceProjectDescriptionAction(
 
   try {
     const activeSettings = await getActiveProviderSettings(session.user.id)
-    if (activeSettings.length > 0 && activeSettings[0].apiKey) {
+    if (
+      activeSettings.length > 0 &&
+      (activeSettings[0].provider === 'OLLAMA' || activeSettings[0].apiKey)
+    ) {
       const model = getProviderModel(activeSettings[0])
 
       const system = isAr
@@ -56,6 +59,7 @@ Provide an enhanced, high-impact professional project description in 2-3 sentenc
 
       const result = await generateText({
         model,
+        ...(activeSettings[0].provider === 'OLLAMA' && { maxRetries: 0 }),
         system,
         prompt,
         temperature: 0.4,
@@ -93,7 +97,10 @@ export async function enhanceProfileSummaryAction(
 
   try {
     const activeSettings = await getActiveProviderSettings(session.user.id)
-    if (activeSettings.length > 0 && activeSettings[0].apiKey) {
+    if (
+      activeSettings.length > 0 &&
+      (activeSettings[0].provider === 'OLLAMA' || activeSettings[0].apiKey)
+    ) {
       const model = getProviderModel(activeSettings[0])
 
       const system = isAr
@@ -114,6 +121,7 @@ Provide an enhanced 3-4 sentence executive resume summary. Return pure text with
 
       const result = await generateText({
         model,
+        ...(activeSettings[0].provider === 'OLLAMA' && { maxRetries: 0 }),
         system,
         prompt,
         temperature: 0.4,
@@ -155,7 +163,10 @@ export async function enhanceExperienceBulletAction(
 
   try {
     const activeSettings = await getActiveProviderSettings(session.user.id)
-    if (activeSettings.length > 0 && activeSettings[0].apiKey) {
+    if (
+      activeSettings.length > 0 &&
+      (activeSettings[0].provider === 'OLLAMA' || activeSettings[0].apiKey)
+    ) {
       const model = getProviderModel(activeSettings[0])
 
       const system = isAr
@@ -176,6 +187,7 @@ Rewrite this bullet into a single high-impact professional achievement bullet st
 
       const result = await generateText({
         model,
+        ...(activeSettings[0].provider === 'OLLAMA' && { maxRetries: 0 }),
         system,
         prompt,
         temperature: 0.4,

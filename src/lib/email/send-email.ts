@@ -1,9 +1,3 @@
-/**
- * Production email delivery client for transactional auth notifications.
- * Uses native fetch to call transactional email providers (Resend API) without
- * heavy runtime dependencies, and provides developer preview logging when keys are unset.
- */
-
 export interface SendEmailPayload {
   to: string
   subject: string
@@ -23,58 +17,50 @@ export interface VerificationEmailOptions {
   lang?: string
 }
 
-export function isEmailConfigured(env = process.env): boolean {
-  return Boolean(env.RESEND_API_KEY)
+export function getEmailSender(env: Record<string, string | undefined> = process.env) {
+  const apiKey = env.RESEND_API_KEY?.trim()
+  const from = env.EMAIL_FROM?.trim()
+  if (!apiKey || !/^re_[a-zA-Z0-9_-]+$/.test(apiKey) || !from) return null
+  const address = /^(?:[^<>\r\n]+ <([^<>]+)>|([^<>]+))$/.exec(from)
+  if (!address || !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(address[1] ?? address[2])) return null
+  return { apiKey, from }
 }
 
-/**
- * Dispatches an email using configured transactional delivery or dev fallback.
- */
+type EmailSender = NonNullable<ReturnType<typeof getEmailSender>>
+type DeliveryOutcome = 'sent' | 'rejected' | 'network_failed' | 'timed_out'
+
 export async function sendTransactionalEmail(
   payload: SendEmailPayload,
-  env = process.env,
-): Promise<{ success: boolean; id?: string; error?: string }> {
-  const apiKey = env.RESEND_API_KEY
-  const from = env.EMAIL_FROM || 'Bosla AI <noreply@careercraft.ai>'
-
-  if (!apiKey) {
-    if (env.NODE_ENV !== 'production') {
-      console.info(
-        `[Transactional Email Preview] To: ${payload.to} | Subject: "${payload.subject}"\n${payload.text}`,
-      )
-    }
-    return { success: true, id: 'preview-simulated-id' }
-  }
-
+  { apiKey, from }: EmailSender,
+  deliver = fetch,
+): Promise<DeliveryOutcome> {
+  const deadline = AbortSignal.timeout(5000)
   try {
-    const res = await fetch('https://api.resend.com/emails', {
+    const res = await deliver('https://api.resend.com/emails', {
       method: 'POST',
+      redirect: 'error',
+      signal: deadline,
       headers: {
         Authorization: `Bearer ${apiKey}`,
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({
-        from,
-        to: [payload.to],
-        subject: payload.subject,
-        html: payload.html,
-        text: payload.text,
-      }),
+      body: JSON.stringify({ ...payload, from, to: [payload.to] }),
     })
-
-    if (!res.ok) {
-      const errorText = await res.text()
-      console.error(`[Email Delivery Failure] ${res.status}: ${errorText}`)
-      return { success: false, error: `Delivery failed with status ${res.status}` }
-    }
-
-    const data = (await res.json()) as { id?: string }
-    return { success: true, id: data.id }
-  } catch (error) {
-    const message = error instanceof Error ? error.message : 'Unknown network failure'
-    console.error(`[Email Delivery Error] ${message}`)
-    return { success: false, error: message }
+    return res.ok ? 'sent' : 'rejected'
+  } catch {
+    return deadline.aborted ? 'timed_out' : 'network_failed'
   }
+}
+
+function escapeHtml(value: string) {
+  const entities: Record<string, string> = {
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;',
+  }
+  return value.replace(/[&<>"']/g, (character) => entities[character])
 }
 
 /**
@@ -82,8 +68,9 @@ export async function sendTransactionalEmail(
  */
 export async function sendPasswordResetEmail(
   options: PasswordResetEmailOptions,
-  env = process.env,
+  sender: EmailSender,
 ) {
+  const htmlUrl = escapeHtml(options.resetUrl)
   const isAr = options.lang === 'ar'
   const subject = isAr
     ? 'إعادة تعيين كلمة المرور الخاصة بك في منصة بوصلة'
@@ -109,9 +96,9 @@ export async function sendPasswordResetEmail(
             <h2>طلب إعادة تعيين كلمة المرور</h2>
             <p>مرحباً، تلقينا طلباً لإعادة تعيين كلمة المرور الخاصة بحسابك في منصة بوصلة.</p>
             <p>انقر على الزر أدناه لاختيار كلمة مرور جديدة:</p>
-            <a href="${options.resetUrl}" class="button" target="_blank">إعادة تعيين كلمة المرور</a>
+            <a href="${htmlUrl}" class="button" target="_blank">إعادة تعيين كلمة المرور</a>
             <p>أو انسخ الرابط التالي وألصقه في متصفحك إذا لم يعمل الزر:</p>
-            <p style="word-break: break-all; color: #2563eb; font-size: 13px;">${options.resetUrl}</p>
+            <p style="word-break: break-all; color: #2563eb; font-size: 13px;">${htmlUrl}</p>
             <div class="footer">
               <p>هذا الرابط صالح لمدة ساعة واحدة فقط لضمان أمان حسابك.</p>
               <p>إذا لم تكن قد طلبت إعادة التعيين بنفسك، فيمكنك تجاهل هذه الرسالة بأمان وستظل كلمة مرورك الحالية دون أي تغيير.</p>
@@ -139,9 +126,9 @@ export async function sendPasswordResetEmail(
             <h2>Password reset request</h2>
             <p>Hello, we received a request to reset the password for your Bosla AI workspace.</p>
             <p>Click the button below to choose a new secure password:</p>
-            <a href="${options.resetUrl}" class="button" target="_blank">Reset your password</a>
+            <a href="${htmlUrl}" class="button" target="_blank">Reset your password</a>
             <p>Or paste this link into your browser if the button does not open:</p>
-            <p style="word-break: break-all; color: #2563eb; font-size: 13px;">${options.resetUrl}</p>
+            <p style="word-break: break-all; color: #2563eb; font-size: 13px;">${htmlUrl}</p>
             <div class="footer">
               <p>This secure link expires in 1 hour.</p>
               <p>If you did not request a password reset, you can safely ignore this email. Your password will remain unchanged.</p>
@@ -162,14 +149,18 @@ export async function sendPasswordResetEmail(
       html,
       text,
     },
-    env,
+    sender,
   )
 }
 
 /**
  * Generates and sends a bilingual email verification notification.
  */
-export async function sendVerificationEmail(options: VerificationEmailOptions, env = process.env) {
+export async function sendVerificationEmail(
+  options: VerificationEmailOptions,
+  sender: EmailSender,
+) {
+  const htmlUrl = escapeHtml(options.verifyUrl)
   const isAr = options.lang === 'ar'
   const subject = isAr
     ? 'تأكيد عنوان البريد الإلكتروني لحساب بوصلة'
@@ -194,9 +185,9 @@ export async function sendVerificationEmail(options: VerificationEmailOptions, e
             <div class="logo">بوصلة AI</div>
             <h2>تأكيد بريدك الإلكتروني</h2>
             <p>أهلاً بك في بوصلة. يرجى تأكيد بريدك الإلكتروني لتفعيل جميع خصائص مساحة العمل الخاصة بك.</p>
-            <a href="${options.verifyUrl}" class="button" target="_blank">تأكيد البريد الإلكتروني</a>
+            <a href="${htmlUrl}" class="button" target="_blank">تأكيد البريد الإلكتروني</a>
             <p>رابط التأكيد:</p>
-            <p style="word-break: break-all; color: #2563eb; font-size: 13px;">${options.verifyUrl}</p>
+            <p style="word-break: break-all; color: #2563eb; font-size: 13px;">${htmlUrl}</p>
             <div class="footer">
               <p>هذا الرابط صالح لمدة 24 ساعة.</p>
             </div>
@@ -222,9 +213,9 @@ export async function sendVerificationEmail(options: VerificationEmailOptions, e
             <div class="logo">Bosla AI</div>
             <h2>Verify your email address</h2>
             <p>Welcome to Bosla AI. Please verify your email address to unlock your full career workspace.</p>
-            <a href="${options.verifyUrl}" class="button" target="_blank">Verify email address</a>
+            <a href="${htmlUrl}" class="button" target="_blank">Verify email address</a>
             <p>Verification link:</p>
-            <p style="word-break: break-all; color: #2563eb; font-size: 13px;">${options.verifyUrl}</p>
+            <p style="word-break: break-all; color: #2563eb; font-size: 13px;">${htmlUrl}</p>
             <div class="footer">
               <p>This link is valid for 24 hours.</p>
             </div>
@@ -244,6 +235,6 @@ export async function sendVerificationEmail(options: VerificationEmailOptions, e
       html,
       text,
     },
-    env,
+    sender,
   )
 }

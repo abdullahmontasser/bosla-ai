@@ -147,6 +147,7 @@ export async function POST(req: NextRequest) {
   try {
     const result = streamText({
       model,
+      ...(activeSetting.provider === 'OLLAMA' && { maxRetries: 0 }),
       system: systemPrompt,
       prompt: userPrompt,
       abortSignal: req.signal,
@@ -176,7 +177,10 @@ export async function POST(req: NextRequest) {
         }
       },
       onError: async (error) => {
-        console.error('AI streaming error:', error)
+        console.error(
+          'AI streaming error:',
+          activeSetting.provider === 'OLLAMA' ? 'provider_failed' : error,
+        )
         await markResumeFailed(tailoredResume.id)
       },
     })
@@ -188,7 +192,10 @@ export async function POST(req: NextRequest) {
       },
     })
   } catch (err) {
-    console.error('Failed to initiate AI stream:', err)
+    console.error(
+      'Failed to initiate AI stream:',
+      activeSetting.provider === 'OLLAMA' ? 'provider_failed' : err,
+    )
     await markResumeFailed(tailoredResume.id)
 
     return NextResponse.json({ error: 'Failed to start AI generation stream' }, { status: 502 })

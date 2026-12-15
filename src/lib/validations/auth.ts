@@ -243,6 +243,7 @@ export const SignInSchema = z.object({
     .trim()
     .toLowerCase()
     .min(1, 'Email is required')
+    .max(254, 'Email address is too long')
     .email('Enter a valid email address'),
   password: z.string().min(1, 'Password is required').max(72, 'Password is too long'),
 })

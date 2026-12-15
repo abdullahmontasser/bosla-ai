@@ -67,6 +67,7 @@ Guidelines:
 
         const { object } = await generateObject({
           model,
+          ...(activeSettings[0]!.provider === 'OLLAMA' && { maxRetries: 0 }),
           schema: CategorizeSchema,
           system: systemPrompt,
           prompt: `Categorize the following skills:\n${rawSkills.join(', ')}`,

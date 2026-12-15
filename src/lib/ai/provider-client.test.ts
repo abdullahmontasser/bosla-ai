@@ -3,7 +3,9 @@ import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { getProviderModel } from './provider-client'
 import type { DecryptedProviderSetting } from '@/lib/db/provider-settings'
 
-const mockOpenAIModel = Object.assign(vi.fn(), { chat: vi.fn() })
+const mockOpenAIModel = Object.assign(vi.fn(), {
+  chat: vi.fn(() => ({ specificationVersion: 'v4' })),
+})
 const mockAnthropicModel = vi.fn()
 const mockGoogleModel = vi.fn()
 const mockGroqModel = vi.fn()
@@ -32,6 +34,7 @@ vi.mock('@ai-sdk/groq', () => ({
 describe('getProviderModel (covers: AC-5)', () => {
   beforeEach(() => {
     vi.clearAllMocks()
+    vi.stubEnv('OLLAMA_BASE_URL', 'http://127.0.0.1:11434')
   })
 
   it('instantiates OpenAI model with decrypted key and default fallback model', () => {
@@ -102,13 +105,13 @@ describe('getProviderModel (covers: AC-5)', () => {
     expect(mockGroqModel).toHaveBeenCalledWith('llama-3.3-70b-versatile')
   })
 
-  it('instantiates Ollama with custom baseUrl stripping trailing slash', () => {
+  it('instantiates Ollama with a guarded fetch for the approved binding', () => {
     const setting: DecryptedProviderSetting = {
       id: 'set_5',
       provider: 'OLLAMA',
       isActive: true,
       apiKey: null,
-      endpointUrl: 'http://my-ollama:11434/api/',
+      endpointUrl: 'http://127.0.0.1:11434/',
       defaultModel: 'llama3:latest',
       updatedAt: new Date(),
     }
@@ -116,13 +119,14 @@ describe('getProviderModel (covers: AC-5)', () => {
     getProviderModel(setting)
 
     expect(mockCreateOpenAI).toHaveBeenCalledWith({
-      baseURL: 'http://my-ollama:11434/v1',
+      baseURL: 'http://127.0.0.1:11434/v1',
+      fetch: expect.any(Function),
       apiKey: 'ollama',
     })
     expect(mockOpenAIModel.chat).toHaveBeenCalledWith('llama3:latest')
   })
 
-  it('falls back to default ollama baseUrl when none provided', () => {
+  it('rejects a missing Ollama binding before creating a provider client', () => {
     const setting: DecryptedProviderSetting = {
       id: 'set_6',
       provider: 'OLLAMA',
@@ -133,20 +137,7 @@ describe('getProviderModel (covers: AC-5)', () => {
       updatedAt: new Date(),
     }
 
-    getProviderModel(setting)
-
-    expect(mockCreateOpenAI).toHaveBeenCalledWith({
-      baseURL: 'http://localhost:11434/v1',
-      apiKey: 'ollama',
-    })
-    expect(mockOpenAIModel.chat).toHaveBeenCalledWith('llama3.2')
-  })
-
-  it('throws for an unsupported provider', () => {
-    const setting = {
-      provider: 'UNKNOWN_PROVIDER',
-    } as unknown as DecryptedProviderSetting
-
-    expect(() => getProviderModel(setting)).toThrow(/Unsupported AI provider/)
+    expect(() => getProviderModel(setting)).toThrow('Ollama is unavailable')
+    expect(mockCreateOpenAI).not.toHaveBeenCalled()
   })
 })

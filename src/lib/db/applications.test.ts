@@ -7,10 +7,12 @@ import {
   type KanbanCardItem,
 } from './applications'
 import { prisma } from '@/lib/prisma'
-import type { Application } from '@prisma/client'
+import type { Application, Prisma } from '@prisma/client'
 
 vi.mock('@/lib/prisma', () => ({
   prisma: {
+    $transaction: vi.fn((run) => run(prisma)),
+    jobPosting: { findUnique: vi.fn() },
     application: {
       findUnique: vi.fn(),
       findFirst: vi.fn(),
@@ -24,7 +26,11 @@ vi.mock('@/lib/prisma', () => ({
 
 describe('Applications Kanban Repository (covers: AC-7, AC-8)', () => {
   beforeEach(() => {
-    vi.clearAllMocks()
+    vi.resetAllMocks()
+    vi.mocked(prisma.$transaction).mockImplementation((run) =>
+      (run as (tx: Prisma.TransactionClient) => Promise<unknown>)(prisma),
+    )
+    vi.mocked(prisma.jobPosting.findUnique).mockResolvedValue({ id: 'job_1' } as never)
   })
 
   it('rejects creating duplicate application for same job posting (covers: AC-7)', async () => {
@@ -68,7 +74,7 @@ describe('Applications Kanban Repository (covers: AC-7, AC-8)', () => {
   })
 
   it('sets appliedAt timestamp when transitioning to APPLIED stage (covers: AC-7)', async () => {
-    vi.mocked(prisma.application.findFirst).mockResolvedValueOnce({
+    vi.mocked(prisma.application.findUnique).mockResolvedValueOnce({
       id: 'app_1',
       userId: 'user_1',
       status: 'SAVED',
@@ -86,7 +92,7 @@ describe('Applications Kanban Repository (covers: AC-7, AC-8)', () => {
 
     expect(prisma.application.update).toHaveBeenCalledWith(
       expect.objectContaining({
-        where: { id: 'app_1' },
+        where: { id: 'app_1', userId: 'user_1', jobPosting: { userId: 'user_1' } },
         data: expect.objectContaining({
           status: 'APPLIED',
           appliedAt: expect.any(Date),
@@ -96,7 +102,7 @@ describe('Applications Kanban Repository (covers: AC-7, AC-8)', () => {
   })
 
   it('clears appliedAt timestamp when moving back to SAVED (covers: AC-7)', async () => {
-    vi.mocked(prisma.application.findFirst).mockResolvedValueOnce({
+    vi.mocked(prisma.application.findUnique).mockResolvedValueOnce({
       id: 'app_1',
       userId: 'user_1',
       status: 'APPLIED',
@@ -114,7 +120,7 @@ describe('Applications Kanban Repository (covers: AC-7, AC-8)', () => {
 
     expect(prisma.application.update).toHaveBeenCalledWith(
       expect.objectContaining({
-        where: { id: 'app_1' },
+        where: { id: 'app_1', userId: 'user_1', jobPosting: { userId: 'user_1' } },
         data: expect.objectContaining({
           status: 'SAVED',
           appliedAt: null,

@@ -16,6 +16,17 @@ const extraOrigins = (process.env.ALLOWED_DEV_ORIGINS ?? '')
 
 const nextConfig: NextConfig = {
   allowedDevOrigins: [...new Set([...localAddresses, ...extraOrigins])],
+  async headers() {
+    return [
+      {
+        source: '/:lang(ar|en)/:page(reset-password|verify-email)',
+        headers: [
+          { key: 'Referrer-Policy', value: 'no-referrer' },
+          { key: 'Cache-Control', value: 'private, no-store' },
+        ],
+      },
+    ]
+  },
   cacheComponents: true,
   partialPrefetching: true,
   experimental: {

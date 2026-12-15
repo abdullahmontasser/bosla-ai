@@ -2,6 +2,12 @@
 
 import { auth } from '@/auth'
 import { prisma } from '@/lib/prisma'
+import {
+  approvedOllamaOrigin,
+  isApprovedOllamaBinding,
+  OLLAMA_UNAVAILABLE,
+} from '@/lib/ai/ollama-config'
+import { ollamaFetch } from '@/lib/ai/ollama-transport'
 import { decryptSecret } from '@/lib/crypto'
 import type { AiProvider } from '@prisma/client'
 import {
@@ -9,7 +15,6 @@ import {
   deleteProviderSetting as dbDeleteProviderSetting,
 } from '@/lib/db/provider-settings'
 import {
-  validateEndpointUrl,
   filterOpenAiModels,
   filterAnthropicModels,
   filterGeminiModels,
@@ -26,6 +31,7 @@ export interface ProviderCardState {
   endpointUrl: string | null
   isActive: boolean
   isCorrupted?: boolean
+  ollamaState?: 'disabled' | 'available' | 'reconfigure'
 }
 
 export type ActionResponse<T = void> =
@@ -65,6 +71,19 @@ export async function getProviderConfigurations(): Promise<
 
   const cards: ProviderCardState[] = ALL_PROVIDERS.map((provider) => {
     const record = settingsMap.get(provider)
+    if (provider === 'OLLAMA') {
+      const approved = approvedOllamaOrigin()
+      const configured = isApprovedOllamaBinding(record?.endpointUrl)
+      return {
+        provider,
+        isConfigured: configured,
+        maskedKey: null,
+        defaultModel: record?.defaultModel ?? null,
+        endpointUrl: approved,
+        isActive: record?.isActive ?? false,
+        ollamaState: !approved ? 'disabled' : record && !configured ? 'reconfigure' : 'available',
+      }
+    }
     if (!record) {
       return {
         provider,
@@ -73,17 +92,6 @@ export async function getProviderConfigurations(): Promise<
         defaultModel: null,
         endpointUrl: null,
         isActive: false,
-      }
-    }
-
-    if (provider === 'OLLAMA') {
-      return {
-        provider,
-        isConfigured: true,
-        maskedKey: null,
-        defaultModel: record.defaultModel,
-        endpointUrl: record.endpointUrl,
-        isActive: record.isActive,
       }
     }
 
@@ -242,22 +250,19 @@ export async function validateAndFetchModels(
       }
 
       case 'OLLAMA': {
-        const effectiveUrl = endpointUrl?.trim() || 'http://localhost:11434'
-        const validation = validateEndpointUrl(effectiveUrl)
-        if (!validation.valid) {
-          return { error: validation.error || 'Invalid endpoint URL' }
+        const origin = approvedOllamaOrigin()
+        if (!origin || (endpointUrl !== undefined && !isApprovedOllamaBinding(endpointUrl))) {
+          return { error: OLLAMA_UNAVAILABLE }
         }
 
-        const cleanUrl = effectiveUrl.replace(/\/+$/, '')
-        const res = await fetch(`${cleanUrl}/api/tags`, { signal })
-
-        if (!res.ok) {
-          return { error: `Ollama returned status ${res.status}: ${res.statusText}` }
+        try {
+          const res = await ollamaFetch(origin)(origin + '/api/tags', { signal })
+          const data = (await res.json()) as { models?: Array<{ name: string }> }
+          const models = filterOllamaModels(Array.isArray(data?.models) ? data.models : [])
+          return { models }
+        } catch {
+          return { error: 'Could not connect to Ollama.' }
         }
-
-        const data = (await res.json()) as { models?: Array<{ name: string }> }
-        const models = filterOllamaModels(data.models || [])
-        return { models }
       }
 
       default:
@@ -297,11 +302,10 @@ export async function saveProviderSetting(
     return { error: 'Model selection is required' }
   }
 
+  const approved = provider === 'OLLAMA' ? approvedOllamaOrigin() : null
   if (provider === 'OLLAMA') {
-    const effectiveUrl = endpointUrl?.trim() || 'http://localhost:11434'
-    const validation = validateEndpointUrl(effectiveUrl)
-    if (!validation.valid) {
-      return { error: validation.error || 'Invalid endpoint URL' }
+    if (!approved || (endpointUrl !== undefined && !isApprovedOllamaBinding(endpointUrl))) {
+      return { error: OLLAMA_UNAVAILABLE }
     }
   } else if (!rawKey?.trim()) {
     // Commercial provider with no rawKey: verify an existing setting with key is present
@@ -334,14 +338,19 @@ export async function saveProviderSetting(
       provider,
       rawApiKey: rawKey?.trim(),
       defaultModel: selectedModel.trim(),
-      endpointUrl: provider === 'OLLAMA' ? endpointUrl?.trim() || 'http://localhost:11434' : null,
+      endpointUrl: approved,
       isActive: shouldBeActive,
     })
 
     return { success: true }
   } catch (err: unknown) {
     return {
-      error: err instanceof Error ? err.message : 'Failed to save provider settings',
+      error:
+        provider === 'OLLAMA'
+          ? OLLAMA_UNAVAILABLE
+          : err instanceof Error
+            ? err.message
+            : 'Failed to save provider settings',
     }
   }
 }
@@ -373,6 +382,10 @@ export async function setActiveProvider(
     return { error: 'Provider is not configured' }
   }
 
+  if (provider === 'OLLAMA' && !isApprovedOllamaBinding(existing.endpointUrl)) {
+    return { error: OLLAMA_UNAVAILABLE }
+  }
+
   try {
     await prisma.$transaction([
       prisma.userProviderSetting.updateMany({
@@ -385,6 +398,7 @@ export async function setActiveProvider(
             userId,
             provider,
           },
+          ...(provider === 'OLLAMA' && { endpointUrl: existing.endpointUrl }),
         },
         data: {
           isActive: true,
@@ -396,7 +410,12 @@ export async function setActiveProvider(
     return { success: true }
   } catch (err: unknown) {
     return {
-      error: err instanceof Error ? err.message : 'Failed to set active provider',
+      error:
+        provider === 'OLLAMA'
+          ? OLLAMA_UNAVAILABLE
+          : err instanceof Error
+            ? err.message
+            : 'Failed to set active provider',
     }
   }
 }

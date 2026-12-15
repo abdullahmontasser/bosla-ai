@@ -1,8 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { notFound, redirect } from 'next/navigation'
+import { notFound } from 'next/navigation'
 import { AlertCircle, ArrowLeft } from 'lucide-react'
-import { auth } from '@/auth'
 import { connection } from 'next/server'
 import { isSupportedLocale } from '@/lib/i18n/config'
 import { BrandMark } from '@/components/landing/BrandMark'
@@ -30,22 +29,11 @@ export default async function ResetPasswordPage({ params, searchParams }: ResetP
   }
 
   await connection()
-  const session = await auth()
-  if (session?.user) {
-    redirect(`/${lang}/tailor`)
-  }
-
   const query = await searchParams
   const rawToken = typeof query.token === 'string' ? query.token : ''
   const copy = getAuthCopy(lang)
 
-  let verificationResult: { valid: boolean; error?: string } = {
-    valid: false,
-    error: 'Missing or invalid token',
-  }
-  if (rawToken) {
-    verificationResult = await verifyPasswordResetToken(rawToken)
-  }
+  const valid = await verifyPasswordResetToken(rawToken)
 
   return (
     <div className="flex min-h-svh flex-col bg-background text-foreground">
@@ -92,18 +80,14 @@ export default async function ResetPasswordPage({ params, searchParams }: ResetP
           </p>
 
           <div className="mt-7">
-            {verificationResult.valid ? (
+            {valid ? (
               <ResetPasswordForm lang={lang} token={rawToken} />
             ) : (
               <div className="space-y-4 rounded-[10px] border border-destructive/30 bg-destructive/8 p-5 text-center text-destructive">
                 <AlertCircle className="mx-auto h-8 w-8" aria-hidden />
                 <div className="space-y-1">
-                  <p className="text-[14px] font-bold">
-                    {verificationResult.error || 'Invalid or expired reset link'}
-                  </p>
-                  <p className="text-[12.5px] text-muted-foreground">
-                    Please request a new password reset link.
-                  </p>
+                  <p className="text-[14px] font-bold">{copy.resetLinkInvalid}</p>
+                  <p className="text-[12.5px] text-muted-foreground">{copy.resetLinkRequestNew}</p>
                 </div>
                 <div className="pt-2">
                   <Link

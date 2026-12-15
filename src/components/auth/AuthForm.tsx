@@ -142,6 +142,7 @@ export function AuthForm({ lang, mode, callbackUrl, providers, initialError }: A
 
   const messageFor = React.useCallback(
     (code?: AuthErrorCode, defaultMsg?: string) => {
+      if (code === 'invalid_credentials') return copy.errors.invalid_credentials
       if (defaultMsg) return defaultMsg
       if (!code) return copy.errors.unknown
       return copy.errors[code] ?? copy.errors.unknown
@@ -180,6 +181,7 @@ export function AuthForm({ lang, mode, callbackUrl, providers, initialError }: A
     formData.append('password', password)
     if (mode === 'signup') {
       formData.append('name', name)
+      formData.append('lang', lang)
     }
 
     const result =

@@ -7,15 +7,10 @@ import { signIn, signOut } from '@/auth'
 import { getEnabledOAuthProviders, type OAuthProviderId } from '@/auth'
 import { prisma } from '@/lib/prisma'
 import { sanitizeCallbackUrl } from '@/lib/auth/callback-url'
-import {
-  checkRateLimit,
-  hashClientIdentifier,
-  isRateLimited,
-  recordFailedAttempt,
-  clearRateLimit,
-} from '@/lib/telemetry/rate-limiter'
-import { SignUpSchema } from '@/lib/validations/auth'
-import { createEmailVerificationToken } from '@/lib/auth/email-verification'
+import { checkRateLimit, hashClientIdentifier } from '@/lib/telemetry/rate-limiter'
+import { SignInSchema, SignUpSchema } from '@/lib/validations/auth'
+import { requestAccountMail } from '@/lib/auth/account-mail'
+import { trustedSource } from '@/lib/auth/admission'
 
 export type AuthErrorCode =
   | 'invalid_input'
@@ -34,15 +29,10 @@ export interface AuthActionResult {
 
 async function resolveClientIp(): Promise<string> {
   try {
-    const h = await headers()
-    const forwarded = h.get('x-forwarded-for')
-    if (forwarded) return forwarded.split(',')[0]!.trim()
-    const realIp = h.get('x-real-ip')
-    if (realIp) return realIp.trim()
+    return trustedSource(await headers())
   } catch {
-    // Outside request context
+    return 'unknown'
   }
-  return '127.0.0.1'
 }
 
 function isRedirectError(error: unknown): boolean {
@@ -70,35 +60,16 @@ export async function signInCredentials(
     password = String(passwordArg || '')
   }
 
-  const trimmedEmail = email?.trim()
-  if (!trimmedEmail || !password) {
-    return { success: false, error: 'Missing email or password', code: 'invalid_input' }
-  }
-
-  // Rate limiting per IP + email: max 5 failed attempts per 15 minutes before lockout
-  const ip = await resolveClientIp()
-  const rateLimitKey = hashClientIdentifier(`signin:${ip}:${trimmedEmail.toLowerCase()}`)
-  if (isRateLimited(rateLimitKey, 5)) {
-    return {
-      success: false,
-      error: 'Too many login attempts. Please wait a few minutes before trying again.',
-      code: 'too_many_requests',
-    }
+  const parsed = SignInSchema.safeParse({ email, password })
+  if (!parsed.success) {
+    return { success: false, error: 'Check the email and password', code: 'invalid_input' }
   }
 
   try {
-    await signIn('credentials', {
-      email: trimmedEmail,
-      password,
-      redirect: false,
-    })
-    // Reset failed attempts on successful login
-    clearRateLimit(rateLimitKey)
+    await signIn('credentials', { ...parsed.data, redirect: false })
     return { success: true }
   } catch (error) {
     if (isRedirectError(error)) throw error
-    // Track failed login attempt
-    recordFailedAttempt(rateLimitKey, 5, 15 * 60 * 1000)
     if (error instanceof AuthError) {
       return { success: false, error: 'Invalid email or password', code: 'invalid_credentials' }
     }
@@ -107,8 +78,10 @@ export async function signInCredentials(
 }
 
 export async function signUpWithCredentials(
-  inputOrFormData: { name: string; email: string; password: string } | FormData,
+  inputOrFormData: { name: string; email: string; password: string; lang?: string } | FormData,
 ): Promise<AuthActionResult> {
+  const lang =
+    inputOrFormData instanceof FormData ? inputOrFormData.get('lang') : inputOrFormData?.lang
   let name = ''
   let email = ''
   let password = ''
@@ -164,8 +137,7 @@ export async function signUpWithCredentials(
     await prisma.user.create({
       data: { name: validName, email: validEmail, passwordHash },
     })
-    // Seed verification token for the newly registered account
-    await createEmailVerificationToken(validEmail).catch(() => {})
+    await requestAccountMail('verify', validEmail, lang)
   } catch (error) {
     if (isRedirectError(error)) throw error
     if (typeof error === 'object' && error !== null && 'code' in error && error.code === 'P2002') {

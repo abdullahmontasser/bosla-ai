@@ -137,6 +137,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+- Password reset links can be used once. A successful reset signs out existing sessions. Email verification requires confirmation, and both sign in paths share the same attempt limits.
+- The application tracker checks account ownership when it reads or changes linked postings and resumes.
+- Public avatar URLs serve validated raster images. Ollama discovery and inference use the address approved for the deployment.
+
+Local verification passed on PostgreSQL 16.16. Hosted verification is pending. See [release evidence for spec 0022](docs/specs/0022-account-data-protection-repairs/release-evidence.md).
+
 - Built SSRF protections for Ollama endpoints blocking cloud metadata IP addresses and internal database service ports (see spec 0004).
 - Implemented credential masking exposing only the last four characters of decrypted API keys in settings cards (see spec 0004).
 - Enforced session authentication guards across all provider Server Actions returning structured unauthorized responses before accessing the database (see spec 0004).

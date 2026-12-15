@@ -149,6 +149,7 @@ export async function calculateAtsScoreAction(
 
           const aiResult = await generateText({
             model,
+            ...(activeSettings[0].provider === 'OLLAMA' && { maxRetries: 0 }),
             system,
             prompt,
           })
@@ -245,6 +246,7 @@ export async function rewriteBulletWithXyzAction(
 
     const aiResult = await generateText({
       model,
+      ...(activeSettings[0].provider === 'OLLAMA' && { maxRetries: 0 }),
       system,
       prompt,
     })
