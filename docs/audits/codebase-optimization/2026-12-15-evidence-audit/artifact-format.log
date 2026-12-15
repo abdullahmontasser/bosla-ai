@@ -1,0 +1,37 @@
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/00-executive-summary.md 39ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/01-repository-inventory.md 34ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/02-architecture.md 4ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/03-frontend.md 32ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/04-backend.md 5ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/05-database.md 9ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/06-ai-engineering.md 10ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/07-clean-code-and-simplification.md 3ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/08-security.md 21ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/09-performance.md 4ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/10-testing-and-reliability.md 5ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/11-dependencies-and-tooling.md 2ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/12-design-system.md 6ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/13-project-memory.md 8ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/14-prioritized-backlog.md 13ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/15-strong-model-review.md 8ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/16-full-site-follow-up.md 6ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/checkpoint.md 12ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/intent-and-method.md 4ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/analyze.cjs 39ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/extension-probes.cjs 9ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/extension-state-probes.cjs 5ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/probes.cjs 7ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/baseline.json 14ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/coverage.json 50ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/duplicate-signals.json 4ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/eslint-final.json 0ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/eslint-project.json 62ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/eslint.json 61ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/final-verification.json 1ms
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/full-site-coverage.json 1ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/inventory.json 32ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/signals.json 14ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/skills-discovery.json 1ms (unchanged)
+docs/audits/codebase-optimization/2026-12-15-evidence-audit/static-analysis.json 43ms (unchanged)
+Checking formatting...
+All matched files use Prettier code style!

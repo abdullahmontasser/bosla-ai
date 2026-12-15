@@ -53,7 +53,7 @@ describe('Crypto helper (AES 256 GCM)', () => {
     const rawApiKey = 'super-secret-groq-key'
     const payload = encryptSecret(rawApiKey)
 
-    const tamperedTag = '00' + payload.authTag.slice(2)
+    const tamperedTag = (payload.authTag.startsWith('00') ? '01' : '00') + payload.authTag.slice(2)
 
     expect(() => decryptSecret(payload.encryptedKey, payload.iv, tamperedTag)).toThrow()
   })

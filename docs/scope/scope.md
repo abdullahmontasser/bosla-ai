@@ -31,9 +31,11 @@ _These are recommendations to keep your build orderly, not requirements. Skip an
 | 18  | Dedicated career prep and STAR hub            | Slice 8    | in-progress |
 | 19  | 3 tier tokens and editorial layout primitives | Slice 9    | done        |
 | 20  | Agentic UI foundation and tool calling        | Slice 9    | done        |
-| 21  | Tailor studio monolith deconstruction         | Slice 9    | planned     |
-| 22  | Candidate profile and ingestion clean code    | Slice 9    | planned     |
-| 23  | Design system showcase and visual QA          | Slice 9    | planned     |
+| 21  | Tailor studio monolith deconstruction         | Slice 9    | done        |
+| 22  | Candidate profile and ingestion clean code    | Slice 9    | done        |
+| 23  | Design system showcase and visual QA          | Slice 9    | done        |
+| 24  | Account and data protection repairs           | Slice 10   | planned     |
+| 25  | Site reliability and output accuracy          | Slice 10   | planned     |
 
 ## Foundations
 
@@ -356,26 +358,71 @@ Build the 4 AI agent UI primitives (AgentCopilotDrawer, AgentToolStepBadge, Hitl
 - [x] Verify it: `/check verify agentic UI foundation and tool calling`
 - [x] Test it: `/test agentic UI foundation and tool calling`
 
-### 21. Tailor studio monolith deconstruction · needs a decision
+### 21. Tailor studio monolith deconstruction · done
+
+spec [0019](../specs/0019-tailor-studio-deconstruction/index.md)
+code in [src/components/tailor/studio](../../src/components/tailor/studio)
 
 Deconstruct the 4181 line AdaptiveStudioWizard monolith into focused custom hooks (useTailorStream, useTailorHistory, useTailorSteps, useTailorPdfConfig) and compound presentational leaves adhering to the 120 line single responsibility rule.
 **Done when:** AdaptiveStudioWizard is replaced by modular sub components under 120 lines, streaming and PDF generation retain full parity, and all tailor test suites pass clean.
 
-- [ ] Design it (spec): `/architect tailor studio monolith deconstruction`
+- [x] Design it (spec): `/architect tailor studio monolith deconstruction`
+- [x] Build it: `/develop tailor studio monolith deconstruction`
+  - [x] Trace intake through streaming to an editable resume and test partial updates.
+  - [x] Extract history, step transitions, editor sections, ATS and outreach. Test switching and restoration.
+  - [x] Connect preview and export to the same draft. Assert POST fields, fallback and failure recovery.
+- [x] Verify it: `/check verify tailor studio monolith deconstruction`
+- [x] Test it: `/test tailor studio monolith deconstruction`
 
-### 22. Candidate profile and ingestion clean code · needs a decision
+### 22. Candidate profile and ingestion clean code · done
+
+spec [0020](../specs/0020-profile-ingestion-cleanup/index.md)
+code in [src/components/profile](../../src/components/profile)
 
 Refactor the 1720 line ImportResumeModal and 951 line ExperienceCard into domain hooks (useResumeImport, useExperienceForm) and clean leaf cards on the editorial hairline grid.
 **Done when:** resume parsing and experience editing operate without nested card soup, modal state is decoupled into custom hooks, and zero physical direction classes remain.
 
-- [ ] Design it (spec): `/architect candidate profile and ingestion clean code`
+- [x] Design it (spec): `/architect candidate profile and ingestion clean code`
+- [x] Build it: `/develop candidate profile and ingestion clean code`
+  - [x] Trace upload through parse, review and commit with mocked actions.
+  - [x] Split step editors and exercise language, merge, error and reset paths.
+  - [x] Extract experience form and rows. Verify mutations, ordering, RTL spacing and keyboard controls.
+- [x] Verify it: `/check verify candidate profile and ingestion clean code`
+- [x] Test it: `/test candidate profile and ingestion clean code`
 
-### 23. Design system showcase and visual QA · needs a decision
+### 23. Design system showcase and visual QA · done
+
+spec [0021](../specs/0021-design-system-showcase/index.md)
+code in [src/components/design-system](../../src/components/design-system)
 
 Update the living design system workbench at /design-system to showcase the 3 tier tokens, layout primitives, and agentic UI components, backed by automated Vitest component suites and visual QA checks.
 **Done when:** /design-system renders interactive specimens for all tokens, compound primitives, and agent states across both Arabic and English with zero TypeScript errors and passing test suites.
 
-- [ ] Design it (spec): `/architect design system showcase and visual QA`
+- [x] Design it (spec): `/architect design system showcase and visual QA`
+- [x] Build it: `/develop design system showcase and visual QA`
+  - [x] Render both locales with interactive token inspection. Assert inventory coverage.
+  - [x] Compose layout, controls and agent examples. Test state transitions and resets.
+  - [x] Capture and inspect the viewport matrix and run typecheck and tests.
+- [x] Verify it: `/check verify design system showcase and visual QA`
+- [x] Test it: `/test design system showcase and visual QA`
+
+## Slice 10: Audit follow up
+
+### 24. Account and data protection repairs · planned · GA · needs a decision
+
+Close the account, tenant and provider security findings in the [audit backlog](../audits/codebase-optimization/2026-12-15-evidence-audit/14-prioritized-backlog.md) (OPT-007, OPT-008, OPT-009, OPT-016, OPT-017, OPT-019). Include the Astra review finding about untrusted language values entering account email HTML.
+
+**Done when:** users cannot access another account's records, recovery links remain private and single use, account emails use safe links, and login, uploads and provider access respect the intended security boundaries. Verify the affected flows with synthetic accounts and inputs.
+
+- [ ] Design it (spec): `/architect account and data protection repairs`
+
+### 25. Site reliability and output accuracy · planned · needs a decision
+
+Address the remaining open items in the [audit backlog](../audits/codebase-optimization/2026-12-15-evidence-audit/14-prioritized-backlog.md), covering OPT-001 through OPT-026 except the security items in feature 24 and the completed OPT-015. Include the Astra findings on Tailor stream completion, language event loops and restoring older resume snapshots.
+
+**Done when:** saved work survives retries and overlapping edits, Tailor only reports success after saving, language changes load once, and historical resumes restore their own content. Scores, exports and outreach reflect verified user data and the selected language. The remaining usability, performance and maintenance findings have a recorded outcome.
+
+- [ ] Design it (spec): `/architect site reliability and output accuracy`
 
 ## Deferred
 

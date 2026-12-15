@@ -277,8 +277,6 @@ describe('Candidate Profile Components', () => {
 
     it('calls onExperiencesChange when delete is confirmed', async () => {
       const onExperiencesChange = vi.fn()
-      const originalConfirm = window.confirm
-      window.confirm = vi.fn().mockReturnValue(true)
 
       const originalFetch = global.fetch
       global.fetch = vi.fn().mockResolvedValueOnce({
@@ -297,6 +295,7 @@ describe('Candidate Profile Components', () => {
 
       const deleteButtons = screen.getAllByRole('button', { name: 'Delete experience' })
       fireEvent.click(deleteButtons[0]!)
+      fireEvent.click(screen.getByRole('button', { name: 'Delete' }))
 
       await waitFor(() => {
         expect(global.fetch).toHaveBeenCalledWith('/api/profile/experiences/exp_1', {
@@ -305,7 +304,6 @@ describe('Candidate Profile Components', () => {
         expect(onExperiencesChange).toHaveBeenCalledWith([experiences[1]])
       })
 
-      window.confirm = originalConfirm
       global.fetch = originalFetch
     })
   })

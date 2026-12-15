@@ -1,0 +1,3 @@
+{"probe":"OPT-016 production reset preview","result":"REPRODUCED: production/no-mail response exposes a valid reset capability to the requester","credentialsPrinted":false,"networkOrDatabase":false}
+{"probe":"OPT-017 concurrent token claim","result":"REPRODUCED under barrier-free synthetic repository: both callers verify before hashing completes, both unconditional writes succeed","successfulWrites":2,"caveat":"Mocked DB boundary; disposable PostgreSQL concurrency test still required"}
+{"probe":"OPT-019 active avatar format","result":"REPRODUCED: schema accepts active SVG and real GET response returns script markup as image/svg+xml without auth for a known user ID","browserScriptExecution":"not tested","networkOrDatabase":false}

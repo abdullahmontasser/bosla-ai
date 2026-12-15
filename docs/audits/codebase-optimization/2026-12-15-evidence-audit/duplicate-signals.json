@@ -1,0 +1,499 @@
+[
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/tailor/studio/HistoryRail.tsx", 12],
+      ["src/components/tailor/JobPostingForm.tsx", 19]
+    ],
+    "excerpt_sha256": "e476c77d6d5dc635b686a58d3e0e67eb72ad9efef483117568b4d57b174800cf"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/tailor/studio/HistoryRail.tsx", 13],
+      ["src/components/tailor/JobPostingForm.tsx", 20]
+    ],
+    "excerpt_sha256": "02884ac463089f12513767217b4581001e37ad1e89c6ac8ae5e5724c90dbe5f9"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/tailor/studio/HistoryRail.tsx", 14],
+      ["src/components/tailor/JobPostingForm.tsx", 21]
+    ],
+    "excerpt_sha256": "eb5f6766f187c14c08e85b588b3e2c286a4b5419db6564bb96df8ef0f74d1b54"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/tailor/studio/HistoryRail.tsx", 15],
+      ["src/components/tailor/JobPostingForm.tsx", 22]
+    ],
+    "excerpt_sha256": "75ed8368de17310e92e00a0733f675201aaa2023835e4323458ec7059a9b663a"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/hooks/tailor/useTailorHistory.ts", 63],
+      ["src/components/tailor/TailoredHistoryDrawer.tsx", 35]
+    ],
+    "excerpt_sha256": "88c1d64f7a45acd3a5fd76944a34c0c7daef712e3fad55592190093169b4e249"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/hooks/tailor/useTailorHistory.ts", 64],
+      ["src/components/tailor/TailoredHistoryDrawer.tsx", 36]
+    ],
+    "excerpt_sha256": "a641b6a45cc1227116e29400b9d0ce1b65795bf7e58cb8ccbcf5ac059d12a657"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/hooks/tailor/useTailorHistory.ts", 65],
+      ["src/components/tailor/TailoredHistoryDrawer.tsx", 37]
+    ],
+    "excerpt_sha256": "c52908e3e74a1adcbbd678eac8eaee15266070238d8147dd3d36aea38976fc4a"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/[lang]/forgot-password/page.tsx", 37],
+      ["src/app/[lang]/reset-password/page.tsx", 49],
+      ["src/app/[lang]/verify-email/page.tsx", 49]
+    ],
+    "excerpt_sha256": "2318f6e13cd1948887d8aa4890d220d8efa88c771510228b9bf52c28db7cb0f7"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/[lang]/forgot-password/page.tsx", 38],
+      ["src/app/[lang]/reset-password/page.tsx", 50],
+      ["src/app/[lang]/verify-email/page.tsx", 50]
+    ],
+    "excerpt_sha256": "0b017c183d730cd79b7904f8e11f5871c5b9d0b6e0e8c1af69efeb51bc80fa37"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/[lang]/forgot-password/page.tsx", 39],
+      ["src/app/[lang]/reset-password/page.tsx", 51],
+      ["src/app/[lang]/verify-email/page.tsx", 51]
+    ],
+    "excerpt_sha256": "80e68919e022ba097910de6b2d814df3e227d8f8982facc634373fa77838f2d7"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/[lang]/forgot-password/page.tsx", 40],
+      ["src/app/[lang]/reset-password/page.tsx", 52],
+      ["src/app/[lang]/verify-email/page.tsx", 52]
+    ],
+    "excerpt_sha256": "bf0ab252cecfa1b7f2eb69c6e556097511a9a8362775a77fb818d237e70be161"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/[lang]/forgot-password/page.tsx", 41],
+      ["src/app/[lang]/reset-password/page.tsx", 53],
+      ["src/app/[lang]/verify-email/page.tsx", 53]
+    ],
+    "excerpt_sha256": "11475eb26044e9869853c2eb28767f15eed9850ee7037fb7027e3d28b53db07c"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/[lang]/forgot-password/page.tsx", 42],
+      ["src/app/[lang]/reset-password/page.tsx", 54],
+      ["src/app/[lang]/verify-email/page.tsx", 54]
+    ],
+    "excerpt_sha256": "d930b1bafd5451c56f6ac38cdc285f8a90330a358476b6cd55cbcc7407d9419a"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/[lang]/forgot-password/page.tsx", 43],
+      ["src/app/[lang]/reset-password/page.tsx", 55],
+      ["src/app/[lang]/verify-email/page.tsx", 55]
+    ],
+    "excerpt_sha256": "5a8852f583565b68a4bf12e63742fefcb9757a671063cfb711eecb9cf3f1fb42"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/[lang]/forgot-password/page.tsx", 59],
+      ["src/app/[lang]/reset-password/page.tsx", 71],
+      ["src/app/[lang]/verify-email/page.tsx", 71]
+    ],
+    "excerpt_sha256": "ab0eb55a1f4d19d8e6e746f7149028c587ba6b007b4d931c6f56d9bf0895935f"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/[lang]/forgot-password/page.tsx", 60],
+      ["src/app/[lang]/reset-password/page.tsx", 72],
+      ["src/app/[lang]/verify-email/page.tsx", 72]
+    ],
+    "excerpt_sha256": "a4d8a94f563720f38ea0c14fe75287e35bf935886578b76ef58b93f6ba3202e5"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/[lang]/login/page.tsx", 1],
+      ["src/app/[lang]/signup/page.tsx", 1]
+    ],
+    "excerpt_sha256": "ee6411eebf608d4e9ef2a7f0fc70abc357b14d4364d3f452ed686641b2ff8e99"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/[lang]/reset-password/page.tsx", 48],
+      ["src/app/[lang]/verify-email/page.tsx", 48]
+    ],
+    "excerpt_sha256": "bba894a0e139715a0339384e8302cf746d7b005ddff27fe1e9c64f62a98645bd"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/actions/email-verification-actions.ts", 6],
+      ["src/app/actions/password-reset-actions.ts", 10]
+    ],
+    "excerpt_sha256": "523d833a50ef6c3d2d66c51b1ae5eca98bab0cdad10cc78c71cf945ac36cd188"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/actions/interview-prep-actions.ts", 85],
+      ["src/app/actions/outreach-actions.ts", 104]
+    ],
+    "excerpt_sha256": "526280deca48cee27eafe756ceee473a1dc078376bec9d4a6ecb31c198401936"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/actions/interview-prep-actions.ts", 86],
+      ["src/app/actions/outreach-actions.ts", 105]
+    ],
+    "excerpt_sha256": "feae512702f77e62a940f2621c18385a746d93ebbb1b43976c0e0ef319e902fc"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/actions/interview-prep-actions.ts", 87],
+      ["src/app/actions/outreach-actions.ts", 106]
+    ],
+    "excerpt_sha256": "9eaa67604f5d1786c0ed903149643db359e44b5907e2887606c5d8c48d1e2b08"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/app/actions/interview-prep-actions.ts", 90],
+      ["src/app/actions/outreach-actions.ts", 109]
+    ],
+    "excerpt_sha256": "785386d5d3da3c544e8e8b53698d2db9de1dc46658496a5ab78e5ce3b1ad9761"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/AuthForm.tsx", 430],
+      ["src/components/auth/ResetPasswordForm.tsx", 154]
+    ],
+    "excerpt_sha256": "293796d08b04f161883806c9661c6c43258b306e63543be3ed9beb360fcadb61"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/AuthForm.tsx", 431],
+      ["src/components/auth/ResetPasswordForm.tsx", 155]
+    ],
+    "excerpt_sha256": "56d4c9c228e91354a4582cce6f3ec7f0d0515b1019adffa65f5a1921b61b96ee"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/AuthForm.tsx", 460],
+      ["src/components/auth/ResetPasswordForm.tsx", 173]
+    ],
+    "excerpt_sha256": "79034170b61861e940e3662639f4a2513dbf1413884d597db90d3dc9e44cfcec"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/AuthForm.tsx", 461],
+      ["src/components/auth/ResetPasswordForm.tsx", 174]
+    ],
+    "excerpt_sha256": "e047fd06a28182ff024175acf1a649fee4430be6dabe1c378f6f898ce044da79"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/AuthForm.tsx", 462],
+      ["src/components/auth/ResetPasswordForm.tsx", 175]
+    ],
+    "excerpt_sha256": "6aa730a42120c9df7dabeecf2bc7dd7c3d7b4a4a6f71e19427dc3b0038d699ae"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/AuthForm.tsx", 463],
+      ["src/components/auth/ResetPasswordForm.tsx", 176]
+    ],
+    "excerpt_sha256": "6c4f4c7d1351013243aef418cb9c771e5f928695f87c3166c708faed78dd4644"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/AuthForm.tsx", 514],
+      ["src/components/auth/ResetPasswordForm.tsx", 226]
+    ],
+    "excerpt_sha256": "6b9764c6f73db928e80f086ad1fd6b4747d0c42158c8d618eb18938795b61e39"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/AuthForm.tsx", 533],
+      ["src/components/auth/ResetPasswordForm.tsx", 245]
+    ],
+    "excerpt_sha256": "9ccdad0918420b4b1f47cb371c0169b3b14156b1b20045cf70fbc38a17205905"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/AuthForm.tsx", 535],
+      ["src/components/auth/ResetPasswordForm.tsx", 247]
+    ],
+    "excerpt_sha256": "f4182b84b365a8370e598a89c8d19b6542f7d35ae6632889d7743f98140584ac"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/ForgotPasswordForm.tsx", 88],
+      ["src/components/auth/ResetPasswordForm.tsx", 117]
+    ],
+    "excerpt_sha256": "57a2bb6a7d4160747789fa495f12eab48ab6b170007df532a071ad6d1df1a013"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/ForgotPasswordForm.tsx", 89],
+      ["src/components/auth/ResetPasswordForm.tsx", 118]
+    ],
+    "excerpt_sha256": "97ec49c8316c8fcfc917692abaf91201013e452c10be70b32ee444c3120aa301"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/ForgotPasswordForm.tsx", 90],
+      ["src/components/auth/ResetPasswordForm.tsx", 119]
+    ],
+    "excerpt_sha256": "c801001f1731f56c9bb924ed8e8920759395d5d487c4c2548f75a7097ce71c81"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/ForgotPasswordForm.tsx", 91],
+      ["src/components/auth/ResetPasswordForm.tsx", 120]
+    ],
+    "excerpt_sha256": "1084f1894f811145704fe4efb34fadfa5a1bd599bc2f3fc092ca9d8de2ceac34"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/auth/ForgotPasswordForm.tsx", 93],
+      ["src/components/auth/ResetPasswordForm.tsx", 122]
+    ],
+    "excerpt_sha256": "73103cf141446827997bdf6325bd57337e683966eb3a4209427802e7aef24cf6"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/outreach/ConnectionNoteEditor.tsx", 147],
+      ["src/components/outreach/OutreachCard.tsx", 191]
+    ],
+    "excerpt_sha256": "10ef01674b98822eea9335e0b767886922eb920e9ed7906dfb37ce793de18158"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/outreach/ConnectionNoteEditor.tsx", 148],
+      ["src/components/outreach/OutreachCard.tsx", 192]
+    ],
+    "excerpt_sha256": "c5fb93a6627f0bd3fd8f9e9c55f56f075f164659f62baf312250e50b0f39aa23"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/outreach/ConnectionNoteEditor.tsx", 149],
+      ["src/components/outreach/OutreachCard.tsx", 193]
+    ],
+    "excerpt_sha256": "9956d5ba5ec4b2a8458f5e4de217392a3a0cda308de796abd414b0dceb975a10"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/outreach/ConnectionNoteEditor.tsx", 150],
+      ["src/components/outreach/OutreachCard.tsx", 194]
+    ],
+    "excerpt_sha256": "43a68cba0f7cf717714d3b46ed2945c91e5e1b2526b407a32b4cf74ab43c9f63"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/ConnectedAccountsCard.tsx", 19],
+      ["src/components/profile/ProfileOverviewCard.tsx", 31]
+    ],
+    "excerpt_sha256": "83530d168436282b909800f0b8fb0c7bbb30d5068687f3070275521bf39724e5"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/ConnectedAccountsCard.tsx", 20],
+      ["src/components/profile/ProfileOverviewCard.tsx", 32]
+    ],
+    "excerpt_sha256": "32312e838f7be1a6339060a3925a1e8938a72a01921fb941e39b2c96c31c34e6"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/ConnectedAccountsCard.tsx", 21],
+      ["src/components/profile/ProfileOverviewCard.tsx", 33]
+    ],
+    "excerpt_sha256": "02db454a4157f0ef473c6d897daf68064a91bd743372bc119bbe8f820f804b63"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/ConnectedAccountsCard.tsx", 22],
+      ["src/components/profile/ProfileOverviewCard.tsx", 34]
+    ],
+    "excerpt_sha256": "6a3b4ccafb5975eecda275e5aa9545787c5841a8e6602caab26f8a5ac72c487a"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/ConnectedAccountsCard.tsx", 23],
+      ["src/components/profile/ProfileOverviewCard.tsx", 35]
+    ],
+    "excerpt_sha256": "93d7e0fea009532b57920cec43f2917a2962acdc6927c23782dcaebaee17df65"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/ConnectedAccountsCard.tsx", 24],
+      ["src/components/profile/ProfileOverviewCard.tsx", 36]
+    ],
+    "excerpt_sha256": "ccbba42f0917d55d35b4103f7a0f9f59247e775a35abd647622dcd92b1a61467"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/EducationCard.tsx", 154],
+      ["src/components/profile/ProjectsCard.tsx", 183]
+    ],
+    "excerpt_sha256": "3c2a274bb74f29d218d87eb1b020e6ac50b2fa06876814d9d5b29e740f6dee7e"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/EducationCard.tsx", 313],
+      ["src/components/profile/ProjectsCard.tsx", 341]
+    ],
+    "excerpt_sha256": "daed71ea4bcd6ecc6f73985bc908c3125106f2e390ade7493ccb10500e3d2849"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/EducationCard.tsx", 314],
+      ["src/components/profile/ProjectsCard.tsx", 342]
+    ],
+    "excerpt_sha256": "07ee954da9792555631b25c232e48e1e38c1159d2cb4974f06b1b3a7b9983732"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/EducationCard.tsx", 315],
+      ["src/components/profile/ProjectsCard.tsx", 343]
+    ],
+    "excerpt_sha256": "fc64c725a4b33d96aadb1f30cf095400d4a2c771eb981ee26e416b110ea16bd1"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/EducationCard.tsx", 316],
+      ["src/components/profile/ProjectsCard.tsx", 344]
+    ],
+    "excerpt_sha256": "147025ac0808efe8fe2743a25d32fc52260a4e0b9adae2e3dd979bf1e186c5ab"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/EducationCard.tsx", 317],
+      ["src/components/profile/ProjectsCard.tsx", 345]
+    ],
+    "excerpt_sha256": "f050bf08d49b11099684beb587e397f333a209f507f4d60fb8edc5d6e03a3616"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/EducationCard.tsx", 318],
+      ["src/components/profile/ProjectsCard.tsx", 346]
+    ],
+    "excerpt_sha256": "74e70c9681b9607528ee40e5cfbafe289aeeb3e7074d877eb6ac3db598842113"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/EducationCard.tsx", 379],
+      ["src/components/profile/ProjectsCard.tsx", 406]
+    ],
+    "excerpt_sha256": "c94308f3aaba3b5f5a9b5c545c244cd5536450de3d1f28e92660c71c8764dc25"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/EducationCard.tsx", 469],
+      ["src/components/profile/ProjectsCard.tsx", 554]
+    ],
+    "excerpt_sha256": "9983b0cad2bc8d5f1eeb21fd514b6cb13967275275206eedb20ef6f2e42cb0e1"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/ProfileHub.tsx", 75],
+      ["src/components/profile/ProfileOverviewCard.tsx", 68]
+    ],
+    "excerpt_sha256": "8ede13afdec365d8437e8870c8e5fba082b48cb782a1a022424a08eb132b017b"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/profile/ProfileHub.tsx", 76],
+      ["src/components/profile/ProfileOverviewCard.tsx", 69]
+    ],
+    "excerpt_sha256": "603d97c8ab7c11ec2ed8d64093f566dc25a9a05529f8a404dfca4677b526592b"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/tracker/ApplicationDetailsDrawer.tsx", 176],
+      ["src/components/tracker/QuickAddApplicationModal.tsx", 90]
+    ],
+    "excerpt_sha256": "656477502a3d3bd0a5ceeee53d1b5718364f09561e142ca5abe3019fd6e00dc7"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/tracker/ApplicationDetailsDrawer.tsx", 177],
+      ["src/components/tracker/QuickAddApplicationModal.tsx", 91]
+    ],
+    "excerpt_sha256": "f069ced016be774d87d0b29be9a5f7ec877a5432a1b1f199b1c8fd170d5bb52e"
+  },
+  {
+    "lines": 10,
+    "locations": [
+      ["src/components/tracker/KanbanCard.tsx", 85],
+      ["src/components/tracker/QuickAddApplicationModal.tsx", 92]
+    ],
+    "excerpt_sha256": "a3c1fc9c374b04954354ccffdbab6df13fbda7405fb71e433e61980d173562d3"
+  }
+]

@@ -19,6 +19,7 @@ Next.js App Router, TypeScript, PostgreSQL 16, Prisma ORM, Auth.js v5, Vercel AI
 ## Commands
 
 ```bash
+# Use the Node.js version in .nvmrc (Node.js 24)
 # Install dependencies
 npm install
 
@@ -74,3 +75,11 @@ Stored in `docs/specs/`. Format: `docs/specs/NNNN-title/index.md`.
 - [src/components/AGENTS.md](src/components/AGENTS.md): UI component library, bilingual primitives, and accessibility conventions
 
 _Drafted by /audit from the repo, worth a quick human pass. Edit freely: once a line stops matching this draft, later runs treat it as curated and will flag rather than overwrite it._
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

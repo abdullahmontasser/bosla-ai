@@ -1,0 +1,12 @@
+
+ RUN  v5.0.5 /Users/abdullahmontasser/Desktop/projects/bosla-ai
+
+Not implemented: navigation to another Document
+
+ Test Files  131 passed (131)
+      Tests  956 passed (956)
+   Start at  15:57:05
+   Duration  33.94s (environment 45%, tests 28%, import 24%, transform 2%, worker 2%)
+
+    Isolate  131 workers spawned · ~271ms startup each (spawn + environment, per file)
+             at least ~17.46s faster with isolate: false — reuses workers across files instead of one per file

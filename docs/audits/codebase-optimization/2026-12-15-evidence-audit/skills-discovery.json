@@ -1,0 +1,184 @@
+[
+  {
+    "name": "accessibility-engineering",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/accessibility-engineering/SKILL.md",
+    "bytes": 7846,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "api-and-interface-design",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/api-and-interface-design/SKILL.md",
+    "bytes": 14938,
+    "selected": true,
+    "read_scope": "selected methodology sections"
+  },
+  {
+    "name": "browser-testing-with-devtools",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/browser-testing-with-devtools/SKILL.md",
+    "bytes": 14684,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "ci-cd-and-automation",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/ci-cd-and-automation/SKILL.md",
+    "bytes": 11677,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "code-review-and-quality",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/code-review-and-quality/SKILL.md",
+    "bytes": 21762,
+    "selected": true,
+    "read_scope": "selected methodology sections"
+  },
+  {
+    "name": "code-simplification",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/code-simplification/SKILL.md",
+    "bytes": 13719,
+    "selected": true,
+    "read_scope": "selected methodology sections"
+  },
+  {
+    "name": "constraint-driven-development",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/constraint-driven-development/SKILL.md",
+    "bytes": 22205,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "context-engineering",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/context-engineering/SKILL.md",
+    "bytes": 15734,
+    "selected": true,
+    "read_scope": "selected methodology sections"
+  },
+  {
+    "name": "debugging-and-error-recovery",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/debugging-and-error-recovery/SKILL.md",
+    "bytes": 11317,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "deprecation-and-migration",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/deprecation-and-migration/SKILL.md",
+    "bytes": 12839,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "documentation-and-adrs",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/documentation-and-adrs/SKILL.md",
+    "bytes": 13675,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "doubt-driven-development",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/doubt-driven-development/SKILL.md",
+    "bytes": 16755,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "frontend-ui-engineering",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/frontend-ui-engineering/SKILL.md",
+    "bytes": 12573,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "git-workflow-and-versioning",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/git-workflow-and-versioning/SKILL.md",
+    "bytes": 14668,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "idea-refine",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/idea-refine/SKILL.md",
+    "bytes": 9404,
+    "selected": true,
+    "read_scope": "selected methodology sections"
+  },
+  {
+    "name": "incremental-implementation",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/incremental-implementation/SKILL.md",
+    "bytes": 9630,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "interview-me",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/interview-me/SKILL.md",
+    "bytes": 15080,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "observability-and-instrumentation",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/observability-and-instrumentation/SKILL.md",
+    "bytes": 13949,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "performance-optimization",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/performance-optimization/SKILL.md",
+    "bytes": 16904,
+    "selected": true,
+    "read_scope": "selected methodology sections"
+  },
+  {
+    "name": "planning-and-task-breakdown",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/planning-and-task-breakdown/SKILL.md",
+    "bytes": 10678,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "security-and-hardening",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/security-and-hardening/SKILL.md",
+    "bytes": 17595,
+    "selected": true,
+    "read_scope": "selected methodology sections"
+  },
+  {
+    "name": "shipping-and-launch",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/shipping-and-launch/SKILL.md",
+    "bytes": 11721,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "source-driven-development",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/source-driven-development/SKILL.md",
+    "bytes": 10313,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "spec-driven-development",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/spec-driven-development/SKILL.md",
+    "bytes": 17003,
+    "selected": false,
+    "read_scope": "catalog only"
+  },
+  {
+    "name": "test-driven-development",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/test-driven-development/SKILL.md",
+    "bytes": 16985,
+    "selected": true,
+    "read_scope": "selected methodology sections"
+  },
+  {
+    "name": "using-agent-skills",
+    "path": "/Users/abdullahmontasser/.codex/plugins/cache/agent-skills/agent-skills/0.6.19/skills/using-agent-skills/SKILL.md",
+    "bytes": 10647,
+    "selected": false,
+    "read_scope": "catalog only"
+  }
+]

@@ -69,7 +69,7 @@ export function LanguageSwitcher({
           variant="outline"
           size="sm"
           className={className ?? 'gap-2 px-3 text-xs font-medium'}
-          aria-label="Switch Language"
+          aria-label={activeLocale === 'ar' ? 'تغيير اللغة' : 'Switch Language'}
         >
           <Globe className="h-4 w-4" />
           <span>{activeLocale === 'ar' ? 'العربية' : 'English'}</span>

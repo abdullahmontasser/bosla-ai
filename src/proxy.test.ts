@@ -4,12 +4,12 @@ import {
   getPreferredLocale,
   isUnsupportedLocaleSegment,
   matchSupportedLocale,
-  middleware,
+  proxy,
   parseAcceptLanguage,
-} from './middleware'
+} from './proxy'
 import { LOCALE_COOKIE_NAME } from './lib/i18n/config'
 
-describe('Middleware i18n & locale negotiation', () => {
+describe('Proxy i18n & locale negotiation', () => {
   describe('parseAcceptLanguage & matchSupportedLocale', () => {
     it('parses accept-language headers and sorts by quality weights (RFC 9110)', () => {
       const header = 'en;q=0.3, ar;q=0.9, fr;q=0.7'
@@ -92,47 +92,47 @@ describe('Middleware i18n & locale negotiation', () => {
     })
   })
 
-  describe('middleware route redirection and pass-through', () => {
+  describe('proxy route redirection and pass-through', () => {
     it('passes through supported locale paths without redirecting', () => {
       const reqEn = new NextRequest('http://localhost:3000/en/design-system')
-      const resEn = middleware(reqEn)
+      const resEn = proxy(reqEn)
       expect(resEn.status).toBe(200)
       expect(resEn.headers.get('location')).toBeNull()
 
       const reqAr = new NextRequest('http://localhost:3000/ar')
-      const resAr = middleware(reqAr)
+      const resAr = proxy(reqAr)
       expect(resAr.status).toBe(200)
     })
 
     it('passes through known unsupported locale paths to trigger notFound() in layout', () => {
       const reqFr = new NextRequest('http://localhost:3000/fr/design-system')
-      const resFr = middleware(reqFr)
+      const resFr = proxy(reqFr)
       expect(resFr.status).toBe(200)
       expect(resFr.headers.get('location')).toBeNull()
     })
 
     it('redirects root path / to /en without trailing slash', () => {
       const req = new NextRequest('http://localhost:3000/')
-      const res = middleware(req)
+      const res = proxy(req)
       expect(res.status).toBe(307)
       expect(res.headers.get('location')).toBe('http://localhost:3000/en')
     })
 
     it('redirects unlocalized app routes like /cv and /me to localized paths', () => {
       const reqCv = new NextRequest('http://localhost:3000/cv')
-      const resCv = middleware(reqCv)
+      const resCv = proxy(reqCv)
       expect(resCv.status).toBe(307)
       expect(resCv.headers.get('location')).toBe('http://localhost:3000/en/cv')
 
       const reqMe = new NextRequest('http://localhost:3000/me')
-      const resMe = middleware(reqMe)
+      const resMe = proxy(reqMe)
       expect(resMe.status).toBe(307)
       expect(resMe.headers.get('location')).toBe('http://localhost:3000/en/me')
     })
 
     it('preserves query parameters on redirect', () => {
       const req = new NextRequest('http://localhost:3000/cv?view=grid&sort=asc')
-      const res = middleware(req)
+      const res = proxy(req)
       expect(res.status).toBe(307)
       expect(res.headers.get('location')).toBe('http://localhost:3000/en/cv?view=grid&sort=asc')
     })
@@ -143,21 +143,21 @@ describe('Middleware i18n & locale negotiation', () => {
           cookie: `${LOCALE_COOKIE_NAME}=ar`,
         },
       })
-      const res = middleware(req)
+      const res = proxy(req)
       expect(res.status).toBe(307)
       expect(res.headers.get('location')).toBe('http://localhost:3000/ar/design-system')
     })
 
     it('intercepts unauthenticated visits to protected workspace routes and redirects to login with callbackUrl (covers: Hardening Item 6)', () => {
       const unauthReq = new NextRequest('http://localhost:3000/en/tailor?job=123')
-      const res = middleware(unauthReq)
+      const res = proxy(unauthReq)
       expect(res.status).toBe(307)
       expect(res.headers.get('location')).toBe(
         'http://localhost:3000/en/login?callbackUrl=%2Fen%2Ftailor%3Fjob%3D123',
       )
 
       const unauthTracker = new NextRequest('http://localhost:3000/ar/tracker')
-      const resTracker = middleware(unauthTracker)
+      const resTracker = proxy(unauthTracker)
       expect(resTracker.status).toBe(307)
       expect(resTracker.headers.get('location')).toBe(
         'http://localhost:3000/ar/login?callbackUrl=%2Far%2Ftracker',
@@ -170,7 +170,7 @@ describe('Middleware i18n & locale negotiation', () => {
           cookie: 'authjs.session-token=valid-jwt-token',
         },
       })
-      const res = middleware(authReq)
+      const res = proxy(authReq)
       expect(res.status).toBe(200)
       expect(res.headers.get('location')).toBeNull()
     })

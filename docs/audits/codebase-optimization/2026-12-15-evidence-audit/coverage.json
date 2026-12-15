@@ -1,0 +1,4053 @@
+[
+  {
+    "path": "scripts/visual-qa.mjs",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "runner/output/network interception and viewport assertions"
+  },
+  {
+    "path": "src/app/[lang]/design-system/page.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/design-system/controls.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/design-system/layout-preview.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/design-system/overlay-examples.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/design-system/surface-options.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/design-system/token-inspector.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Showcase server CSS token loading/parser and client search/view excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/design-system/token-inventory.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/design-system/token-inventory.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Showcase server CSS token loading/parser and client search/view excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/design-system/token-row.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/experience/BulletAssistant.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/experience/BulletFields.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/experience/ExperienceDialogs.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/experience/ExperienceFields.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/experience/ExperienceMutations.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/experience/ExperienceRow.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/resume-import/ImportNavigation.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/resume-import/ResumeReview.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/resume-import/ResumeReview.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/resume-import/ResumeUpload.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/resume-import/ReviewCollection.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/resume-import/ReviewExperience.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/resume-import/ReviewFields.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/resume-import/ReviewProjects.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/resume-import/ReviewSkills.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/resume-import/steps.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/AtsContentChecks.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/AtsFormatChecks.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/AtsIssues.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 30,
+        "end": 45,
+        "finding": "OPT-018"
+      }
+    ],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/tailor/studio/AtsResults.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/tailor/studio/AtsStep.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/tailor/studio/BriefFields.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/BulletEditor.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/BulletSuggestionPanel.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/CanvasAccent.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/CanvasDensity.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/CanvasFont.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/CanvasPages.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/CompletedSteps.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ConnectionNote.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/tailor/studio/DirectMessage.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/DuplicateWarning.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ExportStatus.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ExportStep.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/FirstPage.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/FollowUpEmail.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/HistoryList.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/HistoryRail.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/IntakeStep.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/OutreachStep.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 19,
+        "end": 27,
+        "finding": "OPT-026"
+      }
+    ],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/tailor/studio/OutreachTone.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/PdfError.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/PdfPreview.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/PreviewBackground.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/PreviewExperience.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/PreviewIdentity.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/PreviewSummary.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full presentational leaf"
+  },
+  {
+    "path": "src/components/tailor/studio/PriorExperience.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ProviderWarning.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ResumeActions.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ResumeBackground.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ResumeExperience.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ResumeFooter.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ResumeIdentity.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ResumeInspector.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ResumeSkills.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ResumeStep.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/ResumeSummary.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full inline summary view"
+  },
+  {
+    "path": "src/components/tailor/studio/ResumeToolbar.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/SecondPage.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/SkillCategories.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/SkillControls.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/SkillMatches.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full skills view"
+  },
+  {
+    "path": "src/components/tailor/studio/StepHeader.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/StepNavigation.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/StudioHeader.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/StudioSession.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/StudioView.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full view composition"
+  },
+  {
+    "path": "src/components/tailor/studio/StyleControls.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/studio/TemplateGrid.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/agent-showcase.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/profile/experience.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/profile/use-bullet-assistant.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Profile mutation/reorder/language/AI and avatar crop lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/hooks/profile/use-experience-form.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Profile mutation/reorder/language/AI and avatar crop lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/hooks/profile/use-experience-list.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 36,
+        "end": 51,
+        "finding": "OPT-022"
+      }
+    ],
+    "semantic_scope": "Profile mutation/reorder/language/AI and avatar crop lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/hooks/profile/use-resume-import.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/profile/use-resume-import.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full import lifecycle"
+  },
+  {
+    "path": "src/hooks/profile/use-resume-skills.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Profile mutation/reorder/language/AI and avatar crop lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/hooks/tailor/categorizeSkills.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "category logic excerpts"
+  },
+  {
+    "path": "src/hooks/tailor/containerTypes.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/tailor/downloadPdf.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/tailor/palette.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/tailor/pdfDocument.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 24,
+        "end": 43,
+        "finding": "OPT-005"
+      },
+      {
+        "start": 35,
+        "end": 61,
+        "finding": "OPT-006"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/hooks/tailor/previewStyles.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/tailor/streamResume.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full transport"
+  },
+  {
+    "path": "src/hooks/tailor/studioFixture.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/tailor/suggestions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/tailor/types.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "profile and draft contracts"
+  },
+  {
+    "path": "src/hooks/tailor/useBulletSuggestions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/tailor/useFixFeedback.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/tailor/useStudioDraft.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full composition"
+  },
+  {
+    "path": "src/hooks/tailor/useStudioExperiences.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full snapshot projection"
+  },
+  {
+    "path": "src/hooks/tailor/useStudioTransport.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "production NODE_ENV setup and cancellation test"
+  },
+  {
+    "path": "src/hooks/tailor/useStudioTransport.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 36,
+        "end": 48,
+        "finding": "OPT-020"
+      }
+    ],
+    "semantic_scope": "Full-site finding evidence excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/hooks/tailor/useTailorAts.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 20,
+        "end": 41,
+        "finding": "OPT-018"
+      },
+      {
+        "start": 96,
+        "end": 113,
+        "finding": "OPT-018"
+      }
+    ],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/hooks/tailor/useTailorEditor.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 5,
+        "end": 28,
+        "finding": "OPT-005"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/hooks/tailor/useTailorHistory.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/tailor/useTailorHistory.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/hooks/tailor/useTailorOutreach.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 8,
+        "end": 15,
+        "finding": "OPT-026"
+      },
+      {
+        "start": 30,
+        "end": 49,
+        "finding": "OPT-026"
+      }
+    ],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/hooks/tailor/useTailorPdfConfig.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/tailor/useTailorPdfConfig.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 53,
+        "end": 69,
+        "finding": "OPT-005"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/hooks/tailor/useTailorSkills.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 13,
+        "end": 19,
+        "finding": "OPT-005"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/hooks/tailor/useTailorSteps.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/hooks/tailor/useTailorStream.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 19,
+        "end": 42,
+        "finding": "OPT-005"
+      },
+      {
+        "start": 14,
+        "end": 14,
+        "finding": "OPT-006"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/proxy.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/proxy.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 143,
+        "end": 145,
+        "finding": "OPT-019"
+      }
+    ],
+    "semantic_scope": "Full-site finding evidence excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "prisma/migrations/20261022000000_init_careercraft_core/migration.sql",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "prisma/migrations/20261024223052_add_password_hash_and_resume_status/migration.sql",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "prisma/migrations/20261025113741_resume_parsing_status_and_lifecycle/migration.sql",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "prisma/migrations/20261025155256_add_ats_breakdown_and_export_timestamp/migration.sql",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "prisma/migrations/20261026014723_add_kanban_application_metadata/migration.sql",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "prisma/migrations/20261026022406_add_analytics_events/migration.sql",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "prisma/migrations/20261028165414_add_resume_health_audit/migration.sql",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "prisma/migrations/20261028170000_add_password_reset_token/migration.sql",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "prisma/migrations/20261029132138_add_tailored_resume_user_lang_created_index/migration.sql",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "prisma/migrations/20261215000000_add_profile_career_memory/migration.sql",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "prisma/schema.prisma",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 288,
+        "end": 305,
+        "finding": "OPT-004"
+      },
+      {
+        "start": 338,
+        "end": 368,
+        "finding": "OPT-007"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "prisma/seed.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "scripts/visual-qa.sh",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/actions/resume-actions.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "commit tests/status assertions excerpts"
+  },
+  {
+    "path": "src/actions/resume-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/[lang]/career-prep/CareerPrepClient.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 73,
+        "end": 237,
+        "finding": "OPT-001"
+      },
+      {
+        "start": 136,
+        "end": 231,
+        "finding": "OPT-002"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/app/[lang]/career-prep/career-prep.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "stale-recovery scenario excerpts"
+  },
+  {
+    "path": "src/app/[lang]/career-prep/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/career-prep/print/PrintControls.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/career-prep/print/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/career-prep/print/print.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/[lang]/design-system/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/forgot-password/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/layout.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full localized layout"
+  },
+  {
+    "path": "src/app/[lang]/login/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/not-found.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/profile/page.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/[lang]/profile/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 115,
+        "end": 131,
+        "finding": "OPT-012"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/app/[lang]/reset-password/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/settings/providers/page.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/[lang]/settings/providers/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/signup/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/tailor/page.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/[lang]/tailor/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 13,
+        "end": 35,
+        "finding": "OPT-020"
+      }
+    ],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/tracker/page.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/[lang]/tracker/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/[lang]/verify-email/page.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Full-site route entry, guard, parameter/navigation and render-boundary review; source excerpts/full small entries, no browser run",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/actions/account-linking-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Authentication/reset/verification/linked-account lifecycle and email transport excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/actions/agent-actions.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/agent-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 96,
+        "end": 111,
+        "finding": "OPT-011"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/app/actions/application-actions.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/application-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 86,
+        "end": 106,
+        "finding": "OPT-007"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/app/actions/ats-engine.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/ats-engine.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 117,
+        "end": 133,
+        "finding": "OPT-018"
+      }
+    ],
+    "semantic_scope": "Domain service action/input/scoring/health/parser/telemetry lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/actions/auth.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/auth.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 78,
+        "end": 101,
+        "finding": "OPT-009"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/app/actions/career-prep-actions.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/career-prep-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Domain service action/input/scoring/health/parser/telemetry lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/actions/email-verification-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Authentication/reset/verification/linked-account lifecycle and email transport excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/actions/interview-prep-actions.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/interview-prep-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 196,
+        "end": 235,
+        "finding": "OPT-011"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/app/actions/outreach-actions.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/outreach-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Domain service action/input/scoring/health/parser/telemetry lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/actions/password-reset-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 22,
+        "end": 34,
+        "finding": "OPT-016"
+      }
+    ],
+    "semantic_scope": "Authentication/reset/verification/linked-account lifecycle and email transport excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/actions/profile-ai.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/profile-ai.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Domain service action/input/scoring/health/parser/telemetry lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/actions/provider-settings.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/provider-settings.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 242,
+        "end": 259,
+        "finding": "OPT-008"
+      },
+      {
+        "start": 376,
+        "end": 393,
+        "finding": "OPT-023"
+      }
+    ],
+    "semantic_scope": "Full-site finding evidence excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/actions/resume-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 323,
+        "end": 335,
+        "finding": "OPT-003"
+      },
+      {
+        "start": 389,
+        "end": 428,
+        "finding": "OPT-003"
+      },
+      {
+        "start": 546,
+        "end": 556,
+        "finding": "OPT-003"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/app/actions/resume-health.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/resume-health.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Domain service action/input/scoring/health/parser/telemetry lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/actions/skills-actions.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/skills-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Domain service action/input/scoring/health/parser/telemetry lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/actions/tailor.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/actions/tailor.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 230,
+        "end": 234,
+        "finding": "OPT-005"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/app/actions/telemetry-actions.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/api/agent/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 42,
+        "end": 66,
+        "finding": "OPT-010"
+      },
+      {
+        "start": 86,
+        "end": 108,
+        "finding": "OPT-010"
+      }
+    ],
+    "semantic_scope": "full route"
+  },
+  {
+    "path": "src/app/api/auth/[...nextauth]/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 1,
+        "end": 3,
+        "finding": "OPT-009"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/app/api/profile/avatar/route.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Additional regression coverage assertions inspected; full suite execution does not imply all test assertions semantically reviewed",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/profile/avatar/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 28,
+        "end": 45,
+        "finding": "OPT-019"
+      },
+      {
+        "start": 55,
+        "end": 72,
+        "finding": "OPT-019"
+      }
+    ],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/profile/educations/[id]/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/profile/educations/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/profile/experiences/[id]/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/profile/experiences/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/profile/identity/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/profile/profile-api.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/api/profile/projects/[id]/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/profile/projects/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/profile/reorder/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full route"
+  },
+  {
+    "path": "src/app/api/profile/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/profile/skills/[id]/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/profile/skills/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/api/resumes/[id]/pdf/route.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/api/resumes/[id]/pdf/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "GET and POST boundary excerpts, no full POST semantic review"
+  },
+  {
+    "path": "src/app/api/tailor/route.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "mock/finalization test excerpts"
+  },
+  {
+    "path": "src/app/api/tailor/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 184,
+        "end": 189,
+        "finding": "OPT-014"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/app/api/telemetry/route.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/app/api/telemetry/route.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "API session/schema/repository boundary trace; education/project/skill routes reviewed via symbol/call excerpts, not every catch/JSX line",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/app/globals.css",
+    "mechanical": ["size", "extension/domain", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 7,
+        "end": 28,
+        "finding": "OPT-013"
+      },
+      {
+        "start": 36,
+        "end": 57,
+        "finding": "OPT-013"
+      },
+      {
+        "start": 109,
+        "end": 130,
+        "finding": "OPT-013"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/auth.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/auth.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 59,
+        "end": 80,
+        "finding": "OPT-009"
+      }
+    ],
+    "semantic_scope": "Credentials/OAuth/JWT/session callbacks"
+  },
+  {
+    "path": "src/components/ats/AtsScoreCard.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ats/AtsScoreCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ats/AtsWorkbench.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ats/AtsWorkbench.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/ats/PdfExportButton.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ats/PdfExportButton.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ats/SkillsGapCard.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ats/SkillsGapCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ats/XyzBulletList.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ats/XyzBulletList.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ats/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/auth/AuthForm.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/auth/AuthForm.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/auth/AuthScreen.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "color token and layout excerpts"
+  },
+  {
+    "path": "src/components/auth/ForgotPasswordForm.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Authentication/reset/verification/linked-account lifecycle and email transport excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/auth/ResetPasswordForm.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Authentication/reset/verification/linked-account lifecycle and email transport excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/auth/VerifyEmailCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Authentication/reset/verification/linked-account lifecycle and email transport excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/auth/copy.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/auth/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/HealthAuditSurface.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "action switch and state excerpts"
+  },
+  {
+    "path": "src/components/health/HealthAuditViewedTracker.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/HealthAuditViewedTracker.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/HealthCategorySection.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/HealthProfileCard.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/HealthProfileCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 18,
+        "end": 22,
+        "finding": "OPT-012"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/components/health/HealthProfileCardClient.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 112,
+        "end": 134,
+        "finding": "OPT-012"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/components/health/HealthScoreGauge.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/HealthScoreGauge.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/HealthSuggestionCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/InteractiveAuditModal.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/InteractiveAuditModal.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/ResumeHealthPanel.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/ResumeHealthPanel.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/SectionHealthRecommendations.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/health/SectionHealthRecommendations.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/interview-prep/InterviewerQuestionsList.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/interview-prep/RehearsalStudio.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Career-prep rehearsal timer, keyboard and draft component excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/interview-prep/StarQuestionCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Career-prep rehearsal timer, keyboard and draft component excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/interview-prep/TargetJobDrawer.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/interview-prep/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/interview-prep/interview-prep.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/BrandMark.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/Comparison.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/Features.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/FinalCta.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/Hero.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/Highlight.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/HowItWorks.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/LandingFooter.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Public/workspace navigation, animation cleanup, reduced-motion and locale/content-language lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/landing/LandingMobileNav.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Public/workspace navigation, animation cleanup, reduced-motion and locale/content-language lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/landing/LandingNav.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/LandingNavWithSession.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/LandingThemeToggle.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/LandingThemeToggle.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/ProductStory.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Public/workspace navigation, animation cleanup, reduced-motion and locale/content-language lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/landing/Reveal.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Public/workspace navigation, animation cleanup, reduced-motion and locale/content-language lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/landing/StoryPanels.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/TrustStrip.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/content.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/landing.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/showcase-data.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/landing/use-isomorphic-layout-effect.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/outreach/ConnectionNoteEditor.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/outreach/OutreachCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/outreach/OutreachWorkbench.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/outreach/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/outreach/outreach.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/AvatarCropModal.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Profile mutation/reorder/language/AI and avatar crop lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/profile/BulletAiFixModal.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/ConnectedAccountsCard.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/ConnectedAccountsCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/EducationCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 196,
+        "end": 218,
+        "finding": "OPT-022"
+      }
+    ],
+    "semantic_scope": "Profile mutation/reorder/language/AI and avatar crop lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/profile/ExperienceCard.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/ExperienceCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/IdentityCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Profile mutation/reorder/language/AI and avatar crop lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/profile/ImportResumeModal.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/ImportResumeModal.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full shell"
+  },
+  {
+    "path": "src/components/profile/LanguageProfileSwitch.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Profile mutation/reorder/language/AI and avatar crop lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/profile/ProfileHub.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/ProfileHub.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 86,
+        "end": 207,
+        "finding": "OPT-001"
+      },
+      {
+        "start": 140,
+        "end": 186,
+        "finding": "OPT-012"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/components/profile/ProfileOverviewCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/ProjectsCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 223,
+        "end": 244,
+        "finding": "OPT-022"
+      }
+    ],
+    "semantic_scope": "Profile mutation/reorder/language/AI and avatar crop lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/profile/SkillsCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 220,
+        "end": 241,
+        "finding": "OPT-022"
+      }
+    ],
+    "semantic_scope": "Profile mutation/reorder/language/AI and avatar crop lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/profile/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/profile/profile-components.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/provider-settings/ProviderCard.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/provider-settings/ProviderCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 41,
+        "end": 48,
+        "finding": "OPT-023"
+      },
+      {
+        "start": 151,
+        "end": 163,
+        "finding": "OPT-023"
+      }
+    ],
+    "semantic_scope": "Provider state ownership, selection and update lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/provider-settings/ProviderCardsContainer.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 46,
+        "end": 81,
+        "finding": "OPT-023"
+      }
+    ],
+    "semantic_scope": "Provider state ownership, selection and update lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/provider-settings/ProviderSwitcher.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/provider-settings/ProviderSwitcher.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Provider state ownership, selection and update lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/provider-settings/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/resume/ResumeIngestionContainer.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/resume/ResumeReviewWorkbench.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 59,
+        "end": 220,
+        "finding": "OPT-001"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/components/resume/ResumeUploadDropzone.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/resume/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/resume/resume-review.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/AdaptiveStudioWizard.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/AdaptiveStudioWizard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full keyed session shell"
+  },
+  {
+    "path": "src/components/tailor/BeforeAfterComparison.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/CandidateBadge.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/ExperienceForm.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/ExperienceForm.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/JobPostingForm.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/JobPostingForm.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/LiveTailorStream.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/LiveTailorStream.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/MissingProfileBanner.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/OutreachAccordion.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/OutreachAccordion.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/SignInCard.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/SignInCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/StudioContainer.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/StudioContainer.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full composition"
+  },
+  {
+    "path": "src/components/tailor/TailorActionBar.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/TailorActionBar.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/TailorCalibrationModal.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/TailorCalibrationModal.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/TailorCopilot.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/TailorStudioContent.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Studio scoring/outreach/history/session/navigation and legacy workbench lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/tailor/TailoredHistoryDrawer.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/TemplatePreviewModal.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/TemplatePreviewModal.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tailor/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/theme-provider.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/theme-provider.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tracker/ApplicationDetailsDrawer.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 291,
+        "end": 306,
+        "finding": "OPT-020"
+      },
+      {
+        "start": 123,
+        "end": 130,
+        "finding": "OPT-021"
+      },
+      {
+        "start": 146,
+        "end": 157,
+        "finding": "OPT-021"
+      },
+      {
+        "start": 48,
+        "end": 82,
+        "finding": "OPT-025"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "finding": "OPT-025"
+      }
+    ],
+    "semantic_scope": "Tracker state, navigation, scheduling, modal and persistence excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/tracker/KanbanCard.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 214,
+        "end": 223,
+        "finding": "OPT-020"
+      }
+    ],
+    "semantic_scope": "Tracker state, navigation, scheduling, modal and persistence excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/tracker/KanbanColumn.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tracker/KanbanContainer.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 331,
+        "end": 359,
+        "finding": "OPT-024"
+      },
+      {
+        "start": 379,
+        "end": 406,
+        "finding": "OPT-024"
+      },
+      {
+        "start": 454,
+        "end": 479,
+        "finding": "OPT-024"
+      }
+    ],
+    "semantic_scope": "Tracker state, navigation, scheduling, modal and persistence excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/tracker/KanbanToolbar.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tracker/QuickAddApplicationModal.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Tracker state, navigation, scheduling, modal and persistence excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/tracker/TrackerContent.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tracker/TrackerCopilot.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tracker/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/tracker/tracker.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/agent-copilot-drawer.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/agent-copilot-drawer.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "responsive modal state excerpts"
+  },
+  {
+    "path": "src/components/ui/agent-showcase.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/agent-tool-step-badge.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/agent-tool-step-badge.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/badge.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/button.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/card.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/components.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/dialog.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "centering utility signal"
+  },
+  {
+    "path": "src/components/ui/dropdown-menu.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/hitl-approval-banner.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/hitl-approval-banner.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/input.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/language-switcher.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Public/workspace navigation, animation cleanup, reduced-motion and locale/content-language lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/ui/memory-fact-pill.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/memory-fact-pill.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/rtl-icon.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/split-workbench.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/split-workbench.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/surface.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/surface.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/textarea.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/theme-switcher.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Public/workspace navigation, animation cleanup, reduced-motion and locale/content-language lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/ui/workbench-section.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/ui/workbench-section.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/workspace/AccountMenu.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/workspace/WorkspaceHeader.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/workspace/WorkspaceMobileMenu.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Public/workspace navigation, animation cleanup, reduced-motion and locale/content-language lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/workspace/WorkspaceNav.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/workspace/WorkspaceSettingsMenu.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/workspace/WorkspaceSettingsMenu.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Public/workspace navigation, animation cleanup, reduced-motion and locale/content-language lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/components/workspace/WorkspaceSidebarClient.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/workspace/WorkspaceSidebarClient.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/workspace/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/components/workspace/workspace.test.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/agent/use-agent-showcase.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/agent/use-agent-storage.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/agent/use-agent-storage.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full storage lifecycle"
+  },
+  {
+    "path": "src/hooks/agent/use-agent-tool-steps.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/agent/use-hitl-queue.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full approval lifecycle"
+  },
+  {
+    "path": "src/hooks/agent/use-memory-facts.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/agent/use-memory-facts.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/agent/use-tailor-agent-adapter.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full summary adapter"
+  },
+  {
+    "path": "src/hooks/agent/use-tracker-agent-adapter.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Tracker state, navigation, scheduling, modal and persistence excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/hooks/agent/use-workbench-adapters.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/use-agent-chat.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/hooks/use-agent-chat.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "transport/tool callback and continuation excerpts"
+  },
+  {
+    "path": "src/lib/agent-chat-storage.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ai/agent-tools.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ai/agent-tools.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full tool definitions"
+  },
+  {
+    "path": "src/lib/ai/ats-prompt.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ai/ats-prompt.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ai/prompts/agent-prompt.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full system prompt"
+  },
+  {
+    "path": "src/lib/ai/prompts/interview-prep.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ai/prompts/interview-prep.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ai/prompts/outreach.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ai/prompts/outreach.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ai/prompts/resume-parser.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ai/prompts/resume-parser.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "extraction call and mapping"
+  },
+  {
+    "path": "src/lib/ai/provider-client.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ai/provider-client.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 43,
+        "end": 47,
+        "finding": "OPT-008"
+      }
+    ],
+    "semantic_scope": "full model factory"
+  },
+  {
+    "path": "src/lib/ai/provider-models.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ai/provider-models.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 44,
+        "end": 71,
+        "finding": "OPT-008"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/lib/ai/tailor-prompt.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "grounding and single-employer snapshot assertions"
+  },
+  {
+    "path": "src/lib/ai/tailor-prompt.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 237,
+        "end": 263,
+        "finding": "OPT-006"
+      }
+    ],
+    "semantic_scope": "prompt/snapshot/stream parsing excerpts"
+  },
+  {
+    "path": "src/lib/ats/scoring.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/ats/scoring.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Domain service action/input/scoring/health/parser/telemetry lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/auth/account-linking.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/auth/account-linking.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Authentication/reset/verification/linked-account lifecycle and email transport excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/auth/callback-url.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/auth/callback-url.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/auth/email-verification.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Additional regression coverage assertions inspected; full suite execution does not imply all test assertions semantically reviewed",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/auth/email-verification.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 78,
+        "end": 92,
+        "finding": "OPT-016"
+      }
+    ],
+    "semantic_scope": "Authentication/reset/verification/linked-account lifecycle and email transport excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/auth/password-reset.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Additional regression coverage assertions inspected; full suite execution does not imply all test assertions semantically reviewed",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/auth/password-reset.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 56,
+        "end": 102,
+        "finding": "OPT-016"
+      },
+      {
+        "start": 105,
+        "end": 132,
+        "finding": "OPT-017"
+      },
+      {
+        "start": 139,
+        "end": 169,
+        "finding": "OPT-017"
+      }
+    ],
+    "semantic_scope": "Authentication/reset/verification/linked-account lifecycle and email transport excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/auth/require-session.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/auth/require-session.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/crypto.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/crypto.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full encryption/decryption implementation"
+  },
+  {
+    "path": "src/lib/db/analytics.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/db/analytics.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/db/applications.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "mock shape and create/update tests"
+  },
+  {
+    "path": "src/lib/db/applications.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 110,
+        "end": 125,
+        "finding": "OPT-007"
+      },
+      {
+        "start": 163,
+        "end": 194,
+        "finding": "OPT-007"
+      },
+      {
+        "start": 368,
+        "end": 397,
+        "finding": "OPT-007"
+      },
+      {
+        "start": 400,
+        "end": 413,
+        "finding": "OPT-021"
+      }
+    ],
+    "semantic_scope": "Full-site finding evidence excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/db/career-prep.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/db/career-prep.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Domain service action/input/scoring/health/parser/telemetry lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/db/job-postings.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/db/job-postings.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 102,
+        "end": 139,
+        "finding": "OPT-004"
+      }
+    ],
+    "semantic_scope": "full repository"
+  },
+  {
+    "path": "src/lib/db/parsed-resumes.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/db/parsed-resumes.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/db/profiles.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/db/profiles.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "work experience/education/skill CRUD excerpts"
+  },
+  {
+    "path": "src/lib/db/provider-settings.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/db/provider-settings.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "write and active-key handling excerpts"
+  },
+  {
+    "path": "src/lib/db/repository.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "schema test intent excerpts"
+  },
+  {
+    "path": "src/lib/db/tailored-resumes.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/db/tailored-resumes.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "snapshot create/read/update excerpts"
+  },
+  {
+    "path": "src/lib/db/verify-runtime.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "runtime-proof test intent excerpts"
+  },
+  {
+    "path": "src/lib/email/send-email.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/email/send-email.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 26,
+        "end": 46,
+        "finding": "OPT-016"
+      }
+    ],
+    "semantic_scope": "Authentication/reset/verification/linked-account lifecycle and email transport excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/fixtures/sample-candidate.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/fonts.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full web font declarations"
+  },
+  {
+    "path": "src/lib/health/constants.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/health/queries.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 482,
+        "end": 492,
+        "finding": "OPT-012"
+      }
+    ],
+    "semantic_scope": "freshness/transaction and public loader excerpts"
+  },
+  {
+    "path": "src/lib/health/rules.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/health/rules.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/i18n/config.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/i18n/get-dictionary.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/i18n/get-dictionary.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/i18n/resume-language.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Public/workspace navigation, animation cleanup, reduced-motion and locale/content-language lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/i18n/types.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/kanban-utils.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/kanban-utils.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/parsing/extract.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/parsing/extract.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Domain service action/input/scoring/health/parser/telemetry lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/pdf/AtsResumeDocument.tsx",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/pdf/arabic-shaping.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/pdf/arabic-shaping.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/pdf/fonts.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/pdf/fonts.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "PDF font paths/registration excerpts"
+  },
+  {
+    "path": "src/lib/pdf/render.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/pdf/render.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/pdf/templates.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/pdf/templates.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/prisma.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/prisma.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full singleton implementation"
+  },
+  {
+    "path": "src/lib/skills/classifier.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/telemetry/client.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "Domain service action/input/scoring/health/parser/telemetry lifecycle excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/telemetry/rate-limiter.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/telemetry/rate-limiter.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/text/action-verbs.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/text/action-verbs.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/text/normalize-digits.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/text/normalize-digits.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/utils.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/agent.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 51,
+        "end": 63,
+        "finding": "OPT-010"
+      }
+    ],
+    "semantic_scope": "Finding evidence excerpts only"
+  },
+  {
+    "path": "src/lib/validations/application.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full schema"
+  },
+  {
+    "path": "src/lib/validations/auth.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/auth.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/career-prep.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/career-prep.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/index.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/job-posting.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/parsed-resume.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/profile-management.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/profile.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [
+      {
+        "start": 90,
+        "end": 100,
+        "finding": "OPT-019"
+      }
+    ],
+    "semantic_scope": "Full-site finding evidence excerpts",
+    "follow_up_review": true
+  },
+  {
+    "path": "src/lib/validations/provider-settings.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "targeted",
+    "evidence_ranges": [],
+    "semantic_scope": "full schema"
+  },
+  {
+    "path": "src/lib/validations/tailor.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/tailor.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/tailored-resume.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/tailored-resume.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/telemetry.test.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/lib/validations/telemetry.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/types/agent.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/types/arabic-shaping.d.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  },
+  {
+    "path": "src/types/mammoth.d.ts",
+    "mechanical": ["size", "extension/domain", "AST imports/exports/functions", "regex signals"],
+    "semantic": "not reviewed",
+    "evidence_ranges": [],
+    "semantic_scope": "Inventory only"
+  }
+]

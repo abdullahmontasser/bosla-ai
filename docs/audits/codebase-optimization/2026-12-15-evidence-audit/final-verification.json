@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "errors": [],
+  "registry_valid_json_objects": 26,
+  "priority_counts": {
+    "P2": 12,
+    "P1": 11,
+    "P0": 2,
+    "P3": 1
+  },
+  "evidence_counts": {
+    "Confirmed": 26
+  },
+  "confidence_counts": {
+    "High": 25,
+    "Medium": 1
+  },
+  "all_required_artifacts_present": true,
+  "all_evidence_ranges_valid": true,
+  "all_findings_have_exactly_one_primary_detail": true,
+  "source_like_files_mechanically_covered": 500,
+  "source_like_files_with_targeted_semantic_review": 171,
+  "project_docs": 81,
+  "project_doc_bytes": 702803,
+  "baseline_files_hashed": 822,
+  "changed_baseline_files": [],
+  "initial_status": " M .env.example\n M AGENTS.md\n M docs/scope/scope.md\n M package-lock.json\n M package.json\n M prisma.config.ts\n M scripts/visual-qa.sh\n M src/app/[lang]/design-system/page.tsx\n M src/components/profile/ExperienceCard.test.tsx\n M src/components/profile/ExperienceCard.tsx\n M src/components/profile/ImportResumeModal.tsx\n M src/components/profile/profile-components.test.tsx\n M src/components/tailor/AdaptiveStudioWizard.tsx\n M src/components/tailor/StudioContainer.tsx\n M src/components/ui/agent-showcase.tsx\n M src/components/ui/language-switcher.tsx\n M src/components/ui/theme-switcher.tsx\n M src/hooks/agent/use-agent-showcase.ts\n M src/lib/crypto.test.ts\n D src/middleware.test.ts\n D src/middleware.ts\n?? .nvmrc\n?? docs/specs/0019-tailor-studio-deconstruction/\n?? docs/specs/0020-profile-ingestion-cleanup/\n?? docs/specs/0021-design-system-showcase/\n?? scripts/visual-qa.mjs\n?? src/app/[lang]/design-system/page.test.tsx\n?? src/components/design-system/\n?? src/components/profile/experience/\n?? src/components/profile/resume-import/\n?? src/components/tailor/studio/\n?? src/components/ui/agent-showcase.test.tsx\n?? src/hooks/profile/\n?? src/hooks/tailor/\n?? src/proxy.test.ts\n?? src/proxy.ts\n",
+  "final_status": " M .env.example\n M AGENTS.md\n M docs/scope/scope.md\n M package-lock.json\n M package.json\n M prisma.config.ts\n M scripts/visual-qa.sh\n M src/app/[lang]/design-system/page.tsx\n M src/components/profile/ExperienceCard.test.tsx\n M src/components/profile/ExperienceCard.tsx\n M src/components/profile/ImportResumeModal.tsx\n M src/components/profile/profile-components.test.tsx\n M src/components/tailor/AdaptiveStudioWizard.tsx\n M src/components/tailor/StudioContainer.tsx\n M src/components/ui/agent-showcase.tsx\n M src/components/ui/language-switcher.tsx\n M src/components/ui/theme-switcher.tsx\n M src/hooks/agent/use-agent-showcase.ts\n M src/lib/crypto.test.ts\n D src/middleware.test.ts\n D src/middleware.ts\n?? .nvmrc\n?? docs/audits/\n?? docs/specs/0019-tailor-studio-deconstruction/\n?? docs/specs/0020-profile-ingestion-cleanup/\n?? docs/specs/0021-design-system-showcase/\n?? scripts/visual-qa.mjs\n?? src/app/[lang]/design-system/page.test.tsx\n?? src/components/design-system/\n?? src/components/profile/experience/\n?? src/components/profile/resume-import/\n?? src/components/tailor/studio/\n?? src/components/ui/agent-showcase.test.tsx\n?? src/hooks/profile/\n?? src/hooks/tailor/\n?? src/proxy.test.ts\n?? src/proxy.ts\n",
+  "added_status_lines": ["?? docs/audits/"],
+  "removed_status_lines": [],
+  "new_files_outside_run_directory": [],
+  "head_unchanged": true,
+  "validation": {
+    "typescript": "passed, --noEmit --incremental false",
+    "eslint_errors": 0,
+    "eslint_warnings": 16,
+    "vitest": "131 files / 956 tests passed; full-tests.log (original targeted run also passed)",
+    "probes": "in-memory only; probes.log, extension-probes.log, extension-state-probes.log",
+    "audit_markdown_format": "Prettier check passed; artifact-format.log"
+  },
+  "limitations": [
+    "Host Node v23.11.0 outside engines >=24.15.0 <25",
+    "Full suite passed; no production build",
+    "No live DB/provider/browser/security exploitation/performance benchmark",
+    "Git-aware hashes exclude ignored files; no claim of a forensic snapshot of all dependency/cache directories"
+  ]
+}

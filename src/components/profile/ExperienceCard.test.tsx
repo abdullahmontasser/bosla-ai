@@ -48,6 +48,23 @@ describe('ExperienceCard - Google XYZ Scaffolding & Bullets', () => {
     ).toBeDefined()
   })
 
+  it('passes the original item, index and text to the fix action in Arabic', () => {
+    const onFixBullet = vi.fn()
+    const role = { ...experiences[0], bullets: ['تحسين الأداء ٣٠', 'أنشأ نظامًا'] }
+    render(
+      <ExperienceCard
+        profileId="p"
+        lang="ar"
+        experiences={[role]}
+        onExperiencesChange={vi.fn()}
+        onFixBullet={onFixBullet}
+      />,
+    )
+    expect(screen.getByText('XYZ')).toBeDefined()
+    fireEvent.click(screen.getByRole('button', { name: /إصلاح بالذكاء الاصطناعي/ }))
+    expect(onFixBullet).toHaveBeenCalledWith('exp_1', 1, 'أنشأ نظامًا')
+  })
+
   it('opens Google XYZ assistant drawer and applies assembled formula to bullet', () => {
     render(
       <ExperienceCard
@@ -74,7 +91,9 @@ describe('ExperienceCard - Google XYZ Scaffolding & Bullets', () => {
     const yInput = screen.getByPlaceholderText(/by 45% and reduced cloud costs/i)
     const zInput = screen.getByPlaceholderText(/by refactoring database indexes/i)
 
-    fireEvent.change(xInput, { target: { value: 'Optimized build pipeline' } })
+    fireEvent.change(xInput, { target: { value: 'Built build pipeline' } })
+    fireEvent.click(screen.getByRole('button', { name: 'Optimized' }))
+    expect(screen.getByDisplayValue('Optimized build pipeline')).toBeDefined()
     fireEvent.change(yInput, { target: { value: 'by 60%' } })
     fireEvent.change(zInput, { target: { value: 'by configuring Turbopack remote cache' } })
 

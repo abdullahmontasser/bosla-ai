@@ -1,0 +1,3 @@
+{"probe":"OPT-018 scoring behavior","result":"REPRODUCED using real hook and synthetic React state adapter","emptyContentScore":68,"acceptAllScore":98,"unverifiedSkillAppended":true}
+{"probe":"OPT-026 Arabic outreach language","result":"REPRODUCED: AR request produces hardcoded English connection note and email","privateDataPrinted":false}
+{"probe":"OPT-021 exact datetime expressions","timezone":"Africa/Cairo","before":"2026-12-15T13:00:00.000Z","display":"2026-12-15T13:00","after":"2026-12-15T11:00:00.000Z","changedHours":-2,"note":"Exact source expressions, not a rendered browser interaction"}

@@ -1,0 +1,5571 @@
+{
+  "tracked_and_untracked_files": 822,
+  "source_files": 500,
+  "source_lines": 79461,
+  "production_files": 369,
+  "production_lines": 56818,
+  "test_files": 131,
+  "test_lines": 22643,
+  "types": {
+    ".css": {
+      "files": 1,
+      "lines": 386
+    },
+    ".mjs": {
+      "files": 1,
+      "lines": 95
+    },
+    ".prisma": {
+      "files": 1,
+      "lines": 438
+    },
+    ".sh": {
+      "files": 1,
+      "lines": 5
+    },
+    ".sql": {
+      "files": 10,
+      "lines": 504
+    },
+    ".ts": {
+      "files": 229,
+      "lines": 34527
+    },
+    ".tsx": {
+      "files": 257,
+      "lines": 43506
+    }
+  },
+  "domains": {
+    "prisma": {
+      "files": 12,
+      "lines": 1263
+    },
+    "scripts": {
+      "files": 2,
+      "lines": 100
+    },
+    "src": {
+      "files": 9,
+      "lines": 1448
+    },
+    "src/app/[lang]": {
+      "files": 24,
+      "lines": 3635
+    },
+    "src/app/actions": {
+      "files": 29,
+      "lines": 7814
+    },
+    "src/app/api": {
+      "files": 22,
+      "lines": 2974
+    },
+    "src/app/globals.css": {
+      "files": 1,
+      "lines": 386
+    },
+    "src/components/ats": {
+      "files": 11,
+      "lines": 1578
+    },
+    "src/components/auth": {
+      "files": 8,
+      "lines": 1834
+    },
+    "src/components/design-system": {
+      "files": 8,
+      "lines": 541
+    },
+    "src/components/health": {
+      "files": 16,
+      "lines": 3128
+    },
+    "src/components/interview-prep": {
+      "files": 6,
+      "lines": 1469
+    },
+    "src/components/landing": {
+      "files": 21,
+      "lines": 4038
+    },
+    "src/components/outreach": {
+      "files": 5,
+      "lines": 1005
+    },
+    "src/components/profile": {
+      "files": 34,
+      "lines": 7265
+    },
+    "src/components/provider-settings": {
+      "files": 6,
+      "lines": 953
+    },
+    "src/components/resume": {
+      "files": 5,
+      "lines": 1953
+    },
+    "src/components/tailor": {
+      "files": 81,
+      "lines": 8640
+    },
+    "src/components/theme-provider.test.tsx": {
+      "files": 1,
+      "lines": 49
+    },
+    "src/components/theme-provider.tsx": {
+      "files": 1,
+      "lines": 18
+    },
+    "src/components/tracker": {
+      "files": 10,
+      "lines": 2654
+    },
+    "src/components/ui": {
+      "files": 28,
+      "lines": 3896
+    },
+    "src/components/workspace": {
+      "files": 10,
+      "lines": 1647
+    },
+    "src/hooks/agent": {
+      "files": 10,
+      "lines": 969
+    },
+    "src/hooks/profile": {
+      "files": 7,
+      "lines": 607
+    },
+    "src/hooks/tailor": {
+      "files": 26,
+      "lines": 2301
+    },
+    "src/hooks/use-agent-chat.test.ts": {
+      "files": 1,
+      "lines": 525
+    },
+    "src/hooks/use-agent-chat.ts": {
+      "files": 1,
+      "lines": 204
+    },
+    "src/lib/agent-chat-storage.ts": {
+      "files": 1,
+      "lines": 14
+    },
+    "src/lib/ai": {
+      "files": 17,
+      "lines": 2388
+    },
+    "src/lib/ats": {
+      "files": 2,
+      "lines": 587
+    },
+    "src/lib/auth": {
+      "files": 10,
+      "lines": 876
+    },
+    "src/lib/crypto.test.ts": {
+      "files": 1,
+      "lines": 78
+    },
+    "src/lib/crypto.ts": {
+      "files": 1,
+      "lines": 82
+    },
+    "src/lib/db": {
+      "files": 18,
+      "lines": 3910
+    },
+    "src/lib/email": {
+      "files": 2,
+      "lines": 366
+    },
+    "src/lib/fixtures": {
+      "files": 1,
+      "lines": 100
+    },
+    "src/lib/fonts.ts": {
+      "files": 1,
+      "lines": 36
+    },
+    "src/lib/health": {
+      "files": 4,
+      "lines": 1961
+    },
+    "src/lib/i18n": {
+      "files": 5,
+      "lines": 457
+    },
+    "src/lib/kanban-utils.test.ts": {
+      "files": 1,
+      "lines": 98
+    },
+    "src/lib/kanban-utils.ts": {
+      "files": 1,
+      "lines": 97
+    },
+    "src/lib/parsing": {
+      "files": 2,
+      "lines": 388
+    },
+    "src/lib/pdf": {
+      "files": 9,
+      "lines": 1777
+    },
+    "src/lib/prisma.test.ts": {
+      "files": 1,
+      "lines": 49
+    },
+    "src/lib/prisma.ts": {
+      "files": 1,
+      "lines": 9
+    },
+    "src/lib/skills": {
+      "files": 1,
+      "lines": 79
+    },
+    "src/lib/telemetry": {
+      "files": 3,
+      "lines": 295
+    },
+    "src/lib/text": {
+      "files": 4,
+      "lines": 241
+    },
+    "src/lib/utils.ts": {
+      "files": 1,
+      "lines": 6
+    },
+    "src/lib/validations": {
+      "files": 18,
+      "lines": 2673
+    }
+  },
+  "ui_over_120": [
+    {
+      "path": "src/app/[lang]/career-prep/CareerPrepClient.tsx",
+      "lines": 1023,
+      "bytes": 41558,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/career-prep/print/page.tsx",
+      "lines": 203,
+      "bytes": 8692,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/profile/page.tsx",
+      "lines": 183,
+      "bytes": 6610,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/reset-password/page.tsx",
+      "lines": 123,
+      "bytes": 4732,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/components/ats/AtsScoreCard.tsx",
+      "lines": 234,
+      "bytes": 9165,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/AtsWorkbench.tsx",
+      "lines": 268,
+      "bytes": 8862,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/PdfExportButton.tsx",
+      "lines": 136,
+      "bytes": 4037,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/SkillsGapCard.tsx",
+      "lines": 158,
+      "bytes": 6927,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/XyzBulletList.tsx",
+      "lines": 136,
+      "bytes": 5514,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/auth/AuthForm.tsx",
+      "lines": 655,
+      "bytes": 24528,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/auth/AuthScreen.tsx",
+      "lines": 130,
+      "bytes": 5433,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/auth/ForgotPasswordForm.tsx",
+      "lines": 156,
+      "bytes": 5124,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/auth/ResetPasswordForm.tsx",
+      "lines": 339,
+      "bytes": 11641,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/auth/VerifyEmailCard.tsx",
+      "lines": 149,
+      "bytes": 5168,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/health/HealthAuditSurface.tsx",
+      "lines": 377,
+      "bytes": 13383,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthProfileCardClient.tsx",
+      "lines": 272,
+      "bytes": 10078,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthScoreGauge.tsx",
+      "lines": 288,
+      "bytes": 10170,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthSuggestionCard.tsx",
+      "lines": 130,
+      "bytes": 5141,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/InteractiveAuditModal.tsx",
+      "lines": 478,
+      "bytes": 19229,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/ResumeHealthPanel.tsx",
+      "lines": 122,
+      "bytes": 4973,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/SectionHealthRecommendations.tsx",
+      "lines": 482,
+      "bytes": 20030,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/interview-prep/InterviewerQuestionsList.tsx",
+      "lines": 137,
+      "bytes": 6371,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/interview-prep"
+    },
+    {
+      "path": "src/components/interview-prep/RehearsalStudio.tsx",
+      "lines": 482,
+      "bytes": 18983,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/interview-prep"
+    },
+    {
+      "path": "src/components/interview-prep/StarQuestionCard.tsx",
+      "lines": 463,
+      "bytes": 20210,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/interview-prep"
+    },
+    {
+      "path": "src/components/interview-prep/TargetJobDrawer.tsx",
+      "lines": 183,
+      "bytes": 6996,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/interview-prep"
+    },
+    {
+      "path": "src/components/landing/Features.tsx",
+      "lines": 219,
+      "bytes": 7943,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/FinalCta.tsx",
+      "lines": 147,
+      "bytes": 6014,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/Hero.tsx",
+      "lines": 400,
+      "bytes": 15927,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/HowItWorks.tsx",
+      "lines": 126,
+      "bytes": 5010,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/ProductStory.tsx",
+      "lines": 411,
+      "bytes": 16918,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/StoryPanels.tsx",
+      "lines": 606,
+      "bytes": 23458,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/outreach/ConnectionNoteEditor.tsx",
+      "lines": 161,
+      "bytes": 5819,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/outreach"
+    },
+    {
+      "path": "src/components/outreach/OutreachCard.tsx",
+      "lines": 205,
+      "bytes": 7106,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/outreach"
+    },
+    {
+      "path": "src/components/outreach/OutreachWorkbench.tsx",
+      "lines": 488,
+      "bytes": 17429,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/outreach"
+    },
+    {
+      "path": "src/components/profile/AvatarCropModal.tsx",
+      "lines": 454,
+      "bytes": 15691,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/BulletAiFixModal.tsx",
+      "lines": 271,
+      "bytes": 10803,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ConnectedAccountsCard.tsx",
+      "lines": 222,
+      "bytes": 8923,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/EducationCard.tsx",
+      "lines": 531,
+      "bytes": 20968,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/IdentityCard.tsx",
+      "lines": 435,
+      "bytes": 16752,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ProfileHub.tsx",
+      "lines": 923,
+      "bytes": 35073,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ProfileOverviewCard.tsx",
+      "lines": 219,
+      "bytes": 8172,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ProjectsCard.tsx",
+      "lines": 616,
+      "bytes": 23847,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "lines": 834,
+      "bytes": 31925,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/provider-settings/ProviderCard.tsx",
+      "lines": 425,
+      "bytes": 13607,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/provider-settings"
+    },
+    {
+      "path": "src/components/provider-settings/ProviderSwitcher.tsx",
+      "lines": 155,
+      "bytes": 5300,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/provider-settings"
+    },
+    {
+      "path": "src/components/resume/ResumeReviewWorkbench.tsx",
+      "lines": 1048,
+      "bytes": 40767,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/resume"
+    },
+    {
+      "path": "src/components/resume/ResumeUploadDropzone.tsx",
+      "lines": 371,
+      "bytes": 14162,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/resume"
+    },
+    {
+      "path": "src/components/tailor/BeforeAfterComparison.tsx",
+      "lines": 216,
+      "bytes": 9418,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/ExperienceForm.tsx",
+      "lines": 372,
+      "bytes": 13153,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/JobPostingForm.tsx",
+      "lines": 193,
+      "bytes": 7160,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/LiveTailorStream.tsx",
+      "lines": 296,
+      "bytes": 12212,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/OutreachAccordion.tsx",
+      "lines": 190,
+      "bytes": 6974,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/SignInCard.tsx",
+      "lines": 161,
+      "bytes": 5984,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TailorActionBar.tsx",
+      "lines": 149,
+      "bytes": 5692,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TailorCalibrationModal.tsx",
+      "lines": 347,
+      "bytes": 13238,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TailorStudioContent.tsx",
+      "lines": 151,
+      "bytes": 4968,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TailoredHistoryDrawer.tsx",
+      "lines": 205,
+      "bytes": 8575,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TemplatePreviewModal.tsx",
+      "lines": 363,
+      "bytes": 14729,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tracker/ApplicationDetailsDrawer.tsx",
+      "lines": 613,
+      "bytes": 21467,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/KanbanCard.tsx",
+      "lines": 276,
+      "bytes": 10123,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/KanbanColumn.tsx",
+      "lines": 136,
+      "bytes": 4371,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/KanbanContainer.tsx",
+      "lines": 633,
+      "bytes": 20715,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/KanbanToolbar.tsx",
+      "lines": 182,
+      "bytes": 6996,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/QuickAddApplicationModal.tsx",
+      "lines": 236,
+      "bytes": 7929,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/ui/agent-copilot-drawer.tsx",
+      "lines": 604,
+      "bytes": 20754,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/agent-tool-step-badge.tsx",
+      "lines": 193,
+      "bytes": 6444,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/hitl-approval-banner.tsx",
+      "lines": 194,
+      "bytes": 8802,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/memory-fact-pill.tsx",
+      "lines": 274,
+      "bytes": 9317,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/split-workbench.tsx",
+      "lines": 317,
+      "bytes": 9877,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/workbench-section.tsx",
+      "lines": 164,
+      "bytes": 4579,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/workspace/AccountMenu.tsx",
+      "lines": 218,
+      "bytes": 8411,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/workspace/WorkspaceSettingsMenu.tsx",
+      "lines": 307,
+      "bytes": 11560,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/workspace/WorkspaceSidebarClient.tsx",
+      "lines": 557,
+      "bytes": 22528,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/lib/pdf/AtsResumeDocument.tsx",
+      "lines": 862,
+      "bytes": 26004,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/lib/pdf"
+    }
+  ],
+  "largest": [
+    {
+      "path": "src/components/resume/ResumeReviewWorkbench.tsx",
+      "lines": 1048,
+      "bytes": 40767,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/resume"
+    },
+    {
+      "path": "src/app/[lang]/career-prep/CareerPrepClient.tsx",
+      "lines": 1023,
+      "bytes": 41558,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/actions/resume-health.ts",
+      "lines": 952,
+      "bytes": 32513,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/lib/health/rules.ts",
+      "lines": 940,
+      "bytes": 33739,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/health"
+    },
+    {
+      "path": "src/components/profile/ProfileHub.tsx",
+      "lines": 923,
+      "bytes": 35073,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/lib/pdf/AtsResumeDocument.tsx",
+      "lines": 862,
+      "bytes": 26004,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/lib/pdf"
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "lines": 834,
+      "bytes": 31925,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/app/api/profile/profile-api.test.ts",
+      "lines": 729,
+      "bytes": 23389,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/components/landing/content.ts",
+      "lines": 717,
+      "bytes": 29089,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/lib/db/profiles.ts",
+      "lines": 670,
+      "bytes": 20154,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/components/auth/AuthForm.tsx",
+      "lines": 655,
+      "bytes": 24528,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/tracker/KanbanContainer.tsx",
+      "lines": 633,
+      "bytes": 20715,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/app/actions/resume-health.test.ts",
+      "lines": 629,
+      "bytes": 23185,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/actions/resume-actions.test.ts",
+      "lines": 622,
+      "bytes": 21265,
+      "test": true,
+      "type": ".ts",
+      "domain": "src"
+    },
+    {
+      "path": "src/components/profile/ProjectsCard.tsx",
+      "lines": 616,
+      "bytes": 23847,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/tracker/ApplicationDetailsDrawer.tsx",
+      "lines": 613,
+      "bytes": 21467,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/landing/StoryPanels.tsx",
+      "lines": 606,
+      "bytes": 23458,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/ui/agent-copilot-drawer.tsx",
+      "lines": 604,
+      "bytes": 20754,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/lib/validations/career-prep.ts",
+      "lines": 595,
+      "bytes": 29132,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/app/actions/resume-actions.ts",
+      "lines": 570,
+      "bytes": 18857,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/components/workspace/WorkspaceSidebarClient.tsx",
+      "lines": 557,
+      "bytes": 22528,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/profile/EducationCard.tsx",
+      "lines": 531,
+      "bytes": 20968,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/hooks/use-agent-chat.test.ts",
+      "lines": 525,
+      "bytes": 16541,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/hooks/use-agent-chat.test.ts"
+    },
+    {
+      "path": "src/components/profile/profile-components.test.tsx",
+      "lines": 508,
+      "bytes": 15309,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "lines": 504,
+      "bytes": 14996,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/lib/health/queries.ts",
+      "lines": 493,
+      "bytes": 16465,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/health"
+    },
+    {
+      "path": "src/components/outreach/OutreachWorkbench.tsx",
+      "lines": 488,
+      "bytes": 17429,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/outreach"
+    },
+    {
+      "path": "src/components/health/SectionHealthRecommendations.tsx",
+      "lines": 482,
+      "bytes": 20030,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/interview-prep/RehearsalStudio.tsx",
+      "lines": 482,
+      "bytes": 18983,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/interview-prep"
+    },
+    {
+      "path": "src/components/health/InteractiveAuditModal.tsx",
+      "lines": 478,
+      "bytes": 19229,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    }
+  ],
+  "docs": [
+    {
+      "path": "docs/architecture/careercraft-ai-blueprint.md",
+      "lines": 624,
+      "bytes": 49522,
+      "chars": 49090
+    },
+    {
+      "path": "docs/specs/0014-base-resume-health-audit/index.md",
+      "lines": 383,
+      "bytes": 36822,
+      "chars": 36816
+    },
+    {
+      "path": "docs/scope/scope.md",
+      "lines": 440,
+      "bytes": 35415,
+      "chars": 35354
+    },
+    {
+      "path": "docs/specs/0002-data-model/index.md",
+      "lines": 466,
+      "bytes": 28220,
+      "chars": 28220
+    },
+    {
+      "path": "docs/specs/0016-career-prep-star-hub/index.md",
+      "lines": 203,
+      "bytes": 27247,
+      "chars": 27239
+    },
+    {
+      "path": "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "lines": 372,
+      "bytes": 21663,
+      "chars": 21661
+    },
+    {
+      "path": "docs/specs/0007-ats-resume-engine-pdf-export/index.md",
+      "lines": 249,
+      "bytes": 21232,
+      "chars": 21228
+    },
+    {
+      "path": "docs/specs/0004-ai-provider-configuration/index.md",
+      "lines": 196,
+      "bytes": 21106,
+      "chars": 21104
+    },
+    {
+      "path": "docs/specs/0006-resume-parsing-and-ingestion/index.md",
+      "lines": 219,
+      "bytes": 20468,
+      "chars": 20466
+    },
+    {
+      "path": "docs/specs/0013-candidate-profile-and-photo-management/index.md",
+      "lines": 207,
+      "bytes": 20041,
+      "chars": 20037
+    },
+    {
+      "path": "docs/specs/0017-three-tier-tokens-and-editorial-primitives/index.md",
+      "lines": 328,
+      "bytes": 20014,
+      "chars": 19953
+    },
+    {
+      "path": "docs/specs/0018-agentic-ui-foundation-and-tool-calling/index.md",
+      "lines": 227,
+      "bytes": 19654,
+      "chars": 19630
+    },
+    {
+      "path": "docs/specs/0009-job-application-kanban-tracker/index.md",
+      "lines": 184,
+      "bytes": 18841,
+      "chars": 18839
+    },
+    {
+      "path": "docs/specs/0015-streamlined-tailor-studio-and-outreach/index.md",
+      "lines": 201,
+      "bytes": 18729,
+      "chars": 18724
+    },
+    {
+      "path": "docs/specs/0005-core-resume-tailoring-thread/index.md",
+      "lines": 218,
+      "bytes": 18405,
+      "chars": 18401
+    },
+    {
+      "path": "docs/specs/0008-career-outreach-and-interview-prep/0008-interview-prep.md",
+      "lines": 117,
+      "bytes": 12345,
+      "chars": 12303
+    },
+    {
+      "path": "docs/specs/0008-career-outreach-and-interview-prep/0008-career-outreach.md",
+      "lines": 110,
+      "bytes": 11710,
+      "chars": 11706
+    },
+    {
+      "path": "README.md",
+      "lines": 195,
+      "bytes": 9858,
+      "chars": 9504
+    },
+    {
+      "path": "design.md",
+      "lines": 124,
+      "bytes": 9470,
+      "chars": 9470
+    },
+    {
+      "path": "docs/reviews/2026-10-25-main.md",
+      "lines": 69,
+      "bytes": 9124,
+      "chars": 9099
+    },
+    {
+      "path": "docs/specs/0011-account-access-and-workspace-shell/index.md",
+      "lines": 107,
+      "bytes": 8862,
+      "chars": 8862
+    },
+    {
+      "path": "src/components/AGENTS.md",
+      "lines": 81,
+      "bytes": 8734,
+      "chars": 8734
+    },
+    {
+      "path": "docs/reviews/2026-10-24-main.md",
+      "lines": 67,
+      "bytes": 8475,
+      "chars": 8449
+    },
+    {
+      "path": "docs/specs/0010-public-showcase-and-landing-page/index.md",
+      "lines": 97,
+      "bytes": 8241,
+      "chars": 8238
+    },
+    {
+      "path": ".agents/skills/rtl-document-translation/README.md",
+      "lines": 308,
+      "bytes": 8238,
+      "chars": 8083
+    },
+    {
+      "path": "docs/specs/0008-career-outreach-and-interview-prep/index.md",
+      "lines": 89,
+      "bytes": 7634,
+      "chars": 7628
+    },
+    {
+      "path": "docs/specs/0014-base-resume-health-audit/rationale.md",
+      "lines": 104,
+      "bytes": 7601,
+      "chars": 7597
+    },
+    {
+      "path": "docs/reviews/2026-10-22-main.md",
+      "lines": 65,
+      "bytes": 6793,
+      "chars": 6771
+    },
+    {
+      "path": "docs/architecture/overview.md",
+      "lines": 90,
+      "bytes": 6504,
+      "chars": 6306
+    },
+    {
+      "path": "docs/specs/0001-stack-and-architecture/index.md",
+      "lines": 63,
+      "bytes": 6485,
+      "chars": 6483
+    },
+    {
+      "path": "docs/specs/0016-career-prep-star-hub/rationale.md",
+      "lines": 80,
+      "bytes": 6226,
+      "chars": 6225
+    },
+    {
+      "path": "docs/specs/0010-public-showcase-and-landing-page/rationale.md",
+      "lines": 81,
+      "bytes": 6142,
+      "chars": 6142
+    },
+    {
+      "path": "docs/specs/0018-agentic-ui-foundation-and-tool-calling/rationale.md",
+      "lines": 72,
+      "bytes": 5900,
+      "chars": 5900
+    },
+    {
+      "path": "docs/architecture/resume-health-and-ats.md",
+      "lines": 96,
+      "bytes": 5892,
+      "chars": 5768
+    },
+    {
+      "path": ".agents/skills/ux-writing-arabic/README.md",
+      "lines": 141,
+      "bytes": 5680,
+      "chars": 4567
+    },
+    {
+      "path": "docs/specs/0015-streamlined-tailor-studio-and-outreach/rationale.md",
+      "lines": 67,
+      "bytes": 5671,
+      "chars": 5671
+    },
+    {
+      "path": "docs/specs/0002-data-model/rationale.md",
+      "lines": 67,
+      "bytes": 5594,
+      "chars": 5594
+    },
+    {
+      "path": "docs/architecture/bilingual-rtl.md",
+      "lines": 103,
+      "bytes": 5533,
+      "chars": 5517
+    },
+    {
+      "path": "docs/specs/0001-stack-and-architecture/rationale.md",
+      "lines": 84,
+      "bytes": 5506,
+      "chars": 5506
+    },
+    {
+      "path": "docs/specs/0007-ats-resume-engine-pdf-export/rationale.md",
+      "lines": 63,
+      "bytes": 5451,
+      "chars": 5451
+    },
+    {
+      "path": "docs/specs/0006-resume-parsing-and-ingestion/verify.md",
+      "lines": 48,
+      "bytes": 5417,
+      "chars": 5323
+    },
+    {
+      "path": "docs/specs/0004-ai-provider-configuration/rationale.md",
+      "lines": 64,
+      "bytes": 5311,
+      "chars": 5309
+    },
+    {
+      "path": "docs/specs/0013-candidate-profile-and-photo-management/rationale.md",
+      "lines": 66,
+      "bytes": 5228,
+      "chars": 5228
+    },
+    {
+      "path": "docs/specs/0012-palette-unification-and-landing-refinement/index.md",
+      "lines": 70,
+      "bytes": 5184,
+      "chars": 5184
+    },
+    {
+      "path": "docs/specs/0014-base-resume-health-audit/verify.md",
+      "lines": 51,
+      "bytes": 5158,
+      "chars": 5156
+    },
+    {
+      "path": "docs/specs/0005-core-resume-tailoring-thread/rationale.md",
+      "lines": 66,
+      "bytes": 5127,
+      "chars": 5127
+    },
+    {
+      "path": "docs/guides/development-workflow.md",
+      "lines": 142,
+      "bytes": 5062,
+      "chars": 5062
+    },
+    {
+      "path": "docs/specs/0003-design-system-and-bilingual-ui/rationale.md",
+      "lines": 65,
+      "bytes": 4991,
+      "chars": 4991
+    },
+    {
+      "path": "docs/architecture/ai-engine-and-prompts.md",
+      "lines": 100,
+      "bytes": 4989,
+      "chars": 4973
+    },
+    {
+      "path": "docs/specs/0009-job-application-kanban-tracker/rationale.md",
+      "lines": 66,
+      "bytes": 4986,
+      "chars": 4986
+    },
+    {
+      "path": "docs/specs/0008-career-outreach-and-interview-prep/rationale.md",
+      "lines": 60,
+      "bytes": 4884,
+      "chars": 4884
+    },
+    {
+      "path": "docs/specs/0007-ats-resume-engine-pdf-export/verify.md",
+      "lines": 47,
+      "bytes": 4812,
+      "chars": 4724
+    },
+    {
+      "path": "AGENTS.md",
+      "lines": 84,
+      "bytes": 4796,
+      "chars": 4792
+    },
+    {
+      "path": "docs/specs/0017-three-tier-tokens-and-editorial-primitives/rationale.md",
+      "lines": 66,
+      "bytes": 4735,
+      "chars": 4735
+    },
+    {
+      "path": "docs/specs/0006-resume-parsing-and-ingestion/rationale.md",
+      "lines": 63,
+      "bytes": 4416,
+      "chars": 4416
+    },
+    {
+      "path": "docs/specs/0003-design-system-and-bilingual-ui/verify.md",
+      "lines": 43,
+      "bytes": 4176,
+      "chars": 4112
+    },
+    {
+      "path": "docs/specs/0005-core-resume-tailoring-thread/verify.md",
+      "lines": 41,
+      "bytes": 3890,
+      "chars": 3888
+    },
+    {
+      "path": "docs/specs/0017-three-tier-tokens-and-editorial-primitives/verify.md",
+      "lines": 33,
+      "bytes": 3815,
+      "chars": 3753
+    },
+    {
+      "path": "docs/specs/0018-agentic-ui-foundation-and-tool-calling/verify.md",
+      "lines": 40,
+      "bytes": 3722,
+      "chars": 3722
+    },
+    {
+      "path": "docs/specs/0015-streamlined-tailor-studio-and-outreach/verify.md",
+      "lines": 37,
+      "bytes": 3560,
+      "chars": 3558
+    },
+    {
+      "path": "docs/specs/0019-tailor-studio-deconstruction/index.md",
+      "lines": 50,
+      "bytes": 3438,
+      "chars": 3438
+    },
+    {
+      "path": "docs/specs/0009-job-application-kanban-tracker/verify.md",
+      "lines": 38,
+      "bytes": 3376,
+      "chars": 3314
+    },
+    {
+      "path": "docs/specs/0013-candidate-profile-and-photo-management/verify.md",
+      "lines": 37,
+      "bytes": 3353,
+      "chars": 3340
+    },
+    {
+      "path": "docs/specs/0002-data-model/verify.md",
+      "lines": 36,
+      "bytes": 3349,
+      "chars": 3283
+    },
+    {
+      "path": "docs/specs/0010-public-showcase-and-landing-page/verify.md",
+      "lines": 40,
+      "bytes": 3317,
+      "chars": 3243
+    },
+    {
+      "path": ".agents/skills/arabic-rtl-mobile/README.md",
+      "lines": 73,
+      "bytes": 3245,
+      "chars": 2140
+    },
+    {
+      "path": "docs/specs/0021-design-system-showcase/index.md",
+      "lines": 50,
+      "bytes": 3095,
+      "chars": 3095
+    },
+    {
+      "path": "docs/specs/0020-profile-ingestion-cleanup/index.md",
+      "lines": 48,
+      "bytes": 3015,
+      "chars": 3015
+    },
+    {
+      "path": "docs/specs/0008-career-outreach-and-interview-prep/verify.md",
+      "lines": 28,
+      "bytes": 2942,
+      "chars": 2877
+    },
+    {
+      "path": "docs/specs/0004-ai-provider-configuration/verify.md",
+      "lines": 22,
+      "bytes": 2320,
+      "chars": 2319
+    },
+    {
+      "path": "docs/specs/0011-account-access-and-workspace-shell/verify.md",
+      "lines": 23,
+      "bytes": 2137,
+      "chars": 2068
+    },
+    {
+      "path": "docs/specs/0021-design-system-showcase/verify.md",
+      "lines": 31,
+      "bytes": 1760,
+      "chars": 1757
+    },
+    {
+      "path": "docs/specs/0001-stack-and-architecture/verify.md",
+      "lines": 18,
+      "bytes": 1044,
+      "chars": 1026
+    },
+    {
+      "path": "src/hooks/agent/AGENTS.md",
+      "lines": 14,
+      "bytes": 669,
+      "chars": 669
+    },
+    {
+      "path": "docs/specs/0021-design-system-showcase/rationale.md",
+      "lines": 17,
+      "bytes": 562,
+      "chars": 562
+    },
+    {
+      "path": "docs/specs/0019-tailor-studio-deconstruction/rationale.md",
+      "lines": 17,
+      "bytes": 558,
+      "chars": 558
+    },
+    {
+      "path": "docs/specs/0020-profile-ingestion-cleanup/rationale.md",
+      "lines": 17,
+      "bytes": 547,
+      "chars": 547
+    },
+    {
+      "path": "CLAUDE.md",
+      "lines": 6,
+      "bytes": 143,
+      "chars": 143
+    },
+    {
+      "path": "src/components/CLAUDE.md",
+      "lines": 6,
+      "bytes": 143,
+      "chars": 143
+    },
+    {
+      "path": "src/hooks/agent/CLAUDE.md",
+      "lines": 6,
+      "bytes": 143,
+      "chars": 143
+    },
+    {
+      "path": "PRODUCT.md",
+      "lines": 64,
+      "bytes": 4340,
+      "chars": 4335
+    }
+  ],
+  "files": [
+    {
+      "path": "scripts/visual-qa.mjs",
+      "lines": 95,
+      "bytes": 3362,
+      "test": false,
+      "type": ".mjs",
+      "domain": "scripts"
+    },
+    {
+      "path": "src/app/[lang]/design-system/page.test.tsx",
+      "lines": 43,
+      "bytes": 2188,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/components/design-system/controls.tsx",
+      "lines": 102,
+      "bytes": 4368,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/design-system"
+    },
+    {
+      "path": "src/components/design-system/layout-preview.tsx",
+      "lines": 117,
+      "bytes": 4584,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/design-system"
+    },
+    {
+      "path": "src/components/design-system/overlay-examples.tsx",
+      "lines": 62,
+      "bytes": 1888,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/design-system"
+    },
+    {
+      "path": "src/components/design-system/surface-options.ts",
+      "lines": 18,
+      "bytes": 461,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/design-system"
+    },
+    {
+      "path": "src/components/design-system/token-inspector.tsx",
+      "lines": 88,
+      "bytes": 3380,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/design-system"
+    },
+    {
+      "path": "src/components/design-system/token-inventory.test.ts",
+      "lines": 26,
+      "bytes": 929,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/components/design-system"
+    },
+    {
+      "path": "src/components/design-system/token-inventory.ts",
+      "lines": 55,
+      "bytes": 1858,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/design-system"
+    },
+    {
+      "path": "src/components/design-system/token-row.tsx",
+      "lines": 73,
+      "bytes": 2902,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/design-system"
+    },
+    {
+      "path": "src/components/profile/experience/BulletAssistant.tsx",
+      "lines": 75,
+      "bytes": 2699,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/experience/BulletFields.tsx",
+      "lines": 85,
+      "bytes": 2992,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/experience/ExperienceDialogs.tsx",
+      "lines": 110,
+      "bytes": 4077,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/experience/ExperienceFields.tsx",
+      "lines": 64,
+      "bytes": 2246,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/experience/ExperienceMutations.test.tsx",
+      "lines": 114,
+      "bytes": 3910,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/experience/ExperienceRow.tsx",
+      "lines": 115,
+      "bytes": 3787,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/resume-import/ImportNavigation.tsx",
+      "lines": 101,
+      "bytes": 3710,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/resume-import/ResumeReview.test.tsx",
+      "lines": 103,
+      "bytes": 3648,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/resume-import/ResumeReview.tsx",
+      "lines": 49,
+      "bytes": 2097,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/resume-import/ResumeUpload.tsx",
+      "lines": 87,
+      "bytes": 3273,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/resume-import/ReviewCollection.tsx",
+      "lines": 83,
+      "bytes": 2392,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/resume-import/ReviewExperience.tsx",
+      "lines": 100,
+      "bytes": 3564,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/resume-import/ReviewFields.tsx",
+      "lines": 88,
+      "bytes": 2840,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/resume-import/ReviewProjects.tsx",
+      "lines": 84,
+      "bytes": 2500,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/resume-import/ReviewSkills.tsx",
+      "lines": 72,
+      "bytes": 2580,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/resume-import/steps.ts",
+      "lines": 60,
+      "bytes": 1819,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/tailor/studio/AtsContentChecks.tsx",
+      "lines": 88,
+      "bytes": 4166,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/AtsFormatChecks.tsx",
+      "lines": 71,
+      "bytes": 3344,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/AtsIssues.tsx",
+      "lines": 72,
+      "bytes": 3922,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/AtsResults.tsx",
+      "lines": 33,
+      "bytes": 1479,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/AtsStep.tsx",
+      "lines": 96,
+      "bytes": 3888,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/BriefFields.tsx",
+      "lines": 104,
+      "bytes": 4237,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/BulletEditor.tsx",
+      "lines": 81,
+      "bytes": 3221,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/BulletSuggestionPanel.tsx",
+      "lines": 75,
+      "bytes": 3303,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/CanvasAccent.tsx",
+      "lines": 54,
+      "bytes": 2246,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/CanvasDensity.tsx",
+      "lines": 78,
+      "bytes": 3171,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/CanvasFont.tsx",
+      "lines": 74,
+      "bytes": 2753,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/CanvasPages.tsx",
+      "lines": 77,
+      "bytes": 2880,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/CompletedSteps.tsx",
+      "lines": 75,
+      "bytes": 1987,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ConnectionNote.tsx",
+      "lines": 55,
+      "bytes": 2345,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/DirectMessage.tsx",
+      "lines": 54,
+      "bytes": 2364,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/DuplicateWarning.tsx",
+      "lines": 75,
+      "bytes": 3413,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ExportStatus.tsx",
+      "lines": 93,
+      "bytes": 3724,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ExportStep.tsx",
+      "lines": 86,
+      "bytes": 2928,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/FirstPage.tsx",
+      "lines": 68,
+      "bytes": 2614,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/FollowUpEmail.tsx",
+      "lines": 54,
+      "bytes": 2402,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/HistoryList.tsx",
+      "lines": 53,
+      "bytes": 2287,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/HistoryRail.tsx",
+      "lines": 112,
+      "bytes": 5543,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/IntakeStep.tsx",
+      "lines": 112,
+      "bytes": 4839,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/OutreachStep.tsx",
+      "lines": 61,
+      "bytes": 2458,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/OutreachTone.tsx",
+      "lines": 68,
+      "bytes": 3092,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/PdfError.tsx",
+      "lines": 30,
+      "bytes": 1019,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/PdfPreview.tsx",
+      "lines": 32,
+      "bytes": 1012,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/PreviewBackground.tsx",
+      "lines": 60,
+      "bytes": 2536,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/PreviewExperience.tsx",
+      "lines": 94,
+      "bytes": 3743,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/PreviewIdentity.tsx",
+      "lines": 113,
+      "bytes": 3951,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/PreviewSummary.tsx",
+      "lines": 55,
+      "bytes": 2095,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/PriorExperience.tsx",
+      "lines": 49,
+      "bytes": 1873,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ProviderWarning.tsx",
+      "lines": 39,
+      "bytes": 1279,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ResumeActions.tsx",
+      "lines": 80,
+      "bytes": 3275,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ResumeBackground.tsx",
+      "lines": 71,
+      "bytes": 3080,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ResumeExperience.tsx",
+      "lines": 51,
+      "bytes": 1755,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ResumeFooter.tsx",
+      "lines": 45,
+      "bytes": 1581,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ResumeIdentity.tsx",
+      "lines": 80,
+      "bytes": 2755,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ResumeInspector.tsx",
+      "lines": 64,
+      "bytes": 3186,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ResumeSkills.tsx",
+      "lines": 49,
+      "bytes": 2148,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ResumeStep.tsx",
+      "lines": 94,
+      "bytes": 3148,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ResumeSummary.tsx",
+      "lines": 74,
+      "bytes": 2833,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/ResumeToolbar.tsx",
+      "lines": 79,
+      "bytes": 3366,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/SecondPage.tsx",
+      "lines": 42,
+      "bytes": 1706,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/SkillCategories.tsx",
+      "lines": 73,
+      "bytes": 3619,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/SkillControls.tsx",
+      "lines": 93,
+      "bytes": 3371,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/SkillMatches.tsx",
+      "lines": 62,
+      "bytes": 2600,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/StepHeader.tsx",
+      "lines": 68,
+      "bytes": 3093,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/StepNavigation.tsx",
+      "lines": 46,
+      "bytes": 1899,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/StudioHeader.tsx",
+      "lines": 85,
+      "bytes": 3127,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/StudioSession.test.tsx",
+      "lines": 115,
+      "bytes": 5386,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/StudioView.tsx",
+      "lines": 71,
+      "bytes": 2422,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/StyleControls.tsx",
+      "lines": 68,
+      "bytes": 3050,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/studio/TemplateGrid.tsx",
+      "lines": 46,
+      "bytes": 1873,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/ui/agent-showcase.test.tsx",
+      "lines": 74,
+      "bytes": 2692,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/hooks/profile/experience.ts",
+      "lines": 70,
+      "bytes": 2355,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/profile"
+    },
+    {
+      "path": "src/hooks/profile/use-bullet-assistant.ts",
+      "lines": 57,
+      "bytes": 1691,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/profile"
+    },
+    {
+      "path": "src/hooks/profile/use-experience-form.ts",
+      "lines": 103,
+      "bytes": 3567,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/profile"
+    },
+    {
+      "path": "src/hooks/profile/use-experience-list.ts",
+      "lines": 55,
+      "bytes": 1949,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/profile"
+    },
+    {
+      "path": "src/hooks/profile/use-resume-import.test.ts",
+      "lines": 119,
+      "bytes": 4635,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/hooks/profile"
+    },
+    {
+      "path": "src/hooks/profile/use-resume-import.ts",
+      "lines": 140,
+      "bytes": 4475,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/profile"
+    },
+    {
+      "path": "src/hooks/profile/use-resume-skills.ts",
+      "lines": 63,
+      "bytes": 2255,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/profile"
+    },
+    {
+      "path": "src/hooks/tailor/categorizeSkills.ts",
+      "lines": 164,
+      "bytes": 3343,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/containerTypes.ts",
+      "lines": 71,
+      "bytes": 1950,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/downloadPdf.ts",
+      "lines": 53,
+      "bytes": 1596,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/palette.ts",
+      "lines": 52,
+      "bytes": 2096,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/pdfDocument.ts",
+      "lines": 106,
+      "bytes": 3305,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/previewStyles.ts",
+      "lines": 23,
+      "bytes": 823,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/streamResume.ts",
+      "lines": 61,
+      "bytes": 1424,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/studioFixture.ts",
+      "lines": 55,
+      "bytes": 1898,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/suggestions.ts",
+      "lines": 64,
+      "bytes": 2158,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/types.ts",
+      "lines": 83,
+      "bytes": 2491,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useBulletSuggestions.ts",
+      "lines": 104,
+      "bytes": 3677,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useFixFeedback.ts",
+      "lines": 7,
+      "bytes": 325,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useStudioDraft.ts",
+      "lines": 50,
+      "bytes": 1694,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useStudioExperiences.ts",
+      "lines": 46,
+      "bytes": 1422,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useStudioTransport.test.ts",
+      "lines": 140,
+      "bytes": 5514,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useStudioTransport.ts",
+      "lines": 227,
+      "bytes": 7643,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useTailorAts.ts",
+      "lines": 122,
+      "bytes": 4621,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useTailorEditor.ts",
+      "lines": 52,
+      "bytes": 1857,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useTailorHistory.test.ts",
+      "lines": 42,
+      "bytes": 1790,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useTailorHistory.ts",
+      "lines": 159,
+      "bytes": 5068,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useTailorOutreach.ts",
+      "lines": 62,
+      "bytes": 4090,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useTailorPdfConfig.test.ts",
+      "lines": 112,
+      "bytes": 4963,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useTailorPdfConfig.ts",
+      "lines": 119,
+      "bytes": 4253,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useTailorSkills.ts",
+      "lines": 118,
+      "bytes": 3806,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useTailorSteps.ts",
+      "lines": 115,
+      "bytes": 3575,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/hooks/tailor/useTailorStream.ts",
+      "lines": 94,
+      "bytes": 3866,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/tailor"
+    },
+    {
+      "path": "src/proxy.test.ts",
+      "lines": 178,
+      "bytes": 6972,
+      "test": true,
+      "type": ".ts",
+      "domain": "src"
+    },
+    {
+      "path": "src/proxy.ts",
+      "lines": 145,
+      "bytes": 4361,
+      "test": false,
+      "type": ".ts",
+      "domain": "src"
+    },
+    {
+      "path": "prisma/migrations/20261022000000_init_careercraft_core/migration.sql",
+      "lines": 353,
+      "bytes": 12092,
+      "test": false,
+      "type": ".sql",
+      "domain": "prisma"
+    },
+    {
+      "path": "prisma/migrations/20261024223052_add_password_hash_and_resume_status/migration.sql",
+      "lines": 8,
+      "bytes": 296,
+      "test": false,
+      "type": ".sql",
+      "domain": "prisma"
+    },
+    {
+      "path": "prisma/migrations/20261025113741_resume_parsing_status_and_lifecycle/migration.sql",
+      "lines": 16,
+      "bytes": 594,
+      "test": false,
+      "type": ".sql",
+      "domain": "prisma"
+    },
+    {
+      "path": "prisma/migrations/20261025155256_add_ats_breakdown_and_export_timestamp/migration.sql",
+      "lines": 10,
+      "bytes": 311,
+      "test": false,
+      "type": ".sql",
+      "domain": "prisma"
+    },
+    {
+      "path": "prisma/migrations/20261026014723_add_kanban_application_metadata/migration.sql",
+      "lines": 9,
+      "bytes": 379,
+      "test": false,
+      "type": ".sql",
+      "domain": "prisma"
+    },
+    {
+      "path": "prisma/migrations/20261026022406_add_analytics_events/migration.sql",
+      "lines": 18,
+      "bytes": 569,
+      "test": false,
+      "type": ".sql",
+      "domain": "prisma"
+    },
+    {
+      "path": "prisma/migrations/20261028165414_add_resume_health_audit/migration.sql",
+      "lines": 67,
+      "bytes": 2810,
+      "test": false,
+      "type": ".sql",
+      "domain": "prisma"
+    },
+    {
+      "path": "prisma/migrations/20261028170000_add_password_reset_token/migration.sql",
+      "lines": 20,
+      "bytes": 753,
+      "test": false,
+      "type": ".sql",
+      "domain": "prisma"
+    },
+    {
+      "path": "prisma/migrations/20261029132138_add_tailored_resume_user_lang_created_index/migration.sql",
+      "lines": 2,
+      "bytes": 144,
+      "test": false,
+      "type": ".sql",
+      "domain": "prisma"
+    },
+    {
+      "path": "prisma/migrations/20261215000000_add_profile_career_memory/migration.sql",
+      "lines": 1,
+      "bytes": 79,
+      "test": false,
+      "type": ".sql",
+      "domain": "prisma"
+    },
+    {
+      "path": "prisma/schema.prisma",
+      "lines": 438,
+      "bytes": 14873,
+      "test": false,
+      "type": ".prisma",
+      "domain": "prisma"
+    },
+    {
+      "path": "prisma/seed.ts",
+      "lines": 321,
+      "bytes": 12806,
+      "test": false,
+      "type": ".ts",
+      "domain": "prisma"
+    },
+    {
+      "path": "scripts/visual-qa.sh",
+      "lines": 5,
+      "bytes": 125,
+      "test": false,
+      "type": ".sh",
+      "domain": "scripts"
+    },
+    {
+      "path": "src/actions/resume-actions.test.ts",
+      "lines": 622,
+      "bytes": 21265,
+      "test": true,
+      "type": ".ts",
+      "domain": "src"
+    },
+    {
+      "path": "src/actions/resume-actions.ts",
+      "lines": 1,
+      "bytes": 45,
+      "test": false,
+      "type": ".ts",
+      "domain": "src"
+    },
+    {
+      "path": "src/app/[lang]/career-prep/CareerPrepClient.tsx",
+      "lines": 1023,
+      "bytes": 41558,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/career-prep/career-prep.test.tsx",
+      "lines": 435,
+      "bytes": 13011,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/career-prep/page.tsx",
+      "lines": 77,
+      "bytes": 2888,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/career-prep/print/PrintControls.tsx",
+      "lines": 41,
+      "bytes": 1149,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/career-prep/print/page.tsx",
+      "lines": 203,
+      "bytes": 8692,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/career-prep/print/print.test.tsx",
+      "lines": 94,
+      "bytes": 2984,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/design-system/page.tsx",
+      "lines": 68,
+      "bytes": 3091,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/forgot-password/page.tsx",
+      "lines": 89,
+      "bytes": 3149,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/layout.tsx",
+      "lines": 49,
+      "bytes": 1548,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/login/page.tsx",
+      "lines": 50,
+      "bytes": 1346,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/not-found.tsx",
+      "lines": 38,
+      "bytes": 1740,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/page.tsx",
+      "lines": 113,
+      "bytes": 4447,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/profile/page.test.tsx",
+      "lines": 282,
+      "bytes": 8825,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/profile/page.tsx",
+      "lines": 183,
+      "bytes": 6610,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/reset-password/page.tsx",
+      "lines": 123,
+      "bytes": 4732,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/settings/providers/page.test.tsx",
+      "lines": 107,
+      "bytes": 3048,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/settings/providers/page.tsx",
+      "lines": 59,
+      "bytes": 2213,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/signup/page.tsx",
+      "lines": 50,
+      "bytes": 1357,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/tailor/page.test.tsx",
+      "lines": 186,
+      "bytes": 6971,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/tailor/page.tsx",
+      "lines": 61,
+      "bytes": 1965,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/tracker/page.test.tsx",
+      "lines": 110,
+      "bytes": 3175,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/tracker/page.tsx",
+      "lines": 59,
+      "bytes": 2182,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/[lang]/verify-email/page.tsx",
+      "lines": 92,
+      "bytes": 3397,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/app/[lang]"
+    },
+    {
+      "path": "src/app/actions/account-linking-actions.ts",
+      "lines": 21,
+      "bytes": 631,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/agent-actions.test.ts",
+      "lines": 144,
+      "bytes": 4744,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/agent-actions.ts",
+      "lines": 116,
+      "bytes": 4529,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/application-actions.test.ts",
+      "lines": 163,
+      "bytes": 5016,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/application-actions.ts",
+      "lines": 166,
+      "bytes": 4365,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/ats-engine.test.ts",
+      "lines": 253,
+      "bytes": 7813,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "lines": 504,
+      "bytes": 14996,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/auth.test.ts",
+      "lines": 261,
+      "bytes": 8114,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/auth.ts",
+      "lines": 210,
+      "bytes": 6515,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/career-prep-actions.test.ts",
+      "lines": 57,
+      "bytes": 1601,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/career-prep-actions.ts",
+      "lines": 22,
+      "bytes": 610,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/email-verification-actions.ts",
+      "lines": 38,
+      "bytes": 1178,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/interview-prep-actions.test.ts",
+      "lines": 418,
+      "bytes": 15704,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/interview-prep-actions.ts",
+      "lines": 385,
+      "bytes": 11491,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/outreach-actions.test.ts",
+      "lines": 221,
+      "bytes": 7887,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/outreach-actions.ts",
+      "lines": 438,
+      "bytes": 12191,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/password-reset-actions.ts",
+      "lines": 60,
+      "bytes": 1732,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/profile-ai.test.ts",
+      "lines": 61,
+      "bytes": 2368,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/profile-ai.ts",
+      "lines": 202,
+      "bytes": 9603,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/provider-settings.test.ts",
+      "lines": 406,
+      "bytes": 13714,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/provider-settings.ts",
+      "lines": 425,
+      "bytes": 11733,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/resume-actions.ts",
+      "lines": 570,
+      "bytes": 18857,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/resume-health.test.ts",
+      "lines": 629,
+      "bytes": 23185,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/resume-health.ts",
+      "lines": 952,
+      "bytes": 32513,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/skills-actions.test.ts",
+      "lines": 114,
+      "bytes": 4385,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/skills-actions.ts",
+      "lines": 130,
+      "bytes": 3862,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/tailor.test.ts",
+      "lines": 395,
+      "bytes": 13907,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/tailor.ts",
+      "lines": 392,
+      "bytes": 11772,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/actions/telemetry-actions.ts",
+      "lines": 61,
+      "bytes": 1785,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/actions"
+    },
+    {
+      "path": "src/app/api/agent/route.ts",
+      "lines": 117,
+      "bytes": 3520,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/auth/[...nextauth]/route.ts",
+      "lines": 3,
+      "bytes": 73,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/avatar/route.test.ts",
+      "lines": 59,
+      "bytes": 1965,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/avatar/route.ts",
+      "lines": 90,
+      "bytes": 2883,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/educations/[id]/route.ts",
+      "lines": 68,
+      "bytes": 2233,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/educations/route.ts",
+      "lines": 39,
+      "bytes": 1320,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/experiences/[id]/route.ts",
+      "lines": 68,
+      "bytes": 2278,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/experiences/route.ts",
+      "lines": 39,
+      "bytes": 1349,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/identity/route.ts",
+      "lines": 42,
+      "bytes": 1359,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/profile-api.test.ts",
+      "lines": 729,
+      "bytes": 23389,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/projects/[id]/route.ts",
+      "lines": 68,
+      "bytes": 2211,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/projects/route.ts",
+      "lines": 39,
+      "bytes": 1304,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/reorder/route.ts",
+      "lines": 40,
+      "bytes": 1387,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/route.ts",
+      "lines": 62,
+      "bytes": 1929,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/skills/[id]/route.ts",
+      "lines": 72,
+      "bytes": 2321,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/profile/skills/route.ts",
+      "lines": 106,
+      "bytes": 3478,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/resumes/[id]/pdf/route.test.ts",
+      "lines": 235,
+      "bytes": 7725,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/resumes/[id]/pdf/route.ts",
+      "lines": 356,
+      "bytes": 11770,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/tailor/route.test.ts",
+      "lines": 358,
+      "bytes": 10671,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/tailor/route.ts",
+      "lines": 196,
+      "bytes": 5952,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/telemetry/route.test.ts",
+      "lines": 113,
+      "bytes": 3210,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/api/telemetry/route.ts",
+      "lines": 75,
+      "bytes": 2484,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/app/api"
+    },
+    {
+      "path": "src/app/globals.css",
+      "lines": 386,
+      "bytes": 11547,
+      "test": false,
+      "type": ".css",
+      "domain": "src/app/globals.css"
+    },
+    {
+      "path": "src/auth.test.ts",
+      "lines": 193,
+      "bytes": 5796,
+      "test": true,
+      "type": ".ts",
+      "domain": "src"
+    },
+    {
+      "path": "src/auth.ts",
+      "lines": 132,
+      "bytes": 4093,
+      "test": false,
+      "type": ".ts",
+      "domain": "src"
+    },
+    {
+      "path": "src/components/ats/AtsScoreCard.test.tsx",
+      "lines": 146,
+      "bytes": 4628,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/AtsScoreCard.tsx",
+      "lines": 234,
+      "bytes": 9165,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/AtsWorkbench.test.tsx",
+      "lines": 171,
+      "bytes": 5204,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/AtsWorkbench.tsx",
+      "lines": 268,
+      "bytes": 8862,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/PdfExportButton.test.tsx",
+      "lines": 107,
+      "bytes": 3733,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/PdfExportButton.tsx",
+      "lines": 136,
+      "bytes": 4037,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/SkillsGapCard.test.tsx",
+      "lines": 114,
+      "bytes": 3343,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/SkillsGapCard.tsx",
+      "lines": 158,
+      "bytes": 6927,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/XyzBulletList.test.tsx",
+      "lines": 103,
+      "bytes": 2936,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/XyzBulletList.tsx",
+      "lines": 136,
+      "bytes": 5514,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/ats/index.ts",
+      "lines": 5,
+      "bytes": 160,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/ats"
+    },
+    {
+      "path": "src/components/auth/AuthForm.test.tsx",
+      "lines": 116,
+      "bytes": 5109,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/auth/AuthForm.tsx",
+      "lines": 655,
+      "bytes": 24528,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/auth/AuthScreen.tsx",
+      "lines": 130,
+      "bytes": 5433,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/auth/ForgotPasswordForm.tsx",
+      "lines": 156,
+      "bytes": 5124,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/auth/ResetPasswordForm.tsx",
+      "lines": 339,
+      "bytes": 11641,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/auth/VerifyEmailCard.tsx",
+      "lines": 149,
+      "bytes": 5168,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/auth/copy.ts",
+      "lines": 283,
+      "bytes": 12217,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/auth/index.ts",
+      "lines": 6,
+      "bytes": 256,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/auth"
+    },
+    {
+      "path": "src/components/health/HealthAuditSurface.tsx",
+      "lines": 377,
+      "bytes": 13383,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthAuditViewedTracker.test.tsx",
+      "lines": 23,
+      "bytes": 789,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthAuditViewedTracker.tsx",
+      "lines": 25,
+      "bytes": 692,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthCategorySection.tsx",
+      "lines": 78,
+      "bytes": 2910,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthProfileCard.test.tsx",
+      "lines": 202,
+      "bytes": 6326,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthProfileCard.tsx",
+      "lines": 24,
+      "bytes": 883,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthProfileCardClient.tsx",
+      "lines": 272,
+      "bytes": 10078,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthScoreGauge.test.tsx",
+      "lines": 112,
+      "bytes": 4096,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthScoreGauge.tsx",
+      "lines": 288,
+      "bytes": 10170,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/HealthSuggestionCard.tsx",
+      "lines": 130,
+      "bytes": 5141,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/InteractiveAuditModal.test.tsx",
+      "lines": 77,
+      "bytes": 2236,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/InteractiveAuditModal.tsx",
+      "lines": 478,
+      "bytes": 19229,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/ResumeHealthPanel.test.tsx",
+      "lines": 201,
+      "bytes": 6889,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/ResumeHealthPanel.tsx",
+      "lines": 122,
+      "bytes": 4973,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/SectionHealthRecommendations.test.tsx",
+      "lines": 237,
+      "bytes": 8512,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/health/SectionHealthRecommendations.tsx",
+      "lines": 482,
+      "bytes": 20030,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/health"
+    },
+    {
+      "path": "src/components/interview-prep/InterviewerQuestionsList.tsx",
+      "lines": 137,
+      "bytes": 6371,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/interview-prep"
+    },
+    {
+      "path": "src/components/interview-prep/RehearsalStudio.tsx",
+      "lines": 482,
+      "bytes": 18983,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/interview-prep"
+    },
+    {
+      "path": "src/components/interview-prep/StarQuestionCard.tsx",
+      "lines": 463,
+      "bytes": 20210,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/interview-prep"
+    },
+    {
+      "path": "src/components/interview-prep/TargetJobDrawer.tsx",
+      "lines": 183,
+      "bytes": 6996,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/interview-prep"
+    },
+    {
+      "path": "src/components/interview-prep/index.ts",
+      "lines": 4,
+      "bytes": 146,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/interview-prep"
+    },
+    {
+      "path": "src/components/interview-prep/interview-prep.test.tsx",
+      "lines": 200,
+      "bytes": 7268,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/interview-prep"
+    },
+    {
+      "path": "src/components/landing/BrandMark.tsx",
+      "lines": 43,
+      "bytes": 1153,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/Comparison.tsx",
+      "lines": 119,
+      "bytes": 4999,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/Features.tsx",
+      "lines": 219,
+      "bytes": 7943,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/FinalCta.tsx",
+      "lines": 147,
+      "bytes": 6014,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/Hero.tsx",
+      "lines": 400,
+      "bytes": 15927,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/Highlight.tsx",
+      "lines": 61,
+      "bytes": 1583,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/HowItWorks.tsx",
+      "lines": 126,
+      "bytes": 5010,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/LandingFooter.tsx",
+      "lines": 105,
+      "bytes": 4624,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/LandingMobileNav.tsx",
+      "lines": 95,
+      "bytes": 4153,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/LandingNav.tsx",
+      "lines": 87,
+      "bytes": 4046,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/LandingNavWithSession.tsx",
+      "lines": 19,
+      "bytes": 612,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/LandingThemeToggle.test.tsx",
+      "lines": 41,
+      "bytes": 1235,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/LandingThemeToggle.tsx",
+      "lines": 49,
+      "bytes": 1755,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/ProductStory.tsx",
+      "lines": 411,
+      "bytes": 16918,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/Reveal.tsx",
+      "lines": 106,
+      "bytes": 2558,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/StoryPanels.tsx",
+      "lines": 606,
+      "bytes": 23458,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/TrustStrip.tsx",
+      "lines": 77,
+      "bytes": 2980,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/content.ts",
+      "lines": 717,
+      "bytes": 29089,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/landing.test.tsx",
+      "lines": 183,
+      "bytes": 7165,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/showcase-data.ts",
+      "lines": 422,
+      "bytes": 18658,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/landing/use-isomorphic-layout-effect.ts",
+      "lines": 5,
+      "bytes": 167,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/landing"
+    },
+    {
+      "path": "src/components/outreach/ConnectionNoteEditor.tsx",
+      "lines": 161,
+      "bytes": 5819,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/outreach"
+    },
+    {
+      "path": "src/components/outreach/OutreachCard.tsx",
+      "lines": 205,
+      "bytes": 7106,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/outreach"
+    },
+    {
+      "path": "src/components/outreach/OutreachWorkbench.tsx",
+      "lines": 488,
+      "bytes": 17429,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/outreach"
+    },
+    {
+      "path": "src/components/outreach/index.ts",
+      "lines": 3,
+      "bytes": 106,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/outreach"
+    },
+    {
+      "path": "src/components/outreach/outreach.test.tsx",
+      "lines": 148,
+      "bytes": 4918,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/outreach"
+    },
+    {
+      "path": "src/components/profile/AvatarCropModal.tsx",
+      "lines": 454,
+      "bytes": 15691,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/BulletAiFixModal.tsx",
+      "lines": 271,
+      "bytes": 10803,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ConnectedAccountsCard.test.tsx",
+      "lines": 65,
+      "bytes": 2249,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ConnectedAccountsCard.tsx",
+      "lines": 222,
+      "bytes": 8923,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/EducationCard.tsx",
+      "lines": 531,
+      "bytes": 20968,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ExperienceCard.test.tsx",
+      "lines": 110,
+      "bytes": 4115,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ExperienceCard.tsx",
+      "lines": 70,
+      "bytes": 2771,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/IdentityCard.tsx",
+      "lines": 435,
+      "bytes": 16752,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ImportResumeModal.test.tsx",
+      "lines": 220,
+      "bytes": 7406,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ImportResumeModal.tsx",
+      "lines": 67,
+      "bytes": 2186,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/LanguageProfileSwitch.tsx",
+      "lines": 75,
+      "bytes": 2964,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ProfileHub.test.tsx",
+      "lines": 245,
+      "bytes": 7646,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ProfileHub.tsx",
+      "lines": 923,
+      "bytes": 35073,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ProfileOverviewCard.tsx",
+      "lines": 219,
+      "bytes": 8172,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/ProjectsCard.tsx",
+      "lines": 616,
+      "bytes": 23847,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "lines": 834,
+      "bytes": 31925,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/index.ts",
+      "lines": 10,
+      "bytes": 603,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/profile/profile-components.test.tsx",
+      "lines": 508,
+      "bytes": 15309,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/profile"
+    },
+    {
+      "path": "src/components/provider-settings/ProviderCard.test.tsx",
+      "lines": 231,
+      "bytes": 7464,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/provider-settings"
+    },
+    {
+      "path": "src/components/provider-settings/ProviderCard.tsx",
+      "lines": 425,
+      "bytes": 13607,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/provider-settings"
+    },
+    {
+      "path": "src/components/provider-settings/ProviderCardsContainer.tsx",
+      "lines": 81,
+      "bytes": 2212,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/provider-settings"
+    },
+    {
+      "path": "src/components/provider-settings/ProviderSwitcher.test.tsx",
+      "lines": 58,
+      "bytes": 2004,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/provider-settings"
+    },
+    {
+      "path": "src/components/provider-settings/ProviderSwitcher.tsx",
+      "lines": 155,
+      "bytes": 5300,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/provider-settings"
+    },
+    {
+      "path": "src/components/provider-settings/index.ts",
+      "lines": 3,
+      "bytes": 107,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/provider-settings"
+    },
+    {
+      "path": "src/components/resume/ResumeIngestionContainer.tsx",
+      "lines": 84,
+      "bytes": 2489,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/resume"
+    },
+    {
+      "path": "src/components/resume/ResumeReviewWorkbench.tsx",
+      "lines": 1048,
+      "bytes": 40767,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/resume"
+    },
+    {
+      "path": "src/components/resume/ResumeUploadDropzone.tsx",
+      "lines": 371,
+      "bytes": 14162,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/resume"
+    },
+    {
+      "path": "src/components/resume/index.ts",
+      "lines": 3,
+      "bytes": 122,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/resume"
+    },
+    {
+      "path": "src/components/resume/resume-review.test.tsx",
+      "lines": 447,
+      "bytes": 14699,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/resume"
+    },
+    {
+      "path": "src/components/tailor/AdaptiveStudioWizard.test.tsx",
+      "lines": 372,
+      "bytes": 14506,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/AdaptiveStudioWizard.tsx",
+      "lines": 43,
+      "bytes": 1385,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/BeforeAfterComparison.tsx",
+      "lines": 216,
+      "bytes": 9418,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/CandidateBadge.tsx",
+      "lines": 83,
+      "bytes": 2811,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/ExperienceForm.test.tsx",
+      "lines": 243,
+      "bytes": 7590,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/ExperienceForm.tsx",
+      "lines": 372,
+      "bytes": 13153,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/JobPostingForm.test.tsx",
+      "lines": 133,
+      "bytes": 4401,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/JobPostingForm.tsx",
+      "lines": 193,
+      "bytes": 7160,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/LiveTailorStream.test.tsx",
+      "lines": 161,
+      "bytes": 5432,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/LiveTailorStream.tsx",
+      "lines": 296,
+      "bytes": 12212,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/MissingProfileBanner.tsx",
+      "lines": 53,
+      "bytes": 2095,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/OutreachAccordion.test.tsx",
+      "lines": 160,
+      "bytes": 5041,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/OutreachAccordion.tsx",
+      "lines": 190,
+      "bytes": 6974,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/SignInCard.test.tsx",
+      "lines": 87,
+      "bytes": 3103,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/SignInCard.tsx",
+      "lines": 161,
+      "bytes": 5984,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/StudioContainer.test.tsx",
+      "lines": 377,
+      "bytes": 12749,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/StudioContainer.tsx",
+      "lines": 104,
+      "bytes": 3911,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TailorActionBar.test.tsx",
+      "lines": 166,
+      "bytes": 5104,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TailorActionBar.tsx",
+      "lines": 149,
+      "bytes": 5692,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TailorCalibrationModal.test.tsx",
+      "lines": 79,
+      "bytes": 2936,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TailorCalibrationModal.tsx",
+      "lines": 347,
+      "bytes": 13238,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TailorCopilot.tsx",
+      "lines": 43,
+      "bytes": 1126,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TailorStudioContent.tsx",
+      "lines": 151,
+      "bytes": 4968,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TailoredHistoryDrawer.tsx",
+      "lines": 205,
+      "bytes": 8575,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TemplatePreviewModal.test.tsx",
+      "lines": 86,
+      "bytes": 2629,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/TemplatePreviewModal.tsx",
+      "lines": 363,
+      "bytes": 14729,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/tailor/index.ts",
+      "lines": 10,
+      "bytes": 344,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/tailor"
+    },
+    {
+      "path": "src/components/theme-provider.test.tsx",
+      "lines": 49,
+      "bytes": 1385,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/theme-provider.test.tsx"
+    },
+    {
+      "path": "src/components/theme-provider.tsx",
+      "lines": 18,
+      "bytes": 613,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/theme-provider.tsx"
+    },
+    {
+      "path": "src/components/tracker/ApplicationDetailsDrawer.tsx",
+      "lines": 613,
+      "bytes": 21467,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/KanbanCard.tsx",
+      "lines": 276,
+      "bytes": 10123,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/KanbanColumn.tsx",
+      "lines": 136,
+      "bytes": 4371,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/KanbanContainer.tsx",
+      "lines": 633,
+      "bytes": 20715,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/KanbanToolbar.tsx",
+      "lines": 182,
+      "bytes": 6996,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/QuickAddApplicationModal.tsx",
+      "lines": 236,
+      "bytes": 7929,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/TrackerContent.tsx",
+      "lines": 75,
+      "bytes": 2167,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/TrackerCopilot.tsx",
+      "lines": 62,
+      "bytes": 2195,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/index.ts",
+      "lines": 7,
+      "bytes": 245,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/tracker/tracker.test.tsx",
+      "lines": 434,
+      "bytes": 14000,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/tracker"
+    },
+    {
+      "path": "src/components/ui/agent-copilot-drawer.test.tsx",
+      "lines": 221,
+      "bytes": 7301,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/agent-copilot-drawer.tsx",
+      "lines": 604,
+      "bytes": 20754,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/agent-showcase.tsx",
+      "lines": 53,
+      "bytes": 2185,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/agent-tool-step-badge.test.tsx",
+      "lines": 179,
+      "bytes": 5598,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/agent-tool-step-badge.tsx",
+      "lines": 193,
+      "bytes": 6444,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/badge.tsx",
+      "lines": 29,
+      "bytes": 1181,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/button.tsx",
+      "lines": 48,
+      "bytes": 1955,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/card.tsx",
+      "lines": 54,
+      "bytes": 1795,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/components.test.tsx",
+      "lines": 306,
+      "bytes": 9786,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/dialog.tsx",
+      "lines": 98,
+      "bytes": 3581,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/dropdown-menu.tsx",
+      "lines": 72,
+      "bytes": 2829,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/hitl-approval-banner.test.tsx",
+      "lines": 166,
+      "bytes": 5012,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/hitl-approval-banner.tsx",
+      "lines": 194,
+      "bytes": 8802,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/index.ts",
+      "lines": 13,
+      "bytes": 372,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/input.tsx",
+      "lines": 21,
+      "bytes": 802,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/language-switcher.tsx",
+      "lines": 96,
+      "bytes": 3095,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/memory-fact-pill.test.tsx",
+      "lines": 127,
+      "bytes": 3902,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/memory-fact-pill.tsx",
+      "lines": 274,
+      "bytes": 9317,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/rtl-icon.tsx",
+      "lines": 15,
+      "bytes": 508,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/split-workbench.test.tsx",
+      "lines": 195,
+      "bytes": 7046,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/split-workbench.tsx",
+      "lines": 317,
+      "bytes": 9877,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/surface.test.tsx",
+      "lines": 98,
+      "bytes": 4384,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/surface.tsx",
+      "lines": 64,
+      "bytes": 1942,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/textarea.tsx",
+      "lines": 20,
+      "bytes": 747,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/theme-switcher.tsx",
+      "lines": 76,
+      "bytes": 2407,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/workbench-section.test.tsx",
+      "lines": 125,
+      "bytes": 4540,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/ui/workbench-section.tsx",
+      "lines": 164,
+      "bytes": 4579,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/ui"
+    },
+    {
+      "path": "src/components/workspace/AccountMenu.tsx",
+      "lines": 218,
+      "bytes": 8411,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/workspace/WorkspaceHeader.tsx",
+      "lines": 53,
+      "bytes": 1766,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/workspace/WorkspaceMobileMenu.tsx",
+      "lines": 57,
+      "bytes": 2141,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/workspace/WorkspaceNav.tsx",
+      "lines": 78,
+      "bytes": 2599,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/workspace/WorkspaceSettingsMenu.test.tsx",
+      "lines": 88,
+      "bytes": 3325,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/workspace/WorkspaceSettingsMenu.tsx",
+      "lines": 307,
+      "bytes": 11560,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/workspace/WorkspaceSidebarClient.test.tsx",
+      "lines": 144,
+      "bytes": 5040,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/workspace/WorkspaceSidebarClient.tsx",
+      "lines": 557,
+      "bytes": 22528,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/workspace/index.ts",
+      "lines": 9,
+      "bytes": 564,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/components/workspace/workspace.test.tsx",
+      "lines": 136,
+      "bytes": 4013,
+      "test": true,
+      "type": ".tsx",
+      "domain": "src/components/workspace"
+    },
+    {
+      "path": "src/hooks/agent/use-agent-showcase.ts",
+      "lines": 166,
+      "bytes": 5926,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/agent"
+    },
+    {
+      "path": "src/hooks/agent/use-agent-storage.test.ts",
+      "lines": 53,
+      "bytes": 2063,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/hooks/agent"
+    },
+    {
+      "path": "src/hooks/agent/use-agent-storage.ts",
+      "lines": 72,
+      "bytes": 2248,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/agent"
+    },
+    {
+      "path": "src/hooks/agent/use-agent-tool-steps.ts",
+      "lines": 178,
+      "bytes": 5502,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/agent"
+    },
+    {
+      "path": "src/hooks/agent/use-hitl-queue.ts",
+      "lines": 182,
+      "bytes": 6131,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/agent"
+    },
+    {
+      "path": "src/hooks/agent/use-memory-facts.test.ts",
+      "lines": 39,
+      "bytes": 1338,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/hooks/agent"
+    },
+    {
+      "path": "src/hooks/agent/use-memory-facts.ts",
+      "lines": 128,
+      "bytes": 4069,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/agent"
+    },
+    {
+      "path": "src/hooks/agent/use-tailor-agent-adapter.ts",
+      "lines": 47,
+      "bytes": 1809,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/agent"
+    },
+    {
+      "path": "src/hooks/agent/use-tracker-agent-adapter.ts",
+      "lines": 57,
+      "bytes": 2109,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/agent"
+    },
+    {
+      "path": "src/hooks/agent/use-workbench-adapters.test.ts",
+      "lines": 47,
+      "bytes": 2131,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/hooks/agent"
+    },
+    {
+      "path": "src/hooks/use-agent-chat.test.ts",
+      "lines": 525,
+      "bytes": 16541,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/hooks/use-agent-chat.test.ts"
+    },
+    {
+      "path": "src/hooks/use-agent-chat.ts",
+      "lines": 204,
+      "bytes": 5460,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/hooks/use-agent-chat.ts"
+    },
+    {
+      "path": "src/lib/agent-chat-storage.ts",
+      "lines": 14,
+      "bytes": 466,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/agent-chat-storage.ts"
+    },
+    {
+      "path": "src/lib/ai/agent-tools.test.ts",
+      "lines": 62,
+      "bytes": 2152,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/agent-tools.ts",
+      "lines": 101,
+      "bytes": 3774,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/ats-prompt.test.ts",
+      "lines": 132,
+      "bytes": 5218,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/ats-prompt.ts",
+      "lines": 309,
+      "bytes": 12257,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/prompts/agent-prompt.ts",
+      "lines": 35,
+      "bytes": 3492,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/prompts/interview-prep.test.ts",
+      "lines": 96,
+      "bytes": 4000,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/prompts/interview-prep.ts",
+      "lines": 183,
+      "bytes": 8977,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/prompts/outreach.test.ts",
+      "lines": 94,
+      "bytes": 4126,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/prompts/outreach.ts",
+      "lines": 212,
+      "bytes": 10693,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/prompts/resume-parser.test.ts",
+      "lines": 129,
+      "bytes": 4314,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/prompts/resume-parser.ts",
+      "lines": 165,
+      "bytes": 6965,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/provider-client.test.ts",
+      "lines": 152,
+      "bytes": 4542,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/provider-client.ts",
+      "lines": 53,
+      "bytes": 1575,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/provider-models.test.ts",
+      "lines": 112,
+      "bytes": 4233,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/provider-models.ts",
+      "lines": 160,
+      "bytes": 4830,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/tailor-prompt.test.ts",
+      "lines": 96,
+      "bytes": 3673,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ai/tailor-prompt.ts",
+      "lines": 297,
+      "bytes": 10449,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/ai"
+    },
+    {
+      "path": "src/lib/ats/scoring.test.ts",
+      "lines": 156,
+      "bytes": 6305,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/ats"
+    },
+    {
+      "path": "src/lib/ats/scoring.ts",
+      "lines": 431,
+      "bytes": 11402,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/ats"
+    },
+    {
+      "path": "src/lib/auth/account-linking.test.ts",
+      "lines": 59,
+      "bytes": 1809,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/auth"
+    },
+    {
+      "path": "src/lib/auth/account-linking.ts",
+      "lines": 68,
+      "bytes": 1663,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/auth"
+    },
+    {
+      "path": "src/lib/auth/callback-url.test.ts",
+      "lines": 44,
+      "bytes": 1571,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/auth"
+    },
+    {
+      "path": "src/lib/auth/callback-url.ts",
+      "lines": 42,
+      "bytes": 1373,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/auth"
+    },
+    {
+      "path": "src/lib/auth/email-verification.test.ts",
+      "lines": 104,
+      "bytes": 3603,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/auth"
+    },
+    {
+      "path": "src/lib/auth/email-verification.ts",
+      "lines": 144,
+      "bytes": 3799,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/auth"
+    },
+    {
+      "path": "src/lib/auth/password-reset.test.ts",
+      "lines": 174,
+      "bytes": 5900,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/auth"
+    },
+    {
+      "path": "src/lib/auth/password-reset.ts",
+      "lines": 172,
+      "bytes": 4876,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/auth"
+    },
+    {
+      "path": "src/lib/auth/require-session.test.ts",
+      "lines": 51,
+      "bytes": 1690,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/auth"
+    },
+    {
+      "path": "src/lib/auth/require-session.ts",
+      "lines": 18,
+      "bytes": 634,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/auth"
+    },
+    {
+      "path": "src/lib/crypto.test.ts",
+      "lines": 78,
+      "bytes": 2808,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/crypto.test.ts"
+    },
+    {
+      "path": "src/lib/crypto.ts",
+      "lines": 82,
+      "bytes": 2325,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/crypto.ts"
+    },
+    {
+      "path": "src/lib/db/analytics.test.ts",
+      "lines": 74,
+      "bytes": 2163,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/analytics.ts",
+      "lines": 36,
+      "bytes": 1026,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/applications.test.ts",
+      "lines": 160,
+      "bytes": 4679,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/applications.ts",
+      "lines": 455,
+      "bytes": 11748,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/career-prep.test.ts",
+      "lines": 294,
+      "bytes": 10239,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/career-prep.ts",
+      "lines": 281,
+      "bytes": 7630,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/job-postings.test.ts",
+      "lines": 110,
+      "bytes": 3529,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/job-postings.ts",
+      "lines": 139,
+      "bytes": 3317,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/parsed-resumes.test.ts",
+      "lines": 267,
+      "bytes": 8229,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/parsed-resumes.ts",
+      "lines": 131,
+      "bytes": 3292,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/profiles.test.ts",
+      "lines": 124,
+      "bytes": 3351,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/profiles.ts",
+      "lines": 670,
+      "bytes": 20154,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/provider-settings.test.ts",
+      "lines": 203,
+      "bytes": 6047,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/provider-settings.ts",
+      "lines": 177,
+      "bytes": 4501,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/repository.test.ts",
+      "lines": 146,
+      "bytes": 4891,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/tailored-resumes.test.ts",
+      "lines": 215,
+      "bytes": 6651,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/tailored-resumes.ts",
+      "lines": 255,
+      "bytes": 6221,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/db/verify-runtime.test.ts",
+      "lines": 173,
+      "bytes": 6126,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/db"
+    },
+    {
+      "path": "src/lib/email/send-email.test.ts",
+      "lines": 117,
+      "bytes": 3341,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/email"
+    },
+    {
+      "path": "src/lib/email/send-email.ts",
+      "lines": 249,
+      "bytes": 11612,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/email"
+    },
+    {
+      "path": "src/lib/fixtures/sample-candidate.ts",
+      "lines": 100,
+      "bytes": 4126,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/fixtures"
+    },
+    {
+      "path": "src/lib/fonts.ts",
+      "lines": 36,
+      "bytes": 861,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/fonts.ts"
+    },
+    {
+      "path": "src/lib/health/constants.ts",
+      "lines": 53,
+      "bytes": 1455,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/health"
+    },
+    {
+      "path": "src/lib/health/queries.ts",
+      "lines": 493,
+      "bytes": 16465,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/health"
+    },
+    {
+      "path": "src/lib/health/rules.test.ts",
+      "lines": 475,
+      "bytes": 17383,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/health"
+    },
+    {
+      "path": "src/lib/health/rules.ts",
+      "lines": 940,
+      "bytes": 33739,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/health"
+    },
+    {
+      "path": "src/lib/i18n/config.ts",
+      "lines": 18,
+      "bytes": 543,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/i18n"
+    },
+    {
+      "path": "src/lib/i18n/get-dictionary.test.ts",
+      "lines": 71,
+      "bytes": 2398,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/i18n"
+    },
+    {
+      "path": "src/lib/i18n/get-dictionary.ts",
+      "lines": 45,
+      "bytes": 1441,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/i18n"
+    },
+    {
+      "path": "src/lib/i18n/resume-language.ts",
+      "lines": 31,
+      "bytes": 984,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/i18n"
+    },
+    {
+      "path": "src/lib/i18n/types.ts",
+      "lines": 292,
+      "bytes": 6634,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/i18n"
+    },
+    {
+      "path": "src/lib/kanban-utils.test.ts",
+      "lines": 98,
+      "bytes": 3662,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/kanban-utils.test.ts"
+    },
+    {
+      "path": "src/lib/kanban-utils.ts",
+      "lines": 97,
+      "bytes": 2833,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/kanban-utils.ts"
+    },
+    {
+      "path": "src/lib/parsing/extract.test.ts",
+      "lines": 205,
+      "bytes": 8239,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/parsing"
+    },
+    {
+      "path": "src/lib/parsing/extract.ts",
+      "lines": 183,
+      "bytes": 5426,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/parsing"
+    },
+    {
+      "path": "src/lib/pdf/AtsResumeDocument.tsx",
+      "lines": 862,
+      "bytes": 26004,
+      "test": false,
+      "type": ".tsx",
+      "domain": "src/lib/pdf"
+    },
+    {
+      "path": "src/lib/pdf/arabic-shaping.test.ts",
+      "lines": 61,
+      "bytes": 2428,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/pdf"
+    },
+    {
+      "path": "src/lib/pdf/arabic-shaping.ts",
+      "lines": 36,
+      "bytes": 1080,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/pdf"
+    },
+    {
+      "path": "src/lib/pdf/fonts.test.ts",
+      "lines": 15,
+      "bytes": 437,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/pdf"
+    },
+    {
+      "path": "src/lib/pdf/fonts.ts",
+      "lines": 49,
+      "bytes": 1314,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/pdf"
+    },
+    {
+      "path": "src/lib/pdf/render.test.ts",
+      "lines": 358,
+      "bytes": 12607,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/pdf"
+    },
+    {
+      "path": "src/lib/pdf/render.ts",
+      "lines": 18,
+      "bytes": 655,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/pdf"
+    },
+    {
+      "path": "src/lib/pdf/templates.test.ts",
+      "lines": 52,
+      "bytes": 1769,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/pdf"
+    },
+    {
+      "path": "src/lib/pdf/templates.ts",
+      "lines": 326,
+      "bytes": 15986,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/pdf"
+    },
+    {
+      "path": "src/lib/prisma.test.ts",
+      "lines": 49,
+      "bytes": 1518,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/prisma.test.ts"
+    },
+    {
+      "path": "src/lib/prisma.ts",
+      "lines": 9,
+      "bytes": 279,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/prisma.ts"
+    },
+    {
+      "path": "src/lib/skills/classifier.ts",
+      "lines": 79,
+      "bytes": 2802,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/skills"
+    },
+    {
+      "path": "src/lib/telemetry/client.ts",
+      "lines": 79,
+      "bytes": 2041,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/telemetry"
+    },
+    {
+      "path": "src/lib/telemetry/rate-limiter.test.ts",
+      "lines": 81,
+      "bytes": 2615,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/telemetry"
+    },
+    {
+      "path": "src/lib/telemetry/rate-limiter.ts",
+      "lines": 135,
+      "bytes": 3232,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/telemetry"
+    },
+    {
+      "path": "src/lib/text/action-verbs.test.ts",
+      "lines": 58,
+      "bytes": 2634,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/text"
+    },
+    {
+      "path": "src/lib/text/action-verbs.ts",
+      "lines": 133,
+      "bytes": 3307,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/text"
+    },
+    {
+      "path": "src/lib/text/normalize-digits.test.ts",
+      "lines": 25,
+      "bytes": 992,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/text"
+    },
+    {
+      "path": "src/lib/text/normalize-digits.ts",
+      "lines": 25,
+      "bytes": 1039,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/text"
+    },
+    {
+      "path": "src/lib/utils.ts",
+      "lines": 6,
+      "bytes": 166,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/utils.ts"
+    },
+    {
+      "path": "src/lib/validations/agent.ts",
+      "lines": 68,
+      "bytes": 2188,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/application.ts",
+      "lines": 62,
+      "bytes": 2346,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/auth.test.ts",
+      "lines": 196,
+      "bytes": 6994,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/auth.ts",
+      "lines": 248,
+      "bytes": 6390,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/career-prep.test.ts",
+      "lines": 344,
+      "bytes": 11978,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/career-prep.ts",
+      "lines": 595,
+      "bytes": 29132,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/index.ts",
+      "lines": 9,
+      "bytes": 267,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/job-posting.ts",
+      "lines": 11,
+      "bytes": 483,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/parsed-resume.ts",
+      "lines": 99,
+      "bytes": 4120,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/profile-management.test.ts",
+      "lines": 153,
+      "bytes": 4956,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/profile.ts",
+      "lines": 204,
+      "bytes": 8400,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/provider-settings.ts",
+      "lines": 33,
+      "bytes": 1066,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/tailor.test.ts",
+      "lines": 160,
+      "bytes": 5146,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/tailor.ts",
+      "lines": 34,
+      "bytes": 1444,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/tailored-resume.test.ts",
+      "lines": 180,
+      "bytes": 5685,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/tailored-resume.ts",
+      "lines": 184,
+      "bytes": 5734,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/telemetry.test.ts",
+      "lines": 68,
+      "bytes": 1902,
+      "test": true,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/lib/validations/telemetry.ts",
+      "lines": 25,
+      "bytes": 916,
+      "test": false,
+      "type": ".ts",
+      "domain": "src/lib/validations"
+    },
+    {
+      "path": "src/types/agent.ts",
+      "lines": 124,
+      "bytes": 3056,
+      "test": false,
+      "type": ".ts",
+      "domain": "src"
+    },
+    {
+      "path": "src/types/arabic-shaping.d.ts",
+      "lines": 39,
+      "bytes": 1094,
+      "test": false,
+      "type": ".ts",
+      "domain": "src"
+    },
+    {
+      "path": "src/types/mammoth.d.ts",
+      "lines": 14,
+      "bytes": 355,
+      "test": false,
+      "type": ".ts",
+      "domain": "src"
+    }
+  ]
+}

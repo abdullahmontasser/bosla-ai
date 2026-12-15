@@ -6,6 +6,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Split Tailor Studio into focused views and hooks for streaming, history, editing and PDF export (see spec 0019).
+- Split resume import and experience editing into smaller views and hooks, retaining review and ordering controls (see spec 0020).
+- Rebuilt the design system showcase with interactive token, layout and agent examples in both languages (see spec 0021).
+- Updated Next.js to 16.5.1 and moved locale routing from middleware to the proxy convention. The project now requires Node.js 24.
+- Extended visual QA to capture localized showcase views across desktop, tablet and phone sizes.
+
 ### Added
 
 - Connected the Copilot to Tailor Studio and the Tracker. You can approve resume summary edits and application stage changes in their workbenches (see spec 0018).

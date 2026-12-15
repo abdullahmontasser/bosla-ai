@@ -1,0 +1,4009 @@
+{
+  "physical_utilities": [
+    {
+      "path": "src/components/ui/dialog.tsx",
+      "line": 38
+    }
+  ],
+  "client_components": [
+    {
+      "path": "src/components/design-system/layout-preview.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/design-system/token-inspector.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/app/[lang]/career-prep/CareerPrepClient.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/app/[lang]/career-prep/print/PrintControls.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ats/AtsScoreCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ats/AtsWorkbench.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ats/PdfExportButton.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ats/SkillsGapCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ats/XyzBulletList.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/auth/AuthForm.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/auth/ForgotPasswordForm.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/auth/ResetPasswordForm.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/auth/VerifyEmailCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/health/HealthAuditSurface.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/health/HealthAuditViewedTracker.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/health/HealthCategorySection.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/health/HealthProfileCardClient.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/health/HealthScoreGauge.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/health/InteractiveAuditModal.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/health/SectionHealthRecommendations.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/interview-prep/InterviewerQuestionsList.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/interview-prep/RehearsalStudio.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/interview-prep/StarQuestionCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/interview-prep/TargetJobDrawer.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/landing/Hero.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/landing/LandingMobileNav.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/landing/LandingThemeToggle.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/landing/ProductStory.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/landing/Reveal.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/landing/use-isomorphic-layout-effect.ts",
+      "line": 1
+    },
+    {
+      "path": "src/components/outreach/ConnectionNoteEditor.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/outreach/OutreachCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/outreach/OutreachWorkbench.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/AvatarCropModal.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/BulletAiFixModal.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/ConnectedAccountsCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/EducationCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/ExperienceCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/IdentityCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/ImportResumeModal.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/LanguageProfileSwitch.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/ProfileHub.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/ProfileOverviewCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/ProjectsCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/provider-settings/ProviderCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/provider-settings/ProviderCardsContainer.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/provider-settings/ProviderSwitcher.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/resume/ResumeIngestionContainer.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/resume/ResumeReviewWorkbench.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/resume/ResumeUploadDropzone.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/AdaptiveStudioWizard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/BeforeAfterComparison.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/CandidateBadge.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/ExperienceForm.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/JobPostingForm.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/LiveTailorStream.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/MissingProfileBanner.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/OutreachAccordion.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/SignInCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/StudioContainer.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/TailorActionBar.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/TailorCalibrationModal.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/TailorCopilot.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/TailorStudioContent.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/TailoredHistoryDrawer.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tailor/TemplatePreviewModal.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/theme-provider.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tracker/ApplicationDetailsDrawer.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tracker/KanbanCard.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tracker/KanbanColumn.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tracker/KanbanContainer.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tracker/KanbanToolbar.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tracker/QuickAddApplicationModal.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tracker/TrackerContent.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/tracker/TrackerCopilot.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ui/agent-copilot-drawer.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ui/agent-showcase.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ui/agent-tool-step-badge.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ui/dialog.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ui/dropdown-menu.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ui/hitl-approval-banner.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ui/language-switcher.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ui/memory-fact-pill.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ui/split-workbench.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ui/theme-switcher.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/ui/workbench-section.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/workspace/AccountMenu.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/workspace/WorkspaceMobileMenu.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/workspace/WorkspaceNav.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/workspace/WorkspaceSettingsMenu.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/components/workspace/WorkspaceSidebarClient.tsx",
+      "line": 1
+    },
+    {
+      "path": "src/hooks/agent/use-agent-showcase.ts",
+      "line": 1
+    },
+    {
+      "path": "src/hooks/agent/use-agent-storage.ts",
+      "line": 1
+    },
+    {
+      "path": "src/hooks/agent/use-agent-tool-steps.ts",
+      "line": 1
+    },
+    {
+      "path": "src/hooks/agent/use-hitl-queue.ts",
+      "line": 1
+    },
+    {
+      "path": "src/hooks/agent/use-memory-facts.ts",
+      "line": 1
+    },
+    {
+      "path": "src/hooks/agent/use-tailor-agent-adapter.ts",
+      "line": 1
+    },
+    {
+      "path": "src/hooks/agent/use-tracker-agent-adapter.ts",
+      "line": 1
+    },
+    {
+      "path": "src/hooks/use-agent-chat.ts",
+      "line": 1
+    }
+  ],
+  "fetch_in_tsx": [
+    {
+      "path": "src/hooks/profile/use-experience-form.ts",
+      "line": 51
+    },
+    {
+      "path": "src/hooks/profile/use-experience-list.ts",
+      "line": 19
+    },
+    {
+      "path": "src/hooks/profile/use-experience-list.ts",
+      "line": 40
+    },
+    {
+      "path": "src/hooks/tailor/downloadPdf.ts",
+      "line": 22
+    },
+    {
+      "path": "src/hooks/tailor/downloadPdf.ts",
+      "line": 33
+    },
+    {
+      "path": "src/hooks/tailor/streamResume.ts",
+      "line": 16
+    },
+    {
+      "path": "src/app/actions/provider-settings.ts",
+      "line": 163
+    },
+    {
+      "path": "src/app/actions/provider-settings.ts",
+      "line": 183
+    },
+    {
+      "path": "src/app/actions/provider-settings.ts",
+      "line": 205
+    },
+    {
+      "path": "src/app/actions/provider-settings.ts",
+      "line": 225
+    },
+    {
+      "path": "src/app/actions/provider-settings.ts",
+      "line": 252
+    },
+    {
+      "path": "src/components/ats/PdfExportButton.tsx",
+      "line": 40
+    },
+    {
+      "path": "src/components/health/InteractiveAuditModal.tsx",
+      "line": 104
+    },
+    {
+      "path": "src/components/health/InteractiveAuditModal.tsx",
+      "line": 122
+    },
+    {
+      "path": "src/components/health/InteractiveAuditModal.tsx",
+      "line": 139
+    },
+    {
+      "path": "src/components/profile/AvatarCropModal.tsx",
+      "line": 240
+    },
+    {
+      "path": "src/components/profile/AvatarCropModal.tsx",
+      "line": 270
+    },
+    {
+      "path": "src/components/profile/EducationCard.tsx",
+      "line": 100
+    },
+    {
+      "path": "src/components/profile/EducationCard.tsx",
+      "line": 123
+    },
+    {
+      "path": "src/components/profile/EducationCard.tsx",
+      "line": 181
+    },
+    {
+      "path": "src/components/profile/EducationCard.tsx",
+      "line": 208
+    },
+    {
+      "path": "src/components/profile/IdentityCard.tsx",
+      "line": 148
+    },
+    {
+      "path": "src/components/profile/ProfileHub.tsx",
+      "line": 156
+    },
+    {
+      "path": "src/components/profile/ProfileHub.tsx",
+      "line": 257
+    },
+    {
+      "path": "src/components/profile/ProfileHub.tsx",
+      "line": 276
+    },
+    {
+      "path": "src/components/profile/ProfileHub.tsx",
+      "line": 350
+    },
+    {
+      "path": "src/components/profile/ProfileHub.tsx",
+      "line": 462
+    },
+    {
+      "path": "src/components/profile/ProfileHub.tsx",
+      "line": 493
+    },
+    {
+      "path": "src/components/profile/ProfileHub.tsx",
+      "line": 554
+    },
+    {
+      "path": "src/components/profile/ProjectsCard.tsx",
+      "line": 131
+    },
+    {
+      "path": "src/components/profile/ProjectsCard.tsx",
+      "line": 153
+    },
+    {
+      "path": "src/components/profile/ProjectsCard.tsx",
+      "line": 208
+    },
+    {
+      "path": "src/components/profile/ProjectsCard.tsx",
+      "line": 234
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "line": 90
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "line": 132
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "line": 177
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "line": 197
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "line": 231
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "line": 286
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "line": 310
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "line": 338
+    },
+    {
+      "path": "src/components/profile/SkillsCard.tsx",
+      "line": 367
+    },
+    {
+      "path": "src/lib/email/send-email.ts",
+      "line": 50
+    },
+    {
+      "path": "src/lib/telemetry/client.ts",
+      "line": 57
+    }
+  ],
+  "unsafe_cast": [
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 94
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 95
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 171
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 215
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 264
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 275
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 276
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 348
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 359
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 392
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 394
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 446
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 447
+    },
+    {
+      "path": "src/app/actions/ats-engine.ts",
+      "line": 489
+    },
+    {
+      "path": "src/app/actions/interview-prep-actions.ts",
+      "line": 170
+    },
+    {
+      "path": "src/app/actions/interview-prep-actions.ts",
+      "line": 231
+    },
+    {
+      "path": "src/app/actions/interview-prep-actions.ts",
+      "line": 376
+    },
+    {
+      "path": "src/app/actions/outreach-actions.ts",
+      "line": 123
+    },
+    {
+      "path": "src/app/actions/outreach-actions.ts",
+      "line": 193
+    },
+    {
+      "path": "src/app/actions/outreach-actions.ts",
+      "line": 250
+    },
+    {
+      "path": "src/app/actions/outreach-actions.ts",
+      "line": 311
+    },
+    {
+      "path": "src/app/actions/outreach-actions.ts",
+      "line": 381
+    },
+    {
+      "path": "src/app/actions/tailor.ts",
+      "line": 237
+    },
+    {
+      "path": "src/app/actions/tailor.ts",
+      "line": 256
+    },
+    {
+      "path": "src/app/actions/tailor.ts",
+      "line": 274
+    },
+    {
+      "path": "src/app/actions/tailor.ts",
+      "line": 299
+    },
+    {
+      "path": "src/app/api/resumes/[id]/pdf/route.ts",
+      "line": 99
+    },
+    {
+      "path": "src/app/api/tailor/route.ts",
+      "line": 170
+    },
+    {
+      "path": "src/components/tracker/KanbanContainer.tsx",
+      "line": 190
+    },
+    {
+      "path": "src/components/ui/agent-copilot-drawer.tsx",
+      "line": 446
+    },
+    {
+      "path": "src/hooks/use-agent-chat.ts",
+      "line": 98
+    },
+    {
+      "path": "src/hooks/use-agent-chat.ts",
+      "line": 100
+    },
+    {
+      "path": "src/lib/db/parsed-resumes.ts",
+      "line": 53
+    },
+    {
+      "path": "src/lib/db/parsed-resumes.ts",
+      "line": 102
+    },
+    {
+      "path": "src/lib/db/tailored-resumes.ts",
+      "line": 54
+    },
+    {
+      "path": "src/lib/db/tailored-resumes.ts",
+      "line": 57
+    },
+    {
+      "path": "src/lib/db/tailored-resumes.ts",
+      "line": 59
+    },
+    {
+      "path": "src/lib/db/tailored-resumes.ts",
+      "line": 62
+    },
+    {
+      "path": "src/lib/db/tailored-resumes.ts",
+      "line": 158
+    },
+    {
+      "path": "src/lib/db/tailored-resumes.ts",
+      "line": 189
+    },
+    {
+      "path": "src/lib/db/tailored-resumes.ts",
+      "line": 197
+    },
+    {
+      "path": "src/lib/health/queries.ts",
+      "line": 274
+    },
+    {
+      "path": "src/lib/health/queries.ts",
+      "line": 291
+    },
+    {
+      "path": "src/lib/health/queries.ts",
+      "line": 392
+    },
+    {
+      "path": "src/lib/health/queries.ts",
+      "line": 418
+    },
+    {
+      "path": "src/lib/health/queries.ts",
+      "line": 433
+    },
+    {
+      "path": "src/lib/i18n/get-dictionary.ts",
+      "line": 44
+    },
+    {
+      "path": "src/lib/pdf/render.ts",
+      "line": 15
+    },
+    {
+      "path": "src/lib/prisma.ts",
+      "line": 3
+    }
+  ],
+  "dependency_references": {
+    "@ai-sdk/anthropic": [
+      "docs/specs/0004-ai-provider-configuration/index.md",
+      "src/lib/ai/provider-client.test.ts",
+      "src/lib/ai/provider-client.ts"
+    ],
+    "@ai-sdk/google": [
+      "docs/specs/0004-ai-provider-configuration/index.md",
+      "src/lib/ai/provider-client.test.ts",
+      "src/lib/ai/provider-client.ts"
+    ],
+    "@ai-sdk/groq": [
+      "docs/specs/0004-ai-provider-configuration/index.md",
+      "src/lib/ai/provider-client.test.ts",
+      "src/lib/ai/provider-client.ts"
+    ],
+    "@ai-sdk/openai": [
+      "docs/specs/0004-ai-provider-configuration/index.md",
+      "src/lib/ai/provider-client.test.ts",
+      "src/lib/ai/provider-client.ts"
+    ],
+    "@ai-sdk/react": ["src/hooks/use-agent-chat.test.ts", "src/hooks/use-agent-chat.ts"],
+    "@auth/prisma-adapter": [
+      "docs/guides/development-workflow.md",
+      "docs/specs/0004-ai-provider-configuration/index.md",
+      "src/auth.test.ts",
+      "src/auth.ts"
+    ],
+    "@dnd-kit/core": [
+      "docs/specs/0009-job-application-kanban-tracker/index.md",
+      "docs/specs/0009-job-application-kanban-tracker/rationale.md",
+      "src/components/tracker/KanbanColumn.tsx",
+      "src/components/tracker/KanbanContainer.tsx"
+    ],
+    "@dnd-kit/sortable": [
+      "docs/specs/0009-job-application-kanban-tracker/index.md",
+      "docs/specs/0009-job-application-kanban-tracker/rationale.md",
+      "src/components/tracker/KanbanCard.tsx",
+      "src/components/tracker/KanbanColumn.tsx",
+      "src/components/tracker/KanbanContainer.tsx"
+    ],
+    "@dnd-kit/utilities": ["src/components/tracker/KanbanCard.tsx"],
+    "@fontsource/geist-sans": ["docs/architecture/bilingual-rtl.md", "src/lib/pdf/fonts.ts"],
+    "@fontsource/ibm-plex-sans-arabic": [
+      "docs/architecture/bilingual-rtl.md",
+      "src/lib/pdf/fonts.ts"
+    ],
+    "@fontsource/newsreader": [],
+    "@prisma/client": [
+      "src/hooks/tailor/containerTypes.ts",
+      "src/hooks/tailor/useStudioTransport.ts",
+      "docs/specs/0001-stack-and-architecture/verify.md",
+      "src/actions/resume-actions.test.ts",
+      "src/app/[lang]/profile/page.tsx",
+      "src/app/actions/application-actions.ts",
+      "src/app/actions/ats-engine.test.ts",
+      "src/app/actions/ats-engine.ts",
+      "src/app/actions/interview-prep-actions.ts",
+      "src/app/actions/outreach-actions.ts",
+      "src/app/actions/provider-settings.test.ts",
+      "src/app/actions/provider-settings.ts",
+      "src/app/actions/resume-actions.ts",
+      "src/app/actions/tailor.ts",
+      "src/app/api/profile/route.ts",
+      "src/app/api/resumes/[id]/pdf/route.test.ts",
+      "src/app/api/tailor/route.ts",
+      "src/components/provider-settings/ProviderCard.tsx",
+      "src/components/provider-settings/ProviderCardsContainer.tsx",
+      "src/components/provider-settings/ProviderSwitcher.tsx",
+      "src/components/tracker/ApplicationDetailsDrawer.tsx",
+      "src/components/tracker/KanbanCard.tsx",
+      "src/components/tracker/KanbanColumn.tsx",
+      "src/components/tracker/KanbanContainer.tsx",
+      "src/components/tracker/QuickAddApplicationModal.tsx",
+      "src/lib/ai/provider-models.ts",
+      "src/lib/db/analytics.ts",
+      "src/lib/db/applications.test.ts",
+      "src/lib/db/applications.ts",
+      "src/lib/db/job-postings.test.ts",
+      "src/lib/db/parsed-resumes.test.ts",
+      "src/lib/db/parsed-resumes.ts",
+      "src/lib/db/profiles.test.ts",
+      "src/lib/db/profiles.ts",
+      "src/lib/db/provider-settings.test.ts",
+      "src/lib/db/provider-settings.ts",
+      "src/lib/db/tailored-resumes.test.ts",
+      "src/lib/db/tailored-resumes.ts",
+      "src/lib/health/queries.ts",
+      "src/lib/parsing/extract.ts",
+      "src/lib/prisma.ts"
+    ],
+    "@radix-ui/react-dialog": [
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "src/components/AGENTS.md",
+      "src/components/ui/agent-copilot-drawer.tsx",
+      "src/components/ui/agent-showcase.tsx",
+      "src/components/ui/dialog.tsx",
+      "src/components/ui/split-workbench.tsx"
+    ],
+    "@radix-ui/react-direction": [
+      "docs/architecture/bilingual-rtl.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "src/app/[lang]/layout.tsx",
+      "src/components/AGENTS.md",
+      "src/components/resume/ResumeReviewWorkbench.tsx"
+    ],
+    "@radix-ui/react-dropdown-menu": [
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "src/components/AGENTS.md",
+      "src/components/ui/dropdown-menu.tsx"
+    ],
+    "@radix-ui/react-slot": [
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "src/components/AGENTS.md",
+      "src/components/ui/button.tsx",
+      "src/components/ui/split-workbench.tsx",
+      "src/components/ui/surface.tsx",
+      "src/components/ui/workbench-section.tsx"
+    ],
+    "@react-pdf/renderer": [
+      "CHANGELOG.md",
+      "README.md",
+      "docs/architecture/bilingual-rtl.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/architecture/overview.md",
+      "docs/specs/0001-stack-and-architecture/index.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/index.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/rationale.md",
+      "src/lib/pdf/AtsResumeDocument.tsx",
+      "src/lib/pdf/fonts.ts",
+      "src/lib/pdf/render.ts"
+    ],
+    "@tailwindcss/postcss": ["CHANGELOG.md", "postcss.config.mjs"],
+    "ai": [
+      "docs/specs/0019-tailor-studio-deconstruction/index.md",
+      "docs/specs/0019-tailor-studio-deconstruction/rationale.md",
+      "docs/specs/0020-profile-ingestion-cleanup/index.md",
+      "docs/specs/0020-profile-ingestion-cleanup/rationale.md",
+      "docs/specs/0021-design-system-showcase/index.md",
+      "docs/specs/0021-design-system-showcase/rationale.md",
+      "docs/specs/0021-design-system-showcase/verify.md",
+      "scripts/visual-qa.mjs",
+      "src/app/[lang]/design-system/page.test.tsx",
+      "src/components/design-system/controls.tsx",
+      "src/components/design-system/layout-preview.tsx",
+      "src/components/design-system/surface-options.ts",
+      "src/components/design-system/token-inspector.tsx",
+      "src/components/design-system/token-inventory.test.ts",
+      "src/components/design-system/token-inventory.ts",
+      "src/components/design-system/token-row.tsx",
+      "src/components/profile/experience/BulletAssistant.tsx",
+      "src/components/profile/experience/BulletFields.tsx",
+      "src/components/profile/experience/ExperienceDialogs.tsx",
+      "src/components/profile/experience/ExperienceMutations.test.tsx",
+      "src/components/profile/resume-import/ImportNavigation.tsx",
+      "src/components/profile/resume-import/ResumeReview.test.tsx",
+      "src/components/profile/resume-import/ResumeReview.tsx",
+      "src/components/profile/resume-import/ResumeUpload.tsx",
+      "src/components/profile/resume-import/ReviewCollection.tsx",
+      "src/components/profile/resume-import/ReviewFields.tsx",
+      "src/components/profile/resume-import/ReviewSkills.tsx",
+      "src/components/tailor/studio/AtsContentChecks.tsx",
+      "src/components/tailor/studio/AtsFormatChecks.tsx",
+      "src/components/tailor/studio/AtsIssues.tsx",
+      "src/components/tailor/studio/AtsResults.tsx",
+      "src/components/tailor/studio/AtsStep.tsx",
+      "src/components/tailor/studio/BriefFields.tsx",
+      "src/components/tailor/studio/BulletEditor.tsx",
+      "src/components/tailor/studio/BulletSuggestionPanel.tsx",
+      "src/components/tailor/studio/CanvasAccent.tsx",
+      "src/components/tailor/studio/CanvasDensity.tsx",
+      "src/components/tailor/studio/CanvasFont.tsx",
+      "src/components/tailor/studio/CanvasPages.tsx",
+      "src/components/tailor/studio/CompletedSteps.tsx",
+      "src/components/tailor/studio/ConnectionNote.tsx",
+      "src/components/tailor/studio/DirectMessage.tsx",
+      "src/components/tailor/studio/DuplicateWarning.tsx",
+      "src/components/tailor/studio/ExportStatus.tsx",
+      "src/components/tailor/studio/ExportStep.tsx",
+      "src/components/tailor/studio/FirstPage.tsx",
+      "src/components/tailor/studio/FollowUpEmail.tsx",
+      "src/components/tailor/studio/HistoryList.tsx",
+      "src/components/tailor/studio/HistoryRail.tsx",
+      "src/components/tailor/studio/IntakeStep.tsx",
+      "src/components/tailor/studio/OutreachStep.tsx",
+      "src/components/tailor/studio/OutreachTone.tsx",
+      "src/components/tailor/studio/PdfError.tsx",
+      "src/components/tailor/studio/PdfPreview.tsx",
+      "src/components/tailor/studio/PreviewBackground.tsx",
+      "src/components/tailor/studio/PreviewExperience.tsx",
+      "src/components/tailor/studio/PreviewIdentity.tsx",
+      "src/components/tailor/studio/PreviewSummary.tsx",
+      "src/components/tailor/studio/PriorExperience.tsx",
+      "src/components/tailor/studio/ProviderWarning.tsx",
+      "src/components/tailor/studio/ResumeActions.tsx",
+      "src/components/tailor/studio/ResumeBackground.tsx",
+      "src/components/tailor/studio/ResumeExperience.tsx",
+      "src/components/tailor/studio/ResumeFooter.tsx",
+      "src/components/tailor/studio/ResumeIdentity.tsx",
+      "src/components/tailor/studio/ResumeInspector.tsx",
+      "src/components/tailor/studio/ResumeSkills.tsx",
+      "src/components/tailor/studio/ResumeStep.tsx",
+      "src/components/tailor/studio/ResumeSummary.tsx",
+      "src/components/tailor/studio/ResumeToolbar.tsx",
+      "src/components/tailor/studio/SecondPage.tsx",
+      "src/components/tailor/studio/SkillCategories.tsx",
+      "src/components/tailor/studio/SkillControls.tsx",
+      "src/components/tailor/studio/SkillMatches.tsx",
+      "src/components/tailor/studio/StepHeader.tsx",
+      "src/components/tailor/studio/StepNavigation.tsx",
+      "src/components/tailor/studio/StudioHeader.tsx",
+      "src/components/tailor/studio/StudioSession.test.tsx",
+      "src/components/tailor/studio/StudioView.tsx",
+      "src/components/tailor/studio/StyleControls.tsx",
+      "src/components/tailor/studio/TemplateGrid.tsx",
+      "src/components/ui/agent-showcase.test.tsx",
+      "src/hooks/profile/use-experience-form.ts",
+      "src/hooks/profile/use-experience-list.ts",
+      "src/hooks/profile/use-resume-import.test.ts",
+      "src/hooks/profile/use-resume-import.ts",
+      "src/hooks/profile/use-resume-skills.ts",
+      "src/hooks/tailor/categorizeSkills.ts",
+      "src/hooks/tailor/containerTypes.ts",
+      "src/hooks/tailor/downloadPdf.ts",
+      "src/hooks/tailor/pdfDocument.ts",
+      "src/hooks/tailor/previewStyles.ts",
+      "src/hooks/tailor/streamResume.ts",
+      "src/hooks/tailor/studioFixture.ts",
+      "src/hooks/tailor/suggestions.ts",
+      "src/hooks/tailor/types.ts",
+      "src/hooks/tailor/useBulletSuggestions.ts",
+      "src/hooks/tailor/useStudioDraft.ts",
+      "src/hooks/tailor/useStudioExperiences.ts",
+      "src/hooks/tailor/useStudioTransport.test.ts",
+      "src/hooks/tailor/useStudioTransport.ts",
+      "src/hooks/tailor/useTailorAts.ts",
+      "src/hooks/tailor/useTailorEditor.ts",
+      "src/hooks/tailor/useTailorHistory.test.ts",
+      "src/hooks/tailor/useTailorHistory.ts",
+      "src/hooks/tailor/useTailorOutreach.ts",
+      "src/hooks/tailor/useTailorPdfConfig.test.ts",
+      "src/hooks/tailor/useTailorPdfConfig.ts",
+      "src/hooks/tailor/useTailorSkills.ts",
+      "src/hooks/tailor/useTailorSteps.ts",
+      "src/hooks/tailor/useTailorStream.ts",
+      "src/proxy.test.ts",
+      "src/proxy.ts",
+      ".impeccable/critique/2026-11-02T23-47-00Z__src-app-lang-profile-page-tsx.md",
+      ".impeccable/critique/2026-11-03T02-49-00Z__src-app-lang-tailor-page-tsx.md",
+      ".impeccable/critique/2026-11-03T02-59-37Z__src-app-lang-profile-page-tsx.md",
+      ".impeccable/critique/2026-11-03T03-11-41Z__src-app-lang-profile-page-tsx.md",
+      ".impeccable/critique/2026-11-03T22-58-42Z__src-app-lang-tailor-page-tsx.md",
+      ".impeccable/critique/2026-11-04T01-59-09Z__src-app-lang-tailor-page-tsx.md",
+      ".impeccable/critique/2026-11-04T13-22-16Z__src-app-lang-career-prep-page-tsx.md",
+      ".impeccable/critique/2026-11-04T13-43-07Z__src-app-lang-career-prep-page-tsx.md",
+      ".impeccable/critique/2026-11-04T13-49-24Z__src-app-lang-tracker-page-tsx.md",
+      ".impeccable/critique/2026-11-04T14-05-00Z__src-app-lang-tracker-page-tsx.md",
+      ".prettierrc",
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "PRD.md",
+      "PRODUCT.md",
+      "README.md",
+      "design.md",
+      "docker-compose.yml",
+      "docs/architecture/ai-engine-and-prompts.md",
+      "docs/architecture/bilingual-rtl.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/architecture/overview.md",
+      "docs/architecture/resume-health-and-ats.md",
+      "docs/guides/development-workflow.md",
+      "docs/reviews/2026-10-22-main.md",
+      "docs/reviews/2026-10-24-main.md",
+      "docs/reviews/2026-10-25-main.md",
+      "docs/scope/scope.md",
+      "docs/specs/0001-stack-and-architecture/index.md",
+      "docs/specs/0001-stack-and-architecture/rationale.md",
+      "docs/specs/0001-stack-and-architecture/verify.md",
+      "docs/specs/0002-data-model/index.md",
+      "docs/specs/0002-data-model/rationale.md",
+      "docs/specs/0002-data-model/verify.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/rationale.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/verify.md",
+      "docs/specs/0004-ai-provider-configuration/index.md",
+      "docs/specs/0004-ai-provider-configuration/rationale.md",
+      "docs/specs/0004-ai-provider-configuration/verify.md",
+      "docs/specs/0005-core-resume-tailoring-thread/index.md",
+      "docs/specs/0005-core-resume-tailoring-thread/rationale.md",
+      "docs/specs/0005-core-resume-tailoring-thread/verify.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/index.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/rationale.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/verify.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/index.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/rationale.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/verify.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/0008-career-outreach.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/0008-interview-prep.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/index.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/rationale.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/verify.md",
+      "docs/specs/0009-job-application-kanban-tracker/index.md",
+      "docs/specs/0009-job-application-kanban-tracker/rationale.md",
+      "docs/specs/0009-job-application-kanban-tracker/verify.md",
+      "docs/specs/0010-public-showcase-and-landing-page/index.md",
+      "docs/specs/0010-public-showcase-and-landing-page/rationale.md",
+      "docs/specs/0010-public-showcase-and-landing-page/verify.md",
+      "docs/specs/0011-account-access-and-workspace-shell/index.md",
+      "docs/specs/0011-account-access-and-workspace-shell/verify.md",
+      "docs/specs/0012-palette-unification-and-landing-refinement/index.md",
+      "docs/specs/0013-candidate-profile-and-photo-management/index.md",
+      "docs/specs/0013-candidate-profile-and-photo-management/rationale.md",
+      "docs/specs/0013-candidate-profile-and-photo-management/verify.md",
+      "docs/specs/0014-base-resume-health-audit/index.md",
+      "docs/specs/0014-base-resume-health-audit/rationale.md",
+      "docs/specs/0014-base-resume-health-audit/verify.md",
+      "docs/specs/0015-streamlined-tailor-studio-and-outreach/index.md",
+      "docs/specs/0015-streamlined-tailor-studio-and-outreach/rationale.md",
+      "docs/specs/0015-streamlined-tailor-studio-and-outreach/verify.md",
+      "docs/specs/0016-career-prep-star-hub/index.md",
+      "docs/specs/0016-career-prep-star-hub/rationale.md",
+      "docs/specs/0017-three-tier-tokens-and-editorial-primitives/index.md",
+      "docs/specs/0017-three-tier-tokens-and-editorial-primitives/rationale.md",
+      "docs/specs/0017-three-tier-tokens-and-editorial-primitives/verify.md",
+      "docs/specs/0018-agentic-ui-foundation-and-tool-calling/index.md",
+      "docs/specs/0018-agentic-ui-foundation-and-tool-calling/rationale.md",
+      "docs/specs/0018-agentic-ui-foundation-and-tool-calling/verify.md",
+      "opencode.json",
+      "postcss.config.mjs",
+      "prisma/migrations/20261022000000_init_careercraft_core/migration.sql",
+      "prisma/migrations/20261024223052_add_password_hash_and_resume_status/migration.sql",
+      "prisma/migrations/20261025155256_add_ats_breakdown_and_export_timestamp/migration.sql",
+      "prisma/migrations/20261026014723_add_kanban_application_metadata/migration.sql",
+      "prisma/migrations/20261028165414_add_resume_health_audit/migration.sql",
+      "prisma/migrations/20261029132138_add_tailored_resume_user_lang_created_index/migration.sql",
+      "prisma/schema.prisma",
+      "prisma/seed.ts",
+      "scripts/visual-qa.sh",
+      "skills-lock.json",
+      "src/actions/resume-actions.test.ts",
+      "src/app/[lang]/career-prep/CareerPrepClient.tsx",
+      "src/app/[lang]/career-prep/career-prep.test.tsx",
+      "src/app/[lang]/career-prep/page.tsx",
+      "src/app/[lang]/career-prep/print/PrintControls.tsx",
+      "src/app/[lang]/career-prep/print/page.tsx",
+      "src/app/[lang]/career-prep/print/print.test.tsx",
+      "src/app/[lang]/design-system/page.tsx",
+      "src/app/[lang]/forgot-password/page.tsx",
+      "src/app/[lang]/layout.tsx",
+      "src/app/[lang]/login/page.tsx",
+      "src/app/[lang]/page.tsx",
+      "src/app/[lang]/profile/page.test.tsx",
+      "src/app/[lang]/profile/page.tsx",
+      "src/app/[lang]/reset-password/page.tsx",
+      "src/app/[lang]/settings/providers/page.test.tsx",
+      "src/app/[lang]/settings/providers/page.tsx",
+      "src/app/[lang]/signup/page.tsx",
+      "src/app/[lang]/tailor/page.test.tsx",
+      "src/app/[lang]/tailor/page.tsx",
+      "src/app/[lang]/tracker/page.test.tsx",
+      "src/app/[lang]/tracker/page.tsx",
+      "src/app/[lang]/verify-email/page.tsx",
+      "src/app/actions/account-linking-actions.ts",
+      "src/app/actions/agent-actions.test.ts",
+      "src/app/actions/agent-actions.ts",
+      "src/app/actions/application-actions.test.ts",
+      "src/app/actions/application-actions.ts",
+      "src/app/actions/ats-engine.test.ts",
+      "src/app/actions/ats-engine.ts",
+      "src/app/actions/auth.test.ts",
+      "src/app/actions/auth.ts",
+      "src/app/actions/career-prep-actions.test.ts",
+      "src/app/actions/career-prep-actions.ts",
+      "src/app/actions/email-verification-actions.ts",
+      "src/app/actions/interview-prep-actions.test.ts",
+      "src/app/actions/interview-prep-actions.ts",
+      "src/app/actions/outreach-actions.test.ts",
+      "src/app/actions/outreach-actions.ts",
+      "src/app/actions/password-reset-actions.ts",
+      "src/app/actions/profile-ai.test.ts",
+      "src/app/actions/profile-ai.ts",
+      "src/app/actions/provider-settings.test.ts",
+      "src/app/actions/provider-settings.ts",
+      "src/app/actions/resume-actions.ts",
+      "src/app/actions/resume-health.test.ts",
+      "src/app/actions/resume-health.ts",
+      "src/app/actions/skills-actions.test.ts",
+      "src/app/actions/skills-actions.ts",
+      "src/app/actions/tailor.test.ts",
+      "src/app/actions/tailor.ts",
+      "src/app/actions/telemetry-actions.ts",
+      "src/app/api/agent/route.ts",
+      "src/app/api/profile/avatar/route.test.ts",
+      "src/app/api/profile/avatar/route.ts",
+      "src/app/api/profile/educations/[id]/route.ts",
+      "src/app/api/profile/educations/route.ts",
+      "src/app/api/profile/experiences/[id]/route.ts",
+      "src/app/api/profile/experiences/route.ts",
+      "src/app/api/profile/identity/route.ts",
+      "src/app/api/profile/profile-api.test.ts",
+      "src/app/api/profile/projects/[id]/route.ts",
+      "src/app/api/profile/projects/route.ts",
+      "src/app/api/profile/reorder/route.ts",
+      "src/app/api/profile/route.ts",
+      "src/app/api/profile/skills/[id]/route.ts",
+      "src/app/api/profile/skills/route.ts",
+      "src/app/api/resumes/[id]/pdf/route.test.ts",
+      "src/app/api/resumes/[id]/pdf/route.ts",
+      "src/app/api/tailor/route.test.ts",
+      "src/app/api/tailor/route.ts",
+      "src/app/api/telemetry/route.test.ts",
+      "src/app/api/telemetry/route.ts",
+      "src/app/globals.css",
+      "src/auth.test.ts",
+      "src/auth.ts",
+      "src/components/AGENTS.md",
+      "src/components/ats/AtsScoreCard.test.tsx",
+      "src/components/ats/AtsScoreCard.tsx",
+      "src/components/ats/AtsWorkbench.test.tsx",
+      "src/components/ats/AtsWorkbench.tsx",
+      "src/components/ats/PdfExportButton.test.tsx",
+      "src/components/ats/PdfExportButton.tsx",
+      "src/components/ats/XyzBulletList.test.tsx",
+      "src/components/ats/XyzBulletList.tsx",
+      "src/components/auth/AuthForm.test.tsx",
+      "src/components/auth/AuthForm.tsx",
+      "src/components/auth/AuthScreen.tsx",
+      "src/components/auth/ForgotPasswordForm.tsx",
+      "src/components/auth/ResetPasswordForm.tsx",
+      "src/components/auth/VerifyEmailCard.tsx",
+      "src/components/auth/copy.ts",
+      "src/components/health/HealthAuditSurface.tsx",
+      "src/components/health/HealthAuditViewedTracker.test.tsx",
+      "src/components/health/HealthCategorySection.tsx",
+      "src/components/health/HealthProfileCard.test.tsx",
+      "src/components/health/HealthProfileCard.tsx",
+      "src/components/health/HealthProfileCardClient.tsx",
+      "src/components/health/HealthScoreGauge.test.tsx",
+      "src/components/health/HealthScoreGauge.tsx",
+      "src/components/health/HealthSuggestionCard.tsx",
+      "src/components/health/InteractiveAuditModal.test.tsx",
+      "src/components/health/InteractiveAuditModal.tsx",
+      "src/components/health/ResumeHealthPanel.test.tsx",
+      "src/components/health/ResumeHealthPanel.tsx",
+      "src/components/health/SectionHealthRecommendations.test.tsx",
+      "src/components/health/SectionHealthRecommendations.tsx",
+      "src/components/interview-prep/InterviewerQuestionsList.tsx",
+      "src/components/interview-prep/RehearsalStudio.tsx",
+      "src/components/interview-prep/StarQuestionCard.tsx",
+      "src/components/interview-prep/interview-prep.test.tsx",
+      "src/components/landing/Comparison.tsx",
+      "src/components/landing/Features.tsx",
+      "src/components/landing/FinalCta.tsx",
+      "src/components/landing/Hero.tsx",
+      "src/components/landing/LandingFooter.tsx",
+      "src/components/landing/LandingMobileNav.tsx",
+      "src/components/landing/LandingNav.tsx",
+      "src/components/landing/LandingNavWithSession.tsx",
+      "src/components/landing/ProductStory.tsx",
+      "src/components/landing/StoryPanels.tsx",
+      "src/components/landing/TrustStrip.tsx",
+      "src/components/landing/content.ts",
+      "src/components/landing/landing.test.tsx",
+      "src/components/landing/showcase-data.ts",
+      "src/components/outreach/ConnectionNoteEditor.tsx",
+      "src/components/outreach/OutreachCard.tsx",
+      "src/components/outreach/OutreachWorkbench.tsx",
+      "src/components/outreach/outreach.test.tsx",
+      "src/components/profile/AvatarCropModal.tsx",
+      "src/components/profile/BulletAiFixModal.tsx",
+      "src/components/profile/ConnectedAccountsCard.test.tsx",
+      "src/components/profile/ConnectedAccountsCard.tsx",
+      "src/components/profile/EducationCard.tsx",
+      "src/components/profile/ExperienceCard.test.tsx",
+      "src/components/profile/ExperienceCard.tsx",
+      "src/components/profile/IdentityCard.tsx",
+      "src/components/profile/ImportResumeModal.test.tsx",
+      "src/components/profile/ImportResumeModal.tsx",
+      "src/components/profile/LanguageProfileSwitch.tsx",
+      "src/components/profile/ProfileHub.test.tsx",
+      "src/components/profile/ProfileHub.tsx",
+      "src/components/profile/ProfileOverviewCard.tsx",
+      "src/components/profile/ProjectsCard.tsx",
+      "src/components/profile/SkillsCard.tsx",
+      "src/components/profile/profile-components.test.tsx",
+      "src/components/provider-settings/ProviderCard.test.tsx",
+      "src/components/provider-settings/ProviderCard.tsx",
+      "src/components/provider-settings/ProviderCardsContainer.tsx",
+      "src/components/provider-settings/ProviderSwitcher.test.tsx",
+      "src/components/provider-settings/ProviderSwitcher.tsx",
+      "src/components/provider-settings/index.ts",
+      "src/components/resume/ResumeIngestionContainer.tsx",
+      "src/components/resume/ResumeReviewWorkbench.tsx",
+      "src/components/resume/ResumeUploadDropzone.tsx",
+      "src/components/resume/index.ts",
+      "src/components/resume/resume-review.test.tsx",
+      "src/components/tailor/AdaptiveStudioWizard.test.tsx",
+      "src/components/tailor/AdaptiveStudioWizard.tsx",
+      "src/components/tailor/BeforeAfterComparison.tsx",
+      "src/components/tailor/CandidateBadge.tsx",
+      "src/components/tailor/ExperienceForm.test.tsx",
+      "src/components/tailor/ExperienceForm.tsx",
+      "src/components/tailor/JobPostingForm.test.tsx",
+      "src/components/tailor/JobPostingForm.tsx",
+      "src/components/tailor/LiveTailorStream.test.tsx",
+      "src/components/tailor/LiveTailorStream.tsx",
+      "src/components/tailor/MissingProfileBanner.tsx",
+      "src/components/tailor/OutreachAccordion.test.tsx",
+      "src/components/tailor/OutreachAccordion.tsx",
+      "src/components/tailor/SignInCard.test.tsx",
+      "src/components/tailor/SignInCard.tsx",
+      "src/components/tailor/StudioContainer.test.tsx",
+      "src/components/tailor/StudioContainer.tsx",
+      "src/components/tailor/TailorActionBar.test.tsx",
+      "src/components/tailor/TailorActionBar.tsx",
+      "src/components/tailor/TailorCalibrationModal.test.tsx",
+      "src/components/tailor/TailorCalibrationModal.tsx",
+      "src/components/tailor/TailorCopilot.tsx",
+      "src/components/tailor/TailorStudioContent.tsx",
+      "src/components/tailor/TailoredHistoryDrawer.tsx",
+      "src/components/tailor/TemplatePreviewModal.test.tsx",
+      "src/components/tailor/TemplatePreviewModal.tsx",
+      "src/components/tailor/index.ts",
+      "src/components/tracker/ApplicationDetailsDrawer.tsx",
+      "src/components/tracker/KanbanCard.tsx",
+      "src/components/tracker/KanbanContainer.tsx",
+      "src/components/tracker/QuickAddApplicationModal.tsx",
+      "src/components/tracker/TrackerContent.tsx",
+      "src/components/tracker/index.ts",
+      "src/components/tracker/tracker.test.tsx",
+      "src/components/ui/agent-copilot-drawer.test.tsx",
+      "src/components/ui/agent-copilot-drawer.tsx",
+      "src/components/ui/agent-showcase.tsx",
+      "src/components/ui/agent-tool-step-badge.test.tsx",
+      "src/components/ui/agent-tool-step-badge.tsx",
+      "src/components/ui/components.test.tsx",
+      "src/components/ui/hitl-approval-banner.test.tsx",
+      "src/components/ui/hitl-approval-banner.tsx",
+      "src/components/ui/memory-fact-pill.test.tsx",
+      "src/components/ui/split-workbench.test.tsx",
+      "src/components/ui/split-workbench.tsx",
+      "src/components/ui/surface.test.tsx",
+      "src/components/ui/surface.tsx",
+      "src/components/ui/workbench-section.test.tsx",
+      "src/components/ui/workbench-section.tsx",
+      "src/components/workspace/AccountMenu.tsx",
+      "src/components/workspace/WorkspaceHeader.tsx",
+      "src/components/workspace/WorkspaceMobileMenu.tsx",
+      "src/components/workspace/WorkspaceNav.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.test.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.test.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.tsx",
+      "src/components/workspace/workspace.test.tsx",
+      "src/dictionaries/ar.json",
+      "src/dictionaries/en.json",
+      "src/hooks/agent/AGENTS.md",
+      "src/hooks/agent/use-agent-showcase.ts",
+      "src/hooks/agent/use-agent-storage.test.ts",
+      "src/hooks/agent/use-agent-storage.ts",
+      "src/hooks/agent/use-agent-tool-steps.ts",
+      "src/hooks/agent/use-hitl-queue.ts",
+      "src/hooks/agent/use-memory-facts.test.ts",
+      "src/hooks/agent/use-memory-facts.ts",
+      "src/hooks/agent/use-tailor-agent-adapter.ts",
+      "src/hooks/agent/use-tracker-agent-adapter.ts",
+      "src/hooks/agent/use-workbench-adapters.test.ts",
+      "src/hooks/use-agent-chat.test.ts",
+      "src/hooks/use-agent-chat.ts",
+      "src/lib/agent-chat-storage.ts",
+      "src/lib/ai/agent-tools.test.ts",
+      "src/lib/ai/agent-tools.ts",
+      "src/lib/ai/ats-prompt.test.ts",
+      "src/lib/ai/ats-prompt.ts",
+      "src/lib/ai/prompts/agent-prompt.ts",
+      "src/lib/ai/prompts/interview-prep.test.ts",
+      "src/lib/ai/prompts/interview-prep.ts",
+      "src/lib/ai/prompts/outreach.test.ts",
+      "src/lib/ai/prompts/outreach.ts",
+      "src/lib/ai/prompts/resume-parser.test.ts",
+      "src/lib/ai/prompts/resume-parser.ts",
+      "src/lib/ai/provider-client.test.ts",
+      "src/lib/ai/provider-client.ts",
+      "src/lib/ai/provider-models.test.ts",
+      "src/lib/ai/provider-models.ts",
+      "src/lib/ai/tailor-prompt.test.ts",
+      "src/lib/ai/tailor-prompt.ts",
+      "src/lib/ats/scoring.test.ts",
+      "src/lib/ats/scoring.ts",
+      "src/lib/auth/account-linking.test.ts",
+      "src/lib/auth/account-linking.ts",
+      "src/lib/auth/callback-url.test.ts",
+      "src/lib/auth/email-verification.test.ts",
+      "src/lib/auth/email-verification.ts",
+      "src/lib/auth/password-reset.test.ts",
+      "src/lib/auth/password-reset.ts",
+      "src/lib/auth/require-session.test.ts",
+      "src/lib/auth/require-session.ts",
+      "src/lib/crypto.test.ts",
+      "src/lib/crypto.ts",
+      "src/lib/db/analytics.test.ts",
+      "src/lib/db/analytics.ts",
+      "src/lib/db/applications.test.ts",
+      "src/lib/db/applications.ts",
+      "src/lib/db/career-prep.test.ts",
+      "src/lib/db/career-prep.ts",
+      "src/lib/db/job-postings.test.ts",
+      "src/lib/db/job-postings.ts",
+      "src/lib/db/parsed-resumes.test.ts",
+      "src/lib/db/parsed-resumes.ts",
+      "src/lib/db/profiles.test.ts",
+      "src/lib/db/profiles.ts",
+      "src/lib/db/provider-settings.test.ts",
+      "src/lib/db/provider-settings.ts",
+      "src/lib/db/repository.test.ts",
+      "src/lib/db/tailored-resumes.test.ts",
+      "src/lib/db/tailored-resumes.ts",
+      "src/lib/db/verify-runtime.test.ts",
+      "src/lib/email/send-email.test.ts",
+      "src/lib/email/send-email.ts",
+      "src/lib/fixtures/sample-candidate.ts",
+      "src/lib/health/constants.ts",
+      "src/lib/health/queries.ts",
+      "src/lib/health/rules.test.ts",
+      "src/lib/health/rules.ts",
+      "src/lib/i18n/get-dictionary.test.ts",
+      "src/lib/i18n/get-dictionary.ts",
+      "src/lib/i18n/resume-language.ts",
+      "src/lib/i18n/types.ts",
+      "src/lib/parsing/extract.test.ts",
+      "src/lib/parsing/extract.ts",
+      "src/lib/pdf/AtsResumeDocument.tsx",
+      "src/lib/pdf/arabic-shaping.ts",
+      "src/lib/pdf/render.test.ts",
+      "src/lib/pdf/render.ts",
+      "src/lib/pdf/templates.test.ts",
+      "src/lib/pdf/templates.ts",
+      "src/lib/prisma.test.ts",
+      "src/lib/skills/classifier.ts",
+      "src/lib/telemetry/client.ts",
+      "src/lib/telemetry/rate-limiter.test.ts",
+      "src/lib/telemetry/rate-limiter.ts",
+      "src/lib/text/action-verbs.test.ts",
+      "src/lib/text/action-verbs.ts",
+      "src/lib/utils.ts",
+      "src/lib/validations/agent.ts",
+      "src/lib/validations/application.ts",
+      "src/lib/validations/auth.test.ts",
+      "src/lib/validations/auth.ts",
+      "src/lib/validations/career-prep.test.ts",
+      "src/lib/validations/career-prep.ts",
+      "src/lib/validations/index.ts",
+      "src/lib/validations/parsed-resume.ts",
+      "src/lib/validations/profile-management.test.ts",
+      "src/lib/validations/profile.ts",
+      "src/lib/validations/tailor.test.ts",
+      "src/lib/validations/tailor.ts",
+      "src/lib/validations/tailored-resume.test.ts",
+      "src/lib/validations/tailored-resume.ts",
+      "src/lib/validations/telemetry.ts",
+      "src/types/agent.ts"
+    ],
+    "arabic-persian-reshaper": [
+      "CHANGELOG.md",
+      "README.md",
+      "docs/architecture/bilingual-rtl.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/index.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/rationale.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/verify.md",
+      "src/lib/pdf/arabic-shaping.ts",
+      "src/types/arabic-shaping.d.ts"
+    ],
+    "bcryptjs": [
+      "prisma/seed.ts",
+      "src/app/actions/auth.test.ts",
+      "src/app/actions/auth.ts",
+      "src/auth.test.ts",
+      "src/auth.ts",
+      "src/lib/auth/password-reset.test.ts",
+      "src/lib/auth/password-reset.ts"
+    ],
+    "bidi-js": [
+      "CHANGELOG.md",
+      "README.md",
+      "docs/architecture/bilingual-rtl.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/index.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/rationale.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/verify.md",
+      "src/lib/pdf/arabic-shaping.ts",
+      "src/types/arabic-shaping.d.ts"
+    ],
+    "class-variance-authority": [
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "src/components/ui/badge.tsx",
+      "src/components/ui/button.tsx",
+      "src/components/ui/surface.tsx"
+    ],
+    "clsx": [
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "src/components/AGENTS.md",
+      "src/lib/utils.ts"
+    ],
+    "dotenv": ["prisma.config.ts"],
+    "gsap": [
+      "src/components/landing/Hero.tsx",
+      "src/components/landing/ProductStory.tsx",
+      "src/components/landing/Reveal.tsx"
+    ],
+    "lucide-react": [
+      "src/components/design-system/controls.tsx",
+      "src/components/design-system/overlay-examples.tsx",
+      "src/components/design-system/token-inspector.tsx",
+      "src/components/design-system/token-row.tsx",
+      "src/components/profile/experience/BulletFields.tsx",
+      "src/components/profile/experience/ExperienceRow.tsx",
+      "src/components/profile/resume-import/ImportNavigation.tsx",
+      "src/components/profile/resume-import/ResumeUpload.tsx",
+      "src/components/profile/resume-import/ReviewCollection.tsx",
+      "src/components/profile/resume-import/ReviewExperience.tsx",
+      "src/components/profile/resume-import/ReviewSkills.tsx",
+      "src/components/profile/resume-import/steps.ts",
+      "src/components/tailor/studio/AtsContentChecks.tsx",
+      "src/components/tailor/studio/AtsFormatChecks.tsx",
+      "src/components/tailor/studio/AtsIssues.tsx",
+      "src/components/tailor/studio/AtsResults.tsx",
+      "src/components/tailor/studio/AtsStep.tsx",
+      "src/components/tailor/studio/BulletEditor.tsx",
+      "src/components/tailor/studio/BulletSuggestionPanel.tsx",
+      "src/components/tailor/studio/CanvasAccent.tsx",
+      "src/components/tailor/studio/CanvasDensity.tsx",
+      "src/components/tailor/studio/CanvasFont.tsx",
+      "src/components/tailor/studio/CanvasPages.tsx",
+      "src/components/tailor/studio/ConnectionNote.tsx",
+      "src/components/tailor/studio/DirectMessage.tsx",
+      "src/components/tailor/studio/DuplicateWarning.tsx",
+      "src/components/tailor/studio/ExportStatus.tsx",
+      "src/components/tailor/studio/ExportStep.tsx",
+      "src/components/tailor/studio/FollowUpEmail.tsx",
+      "src/components/tailor/studio/HistoryList.tsx",
+      "src/components/tailor/studio/HistoryRail.tsx",
+      "src/components/tailor/studio/IntakeStep.tsx",
+      "src/components/tailor/studio/OutreachStep.tsx",
+      "src/components/tailor/studio/OutreachTone.tsx",
+      "src/components/tailor/studio/PdfError.tsx",
+      "src/components/tailor/studio/PreviewExperience.tsx",
+      "src/components/tailor/studio/ProviderWarning.tsx",
+      "src/components/tailor/studio/ResumeActions.tsx",
+      "src/components/tailor/studio/ResumeBackground.tsx",
+      "src/components/tailor/studio/ResumeExperience.tsx",
+      "src/components/tailor/studio/ResumeFooter.tsx",
+      "src/components/tailor/studio/ResumeIdentity.tsx",
+      "src/components/tailor/studio/ResumeSkills.tsx",
+      "src/components/tailor/studio/ResumeSummary.tsx",
+      "src/components/tailor/studio/SkillCategories.tsx",
+      "src/components/tailor/studio/SkillControls.tsx",
+      "src/components/tailor/studio/SkillMatches.tsx",
+      "src/components/tailor/studio/StyleControls.tsx",
+      "src/components/tailor/studio/TemplateGrid.tsx",
+      "docs/architecture/bilingual-rtl.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "src/app/[lang]/career-prep/CareerPrepClient.tsx",
+      "src/app/[lang]/career-prep/print/PrintControls.tsx",
+      "src/app/[lang]/career-prep/print/page.tsx",
+      "src/app/[lang]/design-system/page.tsx",
+      "src/app/[lang]/forgot-password/page.tsx",
+      "src/app/[lang]/not-found.tsx",
+      "src/app/[lang]/reset-password/page.tsx",
+      "src/app/[lang]/settings/providers/page.tsx",
+      "src/app/[lang]/verify-email/page.tsx",
+      "src/components/ats/AtsScoreCard.tsx",
+      "src/components/ats/AtsWorkbench.tsx",
+      "src/components/ats/PdfExportButton.tsx",
+      "src/components/ats/SkillsGapCard.tsx",
+      "src/components/ats/XyzBulletList.tsx",
+      "src/components/auth/AuthForm.tsx",
+      "src/components/auth/AuthScreen.tsx",
+      "src/components/auth/ForgotPasswordForm.tsx",
+      "src/components/auth/ResetPasswordForm.tsx",
+      "src/components/auth/VerifyEmailCard.tsx",
+      "src/components/health/HealthCategorySection.tsx",
+      "src/components/health/HealthProfileCardClient.tsx",
+      "src/components/health/InteractiveAuditModal.tsx",
+      "src/components/health/SectionHealthRecommendations.tsx",
+      "src/components/interview-prep/InterviewerQuestionsList.tsx",
+      "src/components/interview-prep/RehearsalStudio.tsx",
+      "src/components/interview-prep/StarQuestionCard.tsx",
+      "src/components/interview-prep/TargetJobDrawer.tsx",
+      "src/components/landing/Comparison.tsx",
+      "src/components/landing/Features.tsx",
+      "src/components/landing/FinalCta.tsx",
+      "src/components/landing/Hero.tsx",
+      "src/components/landing/HowItWorks.tsx",
+      "src/components/landing/LandingFooter.tsx",
+      "src/components/landing/LandingMobileNav.tsx",
+      "src/components/landing/LandingNav.tsx",
+      "src/components/landing/LandingThemeToggle.tsx",
+      "src/components/landing/ProductStory.tsx",
+      "src/components/landing/StoryPanels.tsx",
+      "src/components/landing/TrustStrip.tsx",
+      "src/components/outreach/ConnectionNoteEditor.tsx",
+      "src/components/outreach/OutreachCard.tsx",
+      "src/components/outreach/OutreachWorkbench.tsx",
+      "src/components/profile/AvatarCropModal.tsx",
+      "src/components/profile/BulletAiFixModal.tsx",
+      "src/components/profile/ConnectedAccountsCard.tsx",
+      "src/components/profile/EducationCard.tsx",
+      "src/components/profile/ExperienceCard.tsx",
+      "src/components/profile/IdentityCard.tsx",
+      "src/components/profile/LanguageProfileSwitch.tsx",
+      "src/components/profile/ProfileHub.tsx",
+      "src/components/profile/ProfileOverviewCard.tsx",
+      "src/components/profile/ProjectsCard.tsx",
+      "src/components/profile/SkillsCard.tsx",
+      "src/components/provider-settings/ProviderCard.tsx",
+      "src/components/provider-settings/ProviderSwitcher.tsx",
+      "src/components/resume/ResumeReviewWorkbench.tsx",
+      "src/components/resume/ResumeUploadDropzone.tsx",
+      "src/components/tailor/BeforeAfterComparison.tsx",
+      "src/components/tailor/CandidateBadge.tsx",
+      "src/components/tailor/ExperienceForm.tsx",
+      "src/components/tailor/LiveTailorStream.tsx",
+      "src/components/tailor/MissingProfileBanner.tsx",
+      "src/components/tailor/OutreachAccordion.tsx",
+      "src/components/tailor/SignInCard.tsx",
+      "src/components/tailor/TailorActionBar.tsx",
+      "src/components/tailor/TailorCalibrationModal.tsx",
+      "src/components/tailor/TailoredHistoryDrawer.tsx",
+      "src/components/tailor/TemplatePreviewModal.tsx",
+      "src/components/tracker/ApplicationDetailsDrawer.tsx",
+      "src/components/tracker/KanbanCard.tsx",
+      "src/components/tracker/KanbanContainer.tsx",
+      "src/components/tracker/KanbanToolbar.tsx",
+      "src/components/tracker/QuickAddApplicationModal.tsx",
+      "src/components/ui/agent-copilot-drawer.tsx",
+      "src/components/ui/agent-tool-step-badge.tsx",
+      "src/components/ui/components.test.tsx",
+      "src/components/ui/dialog.tsx",
+      "src/components/ui/hitl-approval-banner.tsx",
+      "src/components/ui/language-switcher.tsx",
+      "src/components/ui/memory-fact-pill.tsx",
+      "src/components/ui/split-workbench.tsx",
+      "src/components/ui/theme-switcher.tsx",
+      "src/components/workspace/AccountMenu.tsx",
+      "src/components/workspace/WorkspaceMobileMenu.tsx",
+      "src/components/workspace/WorkspaceNav.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.tsx"
+    ],
+    "mammoth": [
+      "CHANGELOG.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/reviews/2026-10-25-main.md",
+      "docs/specs/0001-stack-and-architecture/index.md",
+      "docs/specs/0002-data-model/index.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/index.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/rationale.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/verify.md",
+      "src/lib/parsing/extract.test.ts",
+      "src/lib/parsing/extract.ts",
+      "src/types/mammoth.d.ts"
+    ],
+    "next": [
+      "scripts/visual-qa.mjs",
+      "src/app/[lang]/design-system/page.test.tsx",
+      "src/components/profile/resume-import/ImportNavigation.tsx",
+      "src/components/tailor/studio/BulletEditor.tsx",
+      "src/components/tailor/studio/PreviewExperience.tsx",
+      "src/components/tailor/studio/ProviderWarning.tsx",
+      "src/hooks/profile/use-resume-skills.ts",
+      "src/hooks/tailor/categorizeSkills.ts",
+      "src/hooks/tailor/useTailorAts.ts",
+      "src/hooks/tailor/useTailorHistory.ts",
+      "src/hooks/tailor/useTailorPdfConfig.ts",
+      "src/hooks/tailor/useTailorSteps.ts",
+      "src/hooks/tailor/useTailorStream.ts",
+      "src/proxy.test.ts",
+      "src/proxy.ts",
+      ".gitignore",
+      ".impeccable/critique/2026-11-03T02-59-37Z__src-app-lang-profile-page-tsx.md",
+      ".impeccable/critique/2026-11-04T01-59-09Z__src-app-lang-tailor-page-tsx.md",
+      ".impeccable/critique/2026-11-04T13-49-24Z__src-app-lang-tracker-page-tsx.md",
+      ".prettierignore",
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "README.md",
+      "design.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/guides/development-workflow.md",
+      "docs/reviews/2026-10-22-main.md",
+      "docs/reviews/2026-10-24-main.md",
+      "docs/reviews/2026-10-25-main.md",
+      "docs/scope/scope.md",
+      "docs/specs/0001-stack-and-architecture/index.md",
+      "docs/specs/0001-stack-and-architecture/rationale.md",
+      "docs/specs/0002-data-model/index.md",
+      "docs/specs/0002-data-model/rationale.md",
+      "docs/specs/0002-data-model/verify.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/rationale.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/verify.md",
+      "docs/specs/0004-ai-provider-configuration/index.md",
+      "docs/specs/0004-ai-provider-configuration/verify.md",
+      "docs/specs/0005-core-resume-tailoring-thread/index.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/index.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/index.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/0008-career-outreach.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/0008-interview-prep.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/index.md",
+      "docs/specs/0009-job-application-kanban-tracker/index.md",
+      "docs/specs/0010-public-showcase-and-landing-page/index.md",
+      "docs/specs/0010-public-showcase-and-landing-page/rationale.md",
+      "docs/specs/0011-account-access-and-workspace-shell/index.md",
+      "docs/specs/0013-candidate-profile-and-photo-management/index.md",
+      "docs/specs/0014-base-resume-health-audit/index.md",
+      "docs/specs/0015-streamlined-tailor-studio-and-outreach/index.md",
+      "docs/specs/0016-career-prep-star-hub/index.md",
+      "docs/specs/0016-career-prep-star-hub/rationale.md",
+      "eslint.config.mjs",
+      "next.config.ts",
+      "prisma/seed.ts",
+      "skills-lock.json",
+      "src/app/[lang]/career-prep/CareerPrepClient.tsx",
+      "src/app/[lang]/career-prep/career-prep.test.tsx",
+      "src/app/[lang]/career-prep/page.tsx",
+      "src/app/[lang]/career-prep/print/PrintControls.tsx",
+      "src/app/[lang]/career-prep/print/page.tsx",
+      "src/app/[lang]/career-prep/print/print.test.tsx",
+      "src/app/[lang]/design-system/page.tsx",
+      "src/app/[lang]/forgot-password/page.tsx",
+      "src/app/[lang]/layout.tsx",
+      "src/app/[lang]/login/page.tsx",
+      "src/app/[lang]/not-found.tsx",
+      "src/app/[lang]/page.tsx",
+      "src/app/[lang]/profile/page.test.tsx",
+      "src/app/[lang]/profile/page.tsx",
+      "src/app/[lang]/reset-password/page.tsx",
+      "src/app/[lang]/settings/providers/page.test.tsx",
+      "src/app/[lang]/settings/providers/page.tsx",
+      "src/app/[lang]/signup/page.tsx",
+      "src/app/[lang]/tailor/page.test.tsx",
+      "src/app/[lang]/tailor/page.tsx",
+      "src/app/[lang]/tracker/page.test.tsx",
+      "src/app/[lang]/tracker/page.tsx",
+      "src/app/[lang]/verify-email/page.tsx",
+      "src/app/actions/auth.test.ts",
+      "src/app/actions/auth.ts",
+      "src/app/actions/career-prep-actions.test.ts",
+      "src/app/actions/email-verification-actions.ts",
+      "src/app/actions/password-reset-actions.ts",
+      "src/app/actions/resume-health.ts",
+      "src/app/actions/telemetry-actions.ts",
+      "src/app/api/agent/route.ts",
+      "src/app/api/profile/avatar/route.test.ts",
+      "src/app/api/profile/avatar/route.ts",
+      "src/app/api/profile/educations/[id]/route.ts",
+      "src/app/api/profile/educations/route.ts",
+      "src/app/api/profile/experiences/[id]/route.ts",
+      "src/app/api/profile/experiences/route.ts",
+      "src/app/api/profile/identity/route.ts",
+      "src/app/api/profile/profile-api.test.ts",
+      "src/app/api/profile/projects/[id]/route.ts",
+      "src/app/api/profile/projects/route.ts",
+      "src/app/api/profile/reorder/route.ts",
+      "src/app/api/profile/route.ts",
+      "src/app/api/profile/skills/[id]/route.ts",
+      "src/app/api/profile/skills/route.ts",
+      "src/app/api/resumes/[id]/pdf/route.test.ts",
+      "src/app/api/resumes/[id]/pdf/route.ts",
+      "src/app/api/tailor/route.test.ts",
+      "src/app/api/tailor/route.ts",
+      "src/app/api/telemetry/route.test.ts",
+      "src/app/api/telemetry/route.ts",
+      "src/auth.test.ts",
+      "src/auth.ts",
+      "src/components/AGENTS.md",
+      "src/components/ats/AtsWorkbench.tsx",
+      "src/components/auth/AuthForm.test.tsx",
+      "src/components/auth/AuthForm.tsx",
+      "src/components/auth/AuthScreen.tsx",
+      "src/components/auth/ForgotPasswordForm.tsx",
+      "src/components/auth/ResetPasswordForm.tsx",
+      "src/components/auth/VerifyEmailCard.tsx",
+      "src/components/auth/copy.ts",
+      "src/components/health/HealthAuditSurface.tsx",
+      "src/components/health/HealthProfileCardClient.tsx",
+      "src/components/health/HealthScoreGauge.test.tsx",
+      "src/components/health/InteractiveAuditModal.tsx",
+      "src/components/health/ResumeHealthPanel.test.tsx",
+      "src/components/health/ResumeHealthPanel.tsx",
+      "src/components/health/SectionHealthRecommendations.tsx",
+      "src/components/landing/Features.tsx",
+      "src/components/landing/FinalCta.tsx",
+      "src/components/landing/Hero.tsx",
+      "src/components/landing/HowItWorks.tsx",
+      "src/components/landing/LandingFooter.tsx",
+      "src/components/landing/LandingMobileNav.tsx",
+      "src/components/landing/LandingNav.tsx",
+      "src/components/landing/LandingNavWithSession.tsx",
+      "src/components/landing/LandingThemeToggle.test.tsx",
+      "src/components/landing/LandingThemeToggle.tsx",
+      "src/components/landing/ProductStory.tsx",
+      "src/components/landing/StoryPanels.tsx",
+      "src/components/landing/content.ts",
+      "src/components/landing/landing.test.tsx",
+      "src/components/landing/showcase-data.ts",
+      "src/components/profile/AvatarCropModal.tsx",
+      "src/components/profile/ImportResumeModal.test.tsx",
+      "src/components/profile/ProfileHub.test.tsx",
+      "src/components/profile/ProfileHub.tsx",
+      "src/components/profile/ProfileOverviewCard.tsx",
+      "src/components/profile/SkillsCard.tsx",
+      "src/components/provider-settings/ProviderSwitcher.tsx",
+      "src/components/resume/ResumeReviewWorkbench.tsx",
+      "src/components/tailor/CandidateBadge.tsx",
+      "src/components/tailor/LiveTailorStream.tsx",
+      "src/components/tailor/MissingProfileBanner.tsx",
+      "src/components/tailor/OutreachAccordion.tsx",
+      "src/components/tailor/SignInCard.test.tsx",
+      "src/components/tailor/SignInCard.tsx",
+      "src/components/tailor/TailorActionBar.tsx",
+      "src/components/tailor/TailorCalibrationModal.tsx",
+      "src/components/tailor/TailorStudioContent.tsx",
+      "src/components/tailor/TailoredHistoryDrawer.tsx",
+      "src/components/theme-provider.tsx",
+      "src/components/tracker/ApplicationDetailsDrawer.tsx",
+      "src/components/tracker/KanbanCard.tsx",
+      "src/components/ui/agent-copilot-drawer.tsx",
+      "src/components/ui/components.test.tsx",
+      "src/components/ui/language-switcher.tsx",
+      "src/components/ui/theme-switcher.tsx",
+      "src/components/workspace/AccountMenu.tsx",
+      "src/components/workspace/WorkspaceHeader.tsx",
+      "src/components/workspace/WorkspaceNav.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.test.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.test.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.tsx",
+      "src/components/workspace/workspace.test.tsx",
+      "src/hooks/agent/use-agent-tool-steps.ts",
+      "src/hooks/agent/use-memory-facts.ts",
+      "src/lib/ats/scoring.ts",
+      "src/lib/auth/require-session.test.ts",
+      "src/lib/auth/require-session.ts",
+      "src/lib/db/applications.ts",
+      "src/lib/db/career-prep.test.ts",
+      "src/lib/db/career-prep.ts",
+      "src/lib/fonts.ts",
+      "src/lib/i18n/resume-language.ts",
+      "src/lib/kanban-utils.test.ts",
+      "src/lib/kanban-utils.ts",
+      "tsconfig.json",
+      "vitest.config.mts"
+    ],
+    "next-auth": [
+      "src/proxy.ts",
+      "docs/specs/0004-ai-provider-configuration/index.md",
+      "src/app/actions/auth.test.ts",
+      "src/app/actions/auth.ts",
+      "src/auth.test.ts",
+      "src/auth.ts",
+      "vitest.config.mts"
+    ],
+    "next-themes": [
+      "CHANGELOG.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/reviews/2026-10-22-main.md",
+      "docs/reviews/2026-10-24-main.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/rationale.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/verify.md",
+      "src/components/AGENTS.md",
+      "src/components/landing/LandingThemeToggle.test.tsx",
+      "src/components/landing/LandingThemeToggle.tsx",
+      "src/components/theme-provider.tsx",
+      "src/components/ui/components.test.tsx",
+      "src/components/ui/theme-switcher.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.test.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.test.tsx"
+    ],
+    "postcss": [
+      "src/components/design-system/token-inventory.ts",
+      "CHANGELOG.md",
+      "postcss.config.mjs"
+    ],
+    "react": [
+      "src/app/[lang]/design-system/page.test.tsx",
+      "src/components/design-system/controls.tsx",
+      "src/components/design-system/layout-preview.tsx",
+      "src/components/design-system/overlay-examples.tsx",
+      "src/components/design-system/token-inspector.tsx",
+      "src/components/design-system/token-row.tsx",
+      "src/components/profile/experience/BulletFields.tsx",
+      "src/components/profile/experience/ExperienceMutations.test.tsx",
+      "src/components/profile/experience/ExperienceRow.tsx",
+      "src/components/profile/resume-import/ImportNavigation.tsx",
+      "src/components/profile/resume-import/ResumeReview.test.tsx",
+      "src/components/profile/resume-import/ResumeUpload.tsx",
+      "src/components/profile/resume-import/ReviewCollection.tsx",
+      "src/components/profile/resume-import/ReviewExperience.tsx",
+      "src/components/profile/resume-import/ReviewProjects.tsx",
+      "src/components/profile/resume-import/ReviewSkills.tsx",
+      "src/components/profile/resume-import/steps.ts",
+      "src/components/tailor/studio/AtsContentChecks.tsx",
+      "src/components/tailor/studio/AtsFormatChecks.tsx",
+      "src/components/tailor/studio/AtsIssues.tsx",
+      "src/components/tailor/studio/AtsResults.tsx",
+      "src/components/tailor/studio/AtsStep.tsx",
+      "src/components/tailor/studio/BulletEditor.tsx",
+      "src/components/tailor/studio/BulletSuggestionPanel.tsx",
+      "src/components/tailor/studio/CanvasAccent.tsx",
+      "src/components/tailor/studio/CanvasDensity.tsx",
+      "src/components/tailor/studio/CanvasFont.tsx",
+      "src/components/tailor/studio/CanvasPages.tsx",
+      "src/components/tailor/studio/ConnectionNote.tsx",
+      "src/components/tailor/studio/DirectMessage.tsx",
+      "src/components/tailor/studio/DuplicateWarning.tsx",
+      "src/components/tailor/studio/ExportStatus.tsx",
+      "src/components/tailor/studio/ExportStep.tsx",
+      "src/components/tailor/studio/FollowUpEmail.tsx",
+      "src/components/tailor/studio/HistoryList.tsx",
+      "src/components/tailor/studio/HistoryRail.tsx",
+      "src/components/tailor/studio/IntakeStep.tsx",
+      "src/components/tailor/studio/OutreachStep.tsx",
+      "src/components/tailor/studio/OutreachTone.tsx",
+      "src/components/tailor/studio/PdfError.tsx",
+      "src/components/tailor/studio/PreviewExperience.tsx",
+      "src/components/tailor/studio/PreviewIdentity.tsx",
+      "src/components/tailor/studio/ProviderWarning.tsx",
+      "src/components/tailor/studio/ResumeActions.tsx",
+      "src/components/tailor/studio/ResumeBackground.tsx",
+      "src/components/tailor/studio/ResumeExperience.tsx",
+      "src/components/tailor/studio/ResumeFooter.tsx",
+      "src/components/tailor/studio/ResumeIdentity.tsx",
+      "src/components/tailor/studio/ResumeSkills.tsx",
+      "src/components/tailor/studio/ResumeSummary.tsx",
+      "src/components/tailor/studio/SkillCategories.tsx",
+      "src/components/tailor/studio/SkillControls.tsx",
+      "src/components/tailor/studio/SkillMatches.tsx",
+      "src/components/tailor/studio/StudioSession.test.tsx",
+      "src/components/tailor/studio/StyleControls.tsx",
+      "src/components/tailor/studio/TemplateGrid.tsx",
+      "src/components/ui/agent-showcase.test.tsx",
+      "src/hooks/profile/use-bullet-assistant.ts",
+      "src/hooks/profile/use-experience-form.ts",
+      "src/hooks/profile/use-experience-list.ts",
+      "src/hooks/profile/use-resume-import.test.ts",
+      "src/hooks/profile/use-resume-import.ts",
+      "src/hooks/profile/use-resume-skills.ts",
+      "src/hooks/tailor/categorizeSkills.ts",
+      "src/hooks/tailor/useBulletSuggestions.ts",
+      "src/hooks/tailor/useFixFeedback.ts",
+      "src/hooks/tailor/useStudioExperiences.ts",
+      "src/hooks/tailor/useStudioTransport.test.ts",
+      "src/hooks/tailor/useStudioTransport.ts",
+      "src/hooks/tailor/useTailorAts.ts",
+      "src/hooks/tailor/useTailorEditor.ts",
+      "src/hooks/tailor/useTailorHistory.test.ts",
+      "src/hooks/tailor/useTailorHistory.ts",
+      "src/hooks/tailor/useTailorOutreach.ts",
+      "src/hooks/tailor/useTailorPdfConfig.test.ts",
+      "src/hooks/tailor/useTailorPdfConfig.ts",
+      "src/hooks/tailor/useTailorSkills.ts",
+      "src/hooks/tailor/useTailorSteps.ts",
+      "src/hooks/tailor/useTailorStream.ts",
+      ".impeccable/critique/2026-11-03T03-11-41Z__src-app-lang-profile-page-tsx.md",
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "README.md",
+      "docs/architecture/bilingual-rtl.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/architecture/overview.md",
+      "docs/architecture/resume-health-and-ats.md",
+      "docs/guides/development-workflow.md",
+      "docs/specs/0001-stack-and-architecture/index.md",
+      "docs/specs/0001-stack-and-architecture/rationale.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/index.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/rationale.md",
+      "docs/specs/0013-candidate-profile-and-photo-management/rationale.md",
+      "docs/specs/0017-three-tier-tokens-and-editorial-primitives/rationale.md",
+      "skills-lock.json",
+      "src/actions/resume-actions.test.ts",
+      "src/app/[lang]/career-prep/CareerPrepClient.tsx",
+      "src/app/[lang]/career-prep/career-prep.test.tsx",
+      "src/app/[lang]/career-prep/print/PrintControls.tsx",
+      "src/app/[lang]/career-prep/print/page.tsx",
+      "src/app/[lang]/design-system/page.tsx",
+      "src/app/[lang]/forgot-password/page.tsx",
+      "src/app/[lang]/layout.tsx",
+      "src/app/[lang]/not-found.tsx",
+      "src/app/[lang]/page.tsx",
+      "src/app/[lang]/profile/page.test.tsx",
+      "src/app/[lang]/profile/page.tsx",
+      "src/app/[lang]/reset-password/page.tsx",
+      "src/app/[lang]/settings/providers/page.test.tsx",
+      "src/app/[lang]/settings/providers/page.tsx",
+      "src/app/[lang]/tailor/page.test.tsx",
+      "src/app/[lang]/tailor/page.tsx",
+      "src/app/[lang]/tracker/page.test.tsx",
+      "src/app/[lang]/tracker/page.tsx",
+      "src/app/[lang]/verify-email/page.tsx",
+      "src/components/AGENTS.md",
+      "src/components/ats/AtsScoreCard.test.tsx",
+      "src/components/ats/AtsScoreCard.tsx",
+      "src/components/ats/AtsWorkbench.test.tsx",
+      "src/components/ats/AtsWorkbench.tsx",
+      "src/components/ats/PdfExportButton.test.tsx",
+      "src/components/ats/PdfExportButton.tsx",
+      "src/components/ats/SkillsGapCard.test.tsx",
+      "src/components/ats/SkillsGapCard.tsx",
+      "src/components/ats/XyzBulletList.test.tsx",
+      "src/components/ats/XyzBulletList.tsx",
+      "src/components/auth/AuthForm.test.tsx",
+      "src/components/auth/AuthForm.tsx",
+      "src/components/auth/AuthScreen.tsx",
+      "src/components/auth/ForgotPasswordForm.tsx",
+      "src/components/auth/ResetPasswordForm.tsx",
+      "src/components/auth/VerifyEmailCard.tsx",
+      "src/components/health/HealthAuditSurface.tsx",
+      "src/components/health/HealthAuditViewedTracker.test.tsx",
+      "src/components/health/HealthAuditViewedTracker.tsx",
+      "src/components/health/HealthCategorySection.tsx",
+      "src/components/health/HealthProfileCard.test.tsx",
+      "src/components/health/HealthProfileCard.tsx",
+      "src/components/health/HealthProfileCardClient.tsx",
+      "src/components/health/HealthScoreGauge.test.tsx",
+      "src/components/health/HealthScoreGauge.tsx",
+      "src/components/health/InteractiveAuditModal.test.tsx",
+      "src/components/health/InteractiveAuditModal.tsx",
+      "src/components/health/ResumeHealthPanel.test.tsx",
+      "src/components/health/SectionHealthRecommendations.test.tsx",
+      "src/components/health/SectionHealthRecommendations.tsx",
+      "src/components/interview-prep/InterviewerQuestionsList.tsx",
+      "src/components/interview-prep/RehearsalStudio.tsx",
+      "src/components/interview-prep/StarQuestionCard.tsx",
+      "src/components/interview-prep/TargetJobDrawer.tsx",
+      "src/components/interview-prep/interview-prep.test.tsx",
+      "src/components/landing/Comparison.tsx",
+      "src/components/landing/Features.tsx",
+      "src/components/landing/FinalCta.tsx",
+      "src/components/landing/Hero.tsx",
+      "src/components/landing/Highlight.tsx",
+      "src/components/landing/HowItWorks.tsx",
+      "src/components/landing/LandingFooter.tsx",
+      "src/components/landing/LandingMobileNav.tsx",
+      "src/components/landing/LandingNav.tsx",
+      "src/components/landing/LandingThemeToggle.test.tsx",
+      "src/components/landing/LandingThemeToggle.tsx",
+      "src/components/landing/ProductStory.tsx",
+      "src/components/landing/Reveal.tsx",
+      "src/components/landing/StoryPanels.tsx",
+      "src/components/landing/TrustStrip.tsx",
+      "src/components/landing/landing.test.tsx",
+      "src/components/landing/use-isomorphic-layout-effect.ts",
+      "src/components/outreach/ConnectionNoteEditor.tsx",
+      "src/components/outreach/OutreachCard.tsx",
+      "src/components/outreach/OutreachWorkbench.tsx",
+      "src/components/outreach/outreach.test.tsx",
+      "src/components/profile/AvatarCropModal.tsx",
+      "src/components/profile/BulletAiFixModal.tsx",
+      "src/components/profile/ConnectedAccountsCard.test.tsx",
+      "src/components/profile/ConnectedAccountsCard.tsx",
+      "src/components/profile/EducationCard.tsx",
+      "src/components/profile/ExperienceCard.test.tsx",
+      "src/components/profile/ExperienceCard.tsx",
+      "src/components/profile/IdentityCard.tsx",
+      "src/components/profile/ImportResumeModal.test.tsx",
+      "src/components/profile/LanguageProfileSwitch.tsx",
+      "src/components/profile/ProfileHub.test.tsx",
+      "src/components/profile/ProfileHub.tsx",
+      "src/components/profile/ProfileOverviewCard.tsx",
+      "src/components/profile/ProjectsCard.tsx",
+      "src/components/profile/SkillsCard.tsx",
+      "src/components/profile/profile-components.test.tsx",
+      "src/components/provider-settings/ProviderCard.test.tsx",
+      "src/components/provider-settings/ProviderCard.tsx",
+      "src/components/provider-settings/ProviderCardsContainer.tsx",
+      "src/components/provider-settings/ProviderSwitcher.test.tsx",
+      "src/components/provider-settings/ProviderSwitcher.tsx",
+      "src/components/resume/ResumeIngestionContainer.tsx",
+      "src/components/resume/ResumeReviewWorkbench.tsx",
+      "src/components/resume/ResumeUploadDropzone.tsx",
+      "src/components/resume/resume-review.test.tsx",
+      "src/components/tailor/AdaptiveStudioWizard.test.tsx",
+      "src/components/tailor/BeforeAfterComparison.tsx",
+      "src/components/tailor/CandidateBadge.tsx",
+      "src/components/tailor/ExperienceForm.test.tsx",
+      "src/components/tailor/ExperienceForm.tsx",
+      "src/components/tailor/JobPostingForm.test.tsx",
+      "src/components/tailor/JobPostingForm.tsx",
+      "src/components/tailor/LiveTailorStream.test.tsx",
+      "src/components/tailor/LiveTailorStream.tsx",
+      "src/components/tailor/MissingProfileBanner.tsx",
+      "src/components/tailor/OutreachAccordion.test.tsx",
+      "src/components/tailor/OutreachAccordion.tsx",
+      "src/components/tailor/SignInCard.test.tsx",
+      "src/components/tailor/SignInCard.tsx",
+      "src/components/tailor/StudioContainer.test.tsx",
+      "src/components/tailor/StudioContainer.tsx",
+      "src/components/tailor/TailorActionBar.test.tsx",
+      "src/components/tailor/TailorActionBar.tsx",
+      "src/components/tailor/TailorCalibrationModal.test.tsx",
+      "src/components/tailor/TailorCalibrationModal.tsx",
+      "src/components/tailor/TailorCopilot.tsx",
+      "src/components/tailor/TailorStudioContent.tsx",
+      "src/components/tailor/TailoredHistoryDrawer.tsx",
+      "src/components/tailor/TemplatePreviewModal.test.tsx",
+      "src/components/tailor/TemplatePreviewModal.tsx",
+      "src/components/theme-provider.test.tsx",
+      "src/components/theme-provider.tsx",
+      "src/components/tracker/ApplicationDetailsDrawer.tsx",
+      "src/components/tracker/KanbanCard.tsx",
+      "src/components/tracker/KanbanColumn.tsx",
+      "src/components/tracker/KanbanContainer.tsx",
+      "src/components/tracker/KanbanToolbar.tsx",
+      "src/components/tracker/QuickAddApplicationModal.tsx",
+      "src/components/tracker/TrackerContent.tsx",
+      "src/components/tracker/TrackerCopilot.tsx",
+      "src/components/tracker/tracker.test.tsx",
+      "src/components/ui/agent-copilot-drawer.test.tsx",
+      "src/components/ui/agent-copilot-drawer.tsx",
+      "src/components/ui/agent-showcase.tsx",
+      "src/components/ui/agent-tool-step-badge.test.tsx",
+      "src/components/ui/agent-tool-step-badge.tsx",
+      "src/components/ui/badge.tsx",
+      "src/components/ui/button.tsx",
+      "src/components/ui/card.tsx",
+      "src/components/ui/components.test.tsx",
+      "src/components/ui/dialog.tsx",
+      "src/components/ui/dropdown-menu.tsx",
+      "src/components/ui/hitl-approval-banner.test.tsx",
+      "src/components/ui/hitl-approval-banner.tsx",
+      "src/components/ui/input.tsx",
+      "src/components/ui/language-switcher.tsx",
+      "src/components/ui/memory-fact-pill.test.tsx",
+      "src/components/ui/memory-fact-pill.tsx",
+      "src/components/ui/rtl-icon.tsx",
+      "src/components/ui/split-workbench.test.tsx",
+      "src/components/ui/split-workbench.tsx",
+      "src/components/ui/surface.test.tsx",
+      "src/components/ui/surface.tsx",
+      "src/components/ui/textarea.tsx",
+      "src/components/ui/theme-switcher.tsx",
+      "src/components/ui/workbench-section.test.tsx",
+      "src/components/ui/workbench-section.tsx",
+      "src/components/workspace/AccountMenu.tsx",
+      "src/components/workspace/WorkspaceMobileMenu.tsx",
+      "src/components/workspace/WorkspaceNav.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.test.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.test.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.tsx",
+      "src/components/workspace/workspace.test.tsx",
+      "src/hooks/agent/use-agent-showcase.ts",
+      "src/hooks/agent/use-agent-storage.test.ts",
+      "src/hooks/agent/use-agent-storage.ts",
+      "src/hooks/agent/use-agent-tool-steps.ts",
+      "src/hooks/agent/use-hitl-queue.ts",
+      "src/hooks/agent/use-memory-facts.test.ts",
+      "src/hooks/agent/use-memory-facts.ts",
+      "src/hooks/agent/use-tailor-agent-adapter.ts",
+      "src/hooks/agent/use-tracker-agent-adapter.ts",
+      "src/hooks/agent/use-workbench-adapters.test.ts",
+      "src/hooks/use-agent-chat.test.ts",
+      "src/hooks/use-agent-chat.ts",
+      "src/lib/ats/scoring.ts",
+      "src/lib/pdf/AtsResumeDocument.tsx",
+      "src/lib/pdf/fonts.ts",
+      "src/lib/pdf/render.ts",
+      "tsconfig.json"
+    ],
+    "react-dom": [],
+    "tailwind-merge": [
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "src/components/AGENTS.md",
+      "src/lib/utils.ts"
+    ],
+    "unpdf": [
+      "CHANGELOG.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/reviews/2026-10-25-main.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/index.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/rationale.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/verify.md",
+      "src/lib/parsing/extract.test.ts",
+      "src/lib/parsing/extract.ts",
+      "src/lib/pdf/render.test.ts"
+    ],
+    "zod": [
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "src/app/actions/agent-actions.ts",
+      "src/app/actions/interview-prep-actions.ts",
+      "src/app/actions/outreach-actions.ts",
+      "src/app/actions/resume-health.ts",
+      "src/app/actions/skills-actions.ts",
+      "src/lib/ai/prompts/resume-parser.ts",
+      "src/lib/db/parsed-resumes.test.ts",
+      "src/lib/validations/agent.ts",
+      "src/lib/validations/application.ts",
+      "src/lib/validations/auth.ts",
+      "src/lib/validations/career-prep.ts",
+      "src/lib/validations/job-posting.ts",
+      "src/lib/validations/parsed-resume.ts",
+      "src/lib/validations/profile.ts",
+      "src/lib/validations/provider-settings.ts",
+      "src/lib/validations/tailor.ts",
+      "src/lib/validations/tailored-resume.ts",
+      "src/lib/validations/telemetry.ts"
+    ],
+    "@testing-library/dom": ["docs/guides/development-workflow.md"],
+    "@testing-library/react": [
+      "src/app/[lang]/design-system/page.test.tsx",
+      "src/components/profile/experience/ExperienceMutations.test.tsx",
+      "src/components/profile/resume-import/ResumeReview.test.tsx",
+      "src/components/tailor/studio/StudioSession.test.tsx",
+      "src/components/ui/agent-showcase.test.tsx",
+      "src/hooks/profile/use-resume-import.test.ts",
+      "src/hooks/tailor/useStudioTransport.test.ts",
+      "src/hooks/tailor/useTailorHistory.test.ts",
+      "src/hooks/tailor/useTailorPdfConfig.test.ts",
+      "docs/guides/development-workflow.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "src/app/[lang]/career-prep/career-prep.test.tsx",
+      "src/app/[lang]/profile/page.test.tsx",
+      "src/app/[lang]/settings/providers/page.test.tsx",
+      "src/app/[lang]/tailor/page.test.tsx",
+      "src/app/[lang]/tracker/page.test.tsx",
+      "src/components/ats/AtsScoreCard.test.tsx",
+      "src/components/ats/AtsWorkbench.test.tsx",
+      "src/components/ats/PdfExportButton.test.tsx",
+      "src/components/ats/SkillsGapCard.test.tsx",
+      "src/components/ats/XyzBulletList.test.tsx",
+      "src/components/auth/AuthForm.test.tsx",
+      "src/components/health/HealthAuditViewedTracker.test.tsx",
+      "src/components/health/HealthProfileCard.test.tsx",
+      "src/components/health/HealthScoreGauge.test.tsx",
+      "src/components/health/InteractiveAuditModal.test.tsx",
+      "src/components/health/ResumeHealthPanel.test.tsx",
+      "src/components/health/SectionHealthRecommendations.test.tsx",
+      "src/components/interview-prep/interview-prep.test.tsx",
+      "src/components/landing/LandingThemeToggle.test.tsx",
+      "src/components/landing/landing.test.tsx",
+      "src/components/outreach/outreach.test.tsx",
+      "src/components/profile/ConnectedAccountsCard.test.tsx",
+      "src/components/profile/ExperienceCard.test.tsx",
+      "src/components/profile/ImportResumeModal.test.tsx",
+      "src/components/profile/ProfileHub.test.tsx",
+      "src/components/profile/profile-components.test.tsx",
+      "src/components/provider-settings/ProviderCard.test.tsx",
+      "src/components/provider-settings/ProviderSwitcher.test.tsx",
+      "src/components/resume/resume-review.test.tsx",
+      "src/components/tailor/AdaptiveStudioWizard.test.tsx",
+      "src/components/tailor/ExperienceForm.test.tsx",
+      "src/components/tailor/JobPostingForm.test.tsx",
+      "src/components/tailor/LiveTailorStream.test.tsx",
+      "src/components/tailor/OutreachAccordion.test.tsx",
+      "src/components/tailor/SignInCard.test.tsx",
+      "src/components/tailor/StudioContainer.test.tsx",
+      "src/components/tailor/TailorActionBar.test.tsx",
+      "src/components/tailor/TailorCalibrationModal.test.tsx",
+      "src/components/tailor/TemplatePreviewModal.test.tsx",
+      "src/components/theme-provider.test.tsx",
+      "src/components/tracker/tracker.test.tsx",
+      "src/components/ui/agent-copilot-drawer.test.tsx",
+      "src/components/ui/agent-tool-step-badge.test.tsx",
+      "src/components/ui/components.test.tsx",
+      "src/components/ui/hitl-approval-banner.test.tsx",
+      "src/components/ui/memory-fact-pill.test.tsx",
+      "src/components/ui/split-workbench.test.tsx",
+      "src/components/ui/surface.test.tsx",
+      "src/components/ui/workbench-section.test.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.test.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.test.tsx",
+      "src/components/workspace/workspace.test.tsx",
+      "src/hooks/agent/use-agent-storage.test.ts",
+      "src/hooks/agent/use-memory-facts.test.ts",
+      "src/hooks/agent/use-workbench-adapters.test.ts",
+      "src/hooks/use-agent-chat.test.ts"
+    ],
+    "@types/node": [],
+    "@types/react": [],
+    "@types/react-dom": [],
+    "@vitest/coverage-v8": [],
+    "eslint": [
+      "src/hooks/tailor/useTailorAts.ts",
+      "src/hooks/tailor/useTailorHistory.ts",
+      "src/hooks/tailor/useTailorPdfConfig.ts",
+      "src/hooks/tailor/useTailorSteps.ts",
+      "src/hooks/tailor/useTailorStream.ts",
+      ".lintstagedrc.json",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/specs/0002-data-model/verify.md",
+      "docs/specs/0004-ai-provider-configuration/verify.md",
+      "eslint.config.mjs",
+      "src/components/profile/AvatarCropModal.tsx",
+      "src/components/profile/ProfileHub.tsx",
+      "src/components/profile/ProfileOverviewCard.tsx",
+      "src/components/tailor/LiveTailorStream.tsx",
+      "src/components/tailor/TailorCalibrationModal.tsx",
+      "src/components/tailor/TailorStudioContent.tsx",
+      "src/components/tailor/TailoredHistoryDrawer.tsx",
+      "src/components/workspace/AccountMenu.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.tsx",
+      "src/hooks/agent/use-agent-tool-steps.ts",
+      "src/hooks/agent/use-memory-facts.ts",
+      "src/lib/ai/provider-client.test.ts",
+      "src/lib/skills/classifier.ts"
+    ],
+    "eslint-config-next": ["eslint.config.mjs"],
+    "husky": ["docs/architecture/careercraft-ai-blueprint.md"],
+    "jsdom": [
+      "src/app/[lang]/design-system/page.test.tsx",
+      "src/components/profile/experience/ExperienceMutations.test.tsx",
+      "src/components/profile/resume-import/ResumeReview.test.tsx",
+      "src/components/tailor/studio/StudioSession.test.tsx",
+      "src/components/ui/agent-showcase.test.tsx",
+      "src/hooks/profile/use-resume-import.test.ts",
+      "src/hooks/tailor/useStudioTransport.test.ts",
+      "src/hooks/tailor/useTailorHistory.test.ts",
+      "src/hooks/tailor/useTailorPdfConfig.test.ts",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "src/app/[lang]/career-prep/career-prep.test.tsx",
+      "src/app/[lang]/career-prep/print/print.test.tsx",
+      "src/app/[lang]/profile/page.test.tsx",
+      "src/app/[lang]/settings/providers/page.test.tsx",
+      "src/app/[lang]/tailor/page.test.tsx",
+      "src/app/[lang]/tracker/page.test.tsx",
+      "src/components/ats/AtsScoreCard.test.tsx",
+      "src/components/ats/AtsWorkbench.test.tsx",
+      "src/components/ats/PdfExportButton.test.tsx",
+      "src/components/ats/SkillsGapCard.test.tsx",
+      "src/components/ats/XyzBulletList.test.tsx",
+      "src/components/auth/AuthForm.test.tsx",
+      "src/components/health/HealthAuditViewedTracker.test.tsx",
+      "src/components/health/HealthProfileCard.test.tsx",
+      "src/components/health/HealthScoreGauge.test.tsx",
+      "src/components/health/InteractiveAuditModal.test.tsx",
+      "src/components/health/ResumeHealthPanel.test.tsx",
+      "src/components/health/SectionHealthRecommendations.test.tsx",
+      "src/components/interview-prep/interview-prep.test.tsx",
+      "src/components/landing/LandingThemeToggle.test.tsx",
+      "src/components/landing/landing.test.tsx",
+      "src/components/outreach/outreach.test.tsx",
+      "src/components/profile/ConnectedAccountsCard.test.tsx",
+      "src/components/profile/ExperienceCard.test.tsx",
+      "src/components/profile/ImportResumeModal.test.tsx",
+      "src/components/profile/ProfileHub.test.tsx",
+      "src/components/profile/profile-components.test.tsx",
+      "src/components/provider-settings/ProviderCard.test.tsx",
+      "src/components/provider-settings/ProviderSwitcher.test.tsx",
+      "src/components/resume/resume-review.test.tsx",
+      "src/components/tailor/AdaptiveStudioWizard.test.tsx",
+      "src/components/tailor/ExperienceForm.test.tsx",
+      "src/components/tailor/JobPostingForm.test.tsx",
+      "src/components/tailor/LiveTailorStream.test.tsx",
+      "src/components/tailor/OutreachAccordion.test.tsx",
+      "src/components/tailor/SignInCard.test.tsx",
+      "src/components/tailor/StudioContainer.test.tsx",
+      "src/components/tailor/TailorActionBar.test.tsx",
+      "src/components/tailor/TailorCalibrationModal.test.tsx",
+      "src/components/tailor/TemplatePreviewModal.test.tsx",
+      "src/components/theme-provider.test.tsx",
+      "src/components/tracker/tracker.test.tsx",
+      "src/components/ui/agent-copilot-drawer.test.tsx",
+      "src/components/ui/agent-tool-step-badge.test.tsx",
+      "src/components/ui/components.test.tsx",
+      "src/components/ui/hitl-approval-banner.test.tsx",
+      "src/components/ui/memory-fact-pill.test.tsx",
+      "src/components/ui/split-workbench.test.tsx",
+      "src/components/ui/surface.test.tsx",
+      "src/components/ui/workbench-section.test.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.test.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.test.tsx",
+      "src/components/workspace/workspace.test.tsx",
+      "src/hooks/agent/use-agent-storage.test.ts",
+      "src/hooks/agent/use-memory-facts.test.ts",
+      "src/hooks/agent/use-workbench-adapters.test.ts",
+      "src/hooks/use-agent-chat.test.ts"
+    ],
+    "lint-staged": [
+      ".husky/pre-commit",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/reviews/2026-10-22-main.md",
+      "docs/reviews/2026-10-24-main.md"
+    ],
+    "playwright-core": ["scripts/visual-qa.mjs"],
+    "prettier": [
+      ".lintstagedrc.json",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/reviews/2026-10-22-main.md",
+      "docs/reviews/2026-10-24-main.md",
+      "docs/specs/0002-data-model/verify.md",
+      "src/lib/skills/classifier.ts"
+    ],
+    "prisma": [
+      "src/hooks/tailor/categorizeSkills.ts",
+      "src/hooks/tailor/containerTypes.ts",
+      "src/hooks/tailor/useStudioTransport.ts",
+      ".gitattributes",
+      ".gitignore",
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "README.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/guides/development-workflow.md",
+      "docs/specs/0001-stack-and-architecture/index.md",
+      "docs/specs/0001-stack-and-architecture/verify.md",
+      "docs/specs/0002-data-model/index.md",
+      "docs/specs/0002-data-model/verify.md",
+      "docs/specs/0004-ai-provider-configuration/index.md",
+      "docs/specs/0005-core-resume-tailoring-thread/index.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/index.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/index.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/0008-career-outreach.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/0008-interview-prep.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/index.md",
+      "docs/specs/0009-job-application-kanban-tracker/index.md",
+      "docs/specs/0013-candidate-profile-and-photo-management/index.md",
+      "docs/specs/0014-base-resume-health-audit/index.md",
+      "docs/specs/0014-base-resume-health-audit/rationale.md",
+      "docs/specs/0015-streamlined-tailor-studio-and-outreach/index.md",
+      "docs/specs/0015-streamlined-tailor-studio-and-outreach/verify.md",
+      "docs/specs/0016-career-prep-star-hub/index.md",
+      "prisma.config.ts",
+      "prisma/schema.prisma",
+      "prisma/seed.ts",
+      "skills-lock.json",
+      "src/actions/resume-actions.test.ts",
+      "src/app/[lang]/profile/page.test.tsx",
+      "src/app/[lang]/profile/page.tsx",
+      "src/app/actions/agent-actions.test.ts",
+      "src/app/actions/agent-actions.ts",
+      "src/app/actions/application-actions.ts",
+      "src/app/actions/ats-engine.test.ts",
+      "src/app/actions/ats-engine.ts",
+      "src/app/actions/auth.test.ts",
+      "src/app/actions/auth.ts",
+      "src/app/actions/interview-prep-actions.test.ts",
+      "src/app/actions/interview-prep-actions.ts",
+      "src/app/actions/outreach-actions.test.ts",
+      "src/app/actions/outreach-actions.ts",
+      "src/app/actions/provider-settings.test.ts",
+      "src/app/actions/provider-settings.ts",
+      "src/app/actions/resume-actions.ts",
+      "src/app/actions/resume-health.test.ts",
+      "src/app/actions/resume-health.ts",
+      "src/app/actions/skills-actions.test.ts",
+      "src/app/actions/skills-actions.ts",
+      "src/app/actions/tailor.test.ts",
+      "src/app/actions/tailor.ts",
+      "src/app/api/profile/avatar/route.test.ts",
+      "src/app/api/profile/avatar/route.ts",
+      "src/app/api/profile/profile-api.test.ts",
+      "src/app/api/profile/route.ts",
+      "src/app/api/resumes/[id]/pdf/route.test.ts",
+      "src/app/api/resumes/[id]/pdf/route.ts",
+      "src/app/api/tailor/route.test.ts",
+      "src/app/api/tailor/route.ts",
+      "src/auth.test.ts",
+      "src/auth.ts",
+      "src/components/provider-settings/ProviderCard.tsx",
+      "src/components/provider-settings/ProviderCardsContainer.tsx",
+      "src/components/provider-settings/ProviderSwitcher.tsx",
+      "src/components/tracker/ApplicationDetailsDrawer.tsx",
+      "src/components/tracker/KanbanCard.tsx",
+      "src/components/tracker/KanbanColumn.tsx",
+      "src/components/tracker/KanbanContainer.tsx",
+      "src/components/tracker/QuickAddApplicationModal.tsx",
+      "src/lib/ai/agent-tools.test.ts",
+      "src/lib/ai/agent-tools.ts",
+      "src/lib/ai/provider-models.ts",
+      "src/lib/auth/account-linking.test.ts",
+      "src/lib/auth/account-linking.ts",
+      "src/lib/auth/email-verification.test.ts",
+      "src/lib/auth/email-verification.ts",
+      "src/lib/auth/password-reset.test.ts",
+      "src/lib/auth/password-reset.ts",
+      "src/lib/db/analytics.test.ts",
+      "src/lib/db/analytics.ts",
+      "src/lib/db/applications.test.ts",
+      "src/lib/db/applications.ts",
+      "src/lib/db/career-prep.test.ts",
+      "src/lib/db/career-prep.ts",
+      "src/lib/db/job-postings.test.ts",
+      "src/lib/db/job-postings.ts",
+      "src/lib/db/parsed-resumes.test.ts",
+      "src/lib/db/parsed-resumes.ts",
+      "src/lib/db/profiles.test.ts",
+      "src/lib/db/profiles.ts",
+      "src/lib/db/provider-settings.test.ts",
+      "src/lib/db/provider-settings.ts",
+      "src/lib/db/tailored-resumes.test.ts",
+      "src/lib/db/tailored-resumes.ts",
+      "src/lib/health/queries.ts",
+      "src/lib/parsing/extract.ts",
+      "src/lib/prisma.test.ts",
+      "src/lib/prisma.ts",
+      "src/lib/skills/classifier.ts"
+    ],
+    "tailwindcss": [
+      "CHANGELOG.md",
+      "README.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "postcss.config.mjs",
+      "src/app/globals.css"
+    ],
+    "tsx": [
+      ".impeccable/critique/2026-11-02T23-47-00Z__src-app-lang-profile-page-tsx.md",
+      ".impeccable/critique/2026-11-03T02-49-00Z__src-app-lang-tailor-page-tsx.md",
+      ".impeccable/critique/2026-11-03T02-59-37Z__src-app-lang-profile-page-tsx.md",
+      ".impeccable/critique/2026-11-03T03-11-41Z__src-app-lang-profile-page-tsx.md",
+      ".impeccable/critique/2026-11-03T22-58-42Z__src-app-lang-tailor-page-tsx.md",
+      ".impeccable/critique/2026-11-04T01-59-09Z__src-app-lang-tailor-page-tsx.md",
+      ".impeccable/critique/2026-11-04T13-22-16Z__src-app-lang-career-prep-page-tsx.md",
+      ".impeccable/critique/2026-11-04T13-43-07Z__src-app-lang-career-prep-page-tsx.md",
+      ".impeccable/critique/2026-11-04T13-49-24Z__src-app-lang-tracker-page-tsx.md",
+      ".impeccable/critique/2026-11-04T14-05-00Z__src-app-lang-tracker-page-tsx.md",
+      ".impeccable/live/config.json",
+      ".lintstagedrc.json",
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "docs/architecture/bilingual-rtl.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/guides/development-workflow.md",
+      "docs/reviews/2026-10-22-main.md",
+      "docs/reviews/2026-10-24-main.md",
+      "docs/scope/scope.md",
+      "docs/specs/0002-data-model/verify.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "docs/specs/0004-ai-provider-configuration/index.md",
+      "docs/specs/0005-core-resume-tailoring-thread/index.md",
+      "docs/specs/0005-core-resume-tailoring-thread/verify.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/index.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/verify.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/verify.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/verify.md",
+      "docs/specs/0010-public-showcase-and-landing-page/index.md",
+      "docs/specs/0010-public-showcase-and-landing-page/rationale.md",
+      "docs/specs/0011-account-access-and-workspace-shell/verify.md",
+      "docs/specs/0013-candidate-profile-and-photo-management/index.md",
+      "docs/specs/0013-candidate-profile-and-photo-management/verify.md",
+      "docs/specs/0014-base-resume-health-audit/rationale.md",
+      "docs/specs/0015-streamlined-tailor-studio-and-outreach/index.md",
+      "docs/specs/0015-streamlined-tailor-studio-and-outreach/verify.md",
+      "docs/specs/0017-three-tier-tokens-and-editorial-primitives/index.md",
+      "docs/specs/0017-three-tier-tokens-and-editorial-primitives/verify.md",
+      "docs/specs/0018-agentic-ui-foundation-and-tool-calling/index.md",
+      "prisma.config.ts",
+      "src/components/AGENTS.md",
+      "src/components/ats/AtsScoreCard.tsx",
+      "tsconfig.json"
+    ],
+    "typescript": [
+      "src/hooks/tailor/categorizeSkills.ts",
+      ".gitignore",
+      "README.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "docs/specs/0004-ai-provider-configuration/index.md",
+      "docs/specs/0005-core-resume-tailoring-thread/index.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/0008-career-outreach.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/0008-interview-prep.md",
+      "docs/specs/0016-career-prep-star-hub/index.md",
+      "docs/specs/0017-three-tier-tokens-and-editorial-primitives/index.md",
+      "docs/specs/0018-agentic-ui-foundation-and-tool-calling/index.md",
+      "eslint.config.mjs",
+      "src/lib/ai/provider-client.test.ts"
+    ],
+    "vite": [
+      "docs/specs/0019-tailor-studio-deconstruction/index.md",
+      "docs/specs/0020-profile-ingestion-cleanup/index.md",
+      "docs/specs/0021-design-system-showcase/index.md",
+      "src/app/[lang]/design-system/page.test.tsx",
+      "src/components/design-system/token-inventory.test.ts",
+      "src/components/profile/experience/ExperienceMutations.test.tsx",
+      "src/components/profile/resume-import/ResumeReview.test.tsx",
+      "src/components/tailor/studio/StudioSession.test.tsx",
+      "src/components/ui/agent-showcase.test.tsx",
+      "src/hooks/profile/use-resume-import.test.ts",
+      "src/hooks/tailor/studioFixture.ts",
+      "src/hooks/tailor/useStudioTransport.test.ts",
+      "src/hooks/tailor/useTailorHistory.test.ts",
+      "src/hooks/tailor/useTailorPdfConfig.test.ts",
+      "src/proxy.test.ts",
+      "AGENTS.md",
+      "README.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/guides/development-workflow.md",
+      "docs/specs/0002-data-model/verify.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "docs/specs/0005-core-resume-tailoring-thread/index.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/verify.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/verify.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/index.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/verify.md",
+      "docs/specs/0009-job-application-kanban-tracker/verify.md",
+      "docs/specs/0011-account-access-and-workspace-shell/verify.md",
+      "docs/specs/0014-base-resume-health-audit/index.md",
+      "docs/specs/0015-streamlined-tailor-studio-and-outreach/index.md",
+      "docs/specs/0016-career-prep-star-hub/index.md",
+      "docs/specs/0017-three-tier-tokens-and-editorial-primitives/index.md",
+      "docs/specs/0017-three-tier-tokens-and-editorial-primitives/verify.md",
+      "docs/specs/0018-agentic-ui-foundation-and-tool-calling/index.md",
+      "skills-lock.json",
+      "src/actions/resume-actions.test.ts",
+      "src/app/[lang]/career-prep/career-prep.test.tsx",
+      "src/app/[lang]/career-prep/print/print.test.tsx",
+      "src/app/[lang]/profile/page.test.tsx",
+      "src/app/[lang]/settings/providers/page.test.tsx",
+      "src/app/[lang]/tailor/page.test.tsx",
+      "src/app/[lang]/tracker/page.test.tsx",
+      "src/app/actions/agent-actions.test.ts",
+      "src/app/actions/application-actions.test.ts",
+      "src/app/actions/ats-engine.test.ts",
+      "src/app/actions/auth.test.ts",
+      "src/app/actions/career-prep-actions.test.ts",
+      "src/app/actions/interview-prep-actions.test.ts",
+      "src/app/actions/outreach-actions.test.ts",
+      "src/app/actions/profile-ai.test.ts",
+      "src/app/actions/provider-settings.test.ts",
+      "src/app/actions/resume-health.test.ts",
+      "src/app/actions/skills-actions.test.ts",
+      "src/app/actions/tailor.test.ts",
+      "src/app/api/profile/avatar/route.test.ts",
+      "src/app/api/profile/profile-api.test.ts",
+      "src/app/api/resumes/[id]/pdf/route.test.ts",
+      "src/app/api/tailor/route.test.ts",
+      "src/app/api/telemetry/route.test.ts",
+      "src/auth.test.ts",
+      "src/components/ats/AtsScoreCard.test.tsx",
+      "src/components/ats/AtsWorkbench.test.tsx",
+      "src/components/ats/PdfExportButton.test.tsx",
+      "src/components/ats/SkillsGapCard.test.tsx",
+      "src/components/ats/XyzBulletList.test.tsx",
+      "src/components/auth/AuthForm.test.tsx",
+      "src/components/health/HealthAuditViewedTracker.test.tsx",
+      "src/components/health/HealthProfileCard.test.tsx",
+      "src/components/health/HealthScoreGauge.test.tsx",
+      "src/components/health/InteractiveAuditModal.test.tsx",
+      "src/components/health/ResumeHealthPanel.test.tsx",
+      "src/components/health/SectionHealthRecommendations.test.tsx",
+      "src/components/interview-prep/interview-prep.test.tsx",
+      "src/components/landing/LandingThemeToggle.test.tsx",
+      "src/components/landing/landing.test.tsx",
+      "src/components/outreach/outreach.test.tsx",
+      "src/components/profile/ConnectedAccountsCard.test.tsx",
+      "src/components/profile/ExperienceCard.test.tsx",
+      "src/components/profile/ImportResumeModal.test.tsx",
+      "src/components/profile/ProfileHub.test.tsx",
+      "src/components/profile/profile-components.test.tsx",
+      "src/components/provider-settings/ProviderCard.test.tsx",
+      "src/components/provider-settings/ProviderSwitcher.test.tsx",
+      "src/components/resume/resume-review.test.tsx",
+      "src/components/tailor/AdaptiveStudioWizard.test.tsx",
+      "src/components/tailor/ExperienceForm.test.tsx",
+      "src/components/tailor/JobPostingForm.test.tsx",
+      "src/components/tailor/LiveTailorStream.test.tsx",
+      "src/components/tailor/OutreachAccordion.test.tsx",
+      "src/components/tailor/SignInCard.test.tsx",
+      "src/components/tailor/StudioContainer.test.tsx",
+      "src/components/tailor/TailorActionBar.test.tsx",
+      "src/components/tailor/TailorCalibrationModal.test.tsx",
+      "src/components/tailor/TemplatePreviewModal.test.tsx",
+      "src/components/theme-provider.test.tsx",
+      "src/components/tracker/tracker.test.tsx",
+      "src/components/ui/agent-copilot-drawer.test.tsx",
+      "src/components/ui/agent-tool-step-badge.test.tsx",
+      "src/components/ui/components.test.tsx",
+      "src/components/ui/hitl-approval-banner.test.tsx",
+      "src/components/ui/memory-fact-pill.test.tsx",
+      "src/components/ui/split-workbench.test.tsx",
+      "src/components/ui/surface.test.tsx",
+      "src/components/ui/workbench-section.test.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.test.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.test.tsx",
+      "src/components/workspace/workspace.test.tsx",
+      "src/hooks/agent/use-agent-storage.test.ts",
+      "src/hooks/agent/use-memory-facts.test.ts",
+      "src/hooks/agent/use-workbench-adapters.test.ts",
+      "src/hooks/use-agent-chat.test.ts",
+      "src/lib/ai/agent-tools.test.ts",
+      "src/lib/ai/ats-prompt.test.ts",
+      "src/lib/ai/prompts/interview-prep.test.ts",
+      "src/lib/ai/prompts/outreach.test.ts",
+      "src/lib/ai/prompts/resume-parser.test.ts",
+      "src/lib/ai/provider-client.test.ts",
+      "src/lib/ai/provider-models.test.ts",
+      "src/lib/ai/tailor-prompt.test.ts",
+      "src/lib/ats/scoring.test.ts",
+      "src/lib/auth/account-linking.test.ts",
+      "src/lib/auth/callback-url.test.ts",
+      "src/lib/auth/email-verification.test.ts",
+      "src/lib/auth/password-reset.test.ts",
+      "src/lib/auth/require-session.test.ts",
+      "src/lib/crypto.test.ts",
+      "src/lib/db/analytics.test.ts",
+      "src/lib/db/applications.test.ts",
+      "src/lib/db/career-prep.test.ts",
+      "src/lib/db/job-postings.test.ts",
+      "src/lib/db/parsed-resumes.test.ts",
+      "src/lib/db/profiles.test.ts",
+      "src/lib/db/provider-settings.test.ts",
+      "src/lib/db/repository.test.ts",
+      "src/lib/db/tailored-resumes.test.ts",
+      "src/lib/db/verify-runtime.test.ts",
+      "src/lib/email/send-email.test.ts",
+      "src/lib/health/rules.test.ts",
+      "src/lib/i18n/get-dictionary.test.ts",
+      "src/lib/kanban-utils.test.ts",
+      "src/lib/parsing/extract.test.ts",
+      "src/lib/pdf/arabic-shaping.test.ts",
+      "src/lib/pdf/fonts.test.ts",
+      "src/lib/pdf/render.test.ts",
+      "src/lib/pdf/templates.test.ts",
+      "src/lib/prisma.test.ts",
+      "src/lib/skills/classifier.ts",
+      "src/lib/telemetry/rate-limiter.test.ts",
+      "src/lib/text/action-verbs.test.ts",
+      "src/lib/text/normalize-digits.test.ts",
+      "src/lib/validations/auth.test.ts",
+      "src/lib/validations/career-prep.test.ts",
+      "src/lib/validations/profile-management.test.ts",
+      "src/lib/validations/tailor.test.ts",
+      "src/lib/validations/tailored-resume.test.ts",
+      "src/lib/validations/telemetry.test.ts",
+      "test-preferences.json",
+      "vitest.config.mts"
+    ],
+    "vitest": [
+      "docs/specs/0019-tailor-studio-deconstruction/index.md",
+      "docs/specs/0020-profile-ingestion-cleanup/index.md",
+      "docs/specs/0021-design-system-showcase/index.md",
+      "src/app/[lang]/design-system/page.test.tsx",
+      "src/components/design-system/token-inventory.test.ts",
+      "src/components/profile/experience/ExperienceMutations.test.tsx",
+      "src/components/profile/resume-import/ResumeReview.test.tsx",
+      "src/components/tailor/studio/StudioSession.test.tsx",
+      "src/components/ui/agent-showcase.test.tsx",
+      "src/hooks/profile/use-resume-import.test.ts",
+      "src/hooks/tailor/studioFixture.ts",
+      "src/hooks/tailor/useStudioTransport.test.ts",
+      "src/hooks/tailor/useTailorHistory.test.ts",
+      "src/hooks/tailor/useTailorPdfConfig.test.ts",
+      "src/proxy.test.ts",
+      "AGENTS.md",
+      "README.md",
+      "docs/architecture/careercraft-ai-blueprint.md",
+      "docs/guides/development-workflow.md",
+      "docs/specs/0002-data-model/verify.md",
+      "docs/specs/0003-design-system-and-bilingual-ui/index.md",
+      "docs/specs/0005-core-resume-tailoring-thread/index.md",
+      "docs/specs/0006-resume-parsing-and-ingestion/verify.md",
+      "docs/specs/0007-ats-resume-engine-pdf-export/verify.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/index.md",
+      "docs/specs/0008-career-outreach-and-interview-prep/verify.md",
+      "docs/specs/0009-job-application-kanban-tracker/verify.md",
+      "docs/specs/0011-account-access-and-workspace-shell/verify.md",
+      "docs/specs/0014-base-resume-health-audit/index.md",
+      "docs/specs/0015-streamlined-tailor-studio-and-outreach/index.md",
+      "docs/specs/0016-career-prep-star-hub/index.md",
+      "docs/specs/0017-three-tier-tokens-and-editorial-primitives/index.md",
+      "docs/specs/0017-three-tier-tokens-and-editorial-primitives/verify.md",
+      "docs/specs/0018-agentic-ui-foundation-and-tool-calling/index.md",
+      "skills-lock.json",
+      "src/actions/resume-actions.test.ts",
+      "src/app/[lang]/career-prep/career-prep.test.tsx",
+      "src/app/[lang]/career-prep/print/print.test.tsx",
+      "src/app/[lang]/profile/page.test.tsx",
+      "src/app/[lang]/settings/providers/page.test.tsx",
+      "src/app/[lang]/tailor/page.test.tsx",
+      "src/app/[lang]/tracker/page.test.tsx",
+      "src/app/actions/agent-actions.test.ts",
+      "src/app/actions/application-actions.test.ts",
+      "src/app/actions/ats-engine.test.ts",
+      "src/app/actions/auth.test.ts",
+      "src/app/actions/career-prep-actions.test.ts",
+      "src/app/actions/interview-prep-actions.test.ts",
+      "src/app/actions/outreach-actions.test.ts",
+      "src/app/actions/profile-ai.test.ts",
+      "src/app/actions/provider-settings.test.ts",
+      "src/app/actions/resume-health.test.ts",
+      "src/app/actions/skills-actions.test.ts",
+      "src/app/actions/tailor.test.ts",
+      "src/app/api/profile/avatar/route.test.ts",
+      "src/app/api/profile/profile-api.test.ts",
+      "src/app/api/resumes/[id]/pdf/route.test.ts",
+      "src/app/api/tailor/route.test.ts",
+      "src/app/api/telemetry/route.test.ts",
+      "src/auth.test.ts",
+      "src/components/ats/AtsScoreCard.test.tsx",
+      "src/components/ats/AtsWorkbench.test.tsx",
+      "src/components/ats/PdfExportButton.test.tsx",
+      "src/components/ats/SkillsGapCard.test.tsx",
+      "src/components/ats/XyzBulletList.test.tsx",
+      "src/components/auth/AuthForm.test.tsx",
+      "src/components/health/HealthAuditViewedTracker.test.tsx",
+      "src/components/health/HealthProfileCard.test.tsx",
+      "src/components/health/HealthScoreGauge.test.tsx",
+      "src/components/health/InteractiveAuditModal.test.tsx",
+      "src/components/health/ResumeHealthPanel.test.tsx",
+      "src/components/health/SectionHealthRecommendations.test.tsx",
+      "src/components/interview-prep/interview-prep.test.tsx",
+      "src/components/landing/LandingThemeToggle.test.tsx",
+      "src/components/landing/landing.test.tsx",
+      "src/components/outreach/outreach.test.tsx",
+      "src/components/profile/ConnectedAccountsCard.test.tsx",
+      "src/components/profile/ExperienceCard.test.tsx",
+      "src/components/profile/ImportResumeModal.test.tsx",
+      "src/components/profile/ProfileHub.test.tsx",
+      "src/components/profile/profile-components.test.tsx",
+      "src/components/provider-settings/ProviderCard.test.tsx",
+      "src/components/provider-settings/ProviderSwitcher.test.tsx",
+      "src/components/resume/resume-review.test.tsx",
+      "src/components/tailor/AdaptiveStudioWizard.test.tsx",
+      "src/components/tailor/ExperienceForm.test.tsx",
+      "src/components/tailor/JobPostingForm.test.tsx",
+      "src/components/tailor/LiveTailorStream.test.tsx",
+      "src/components/tailor/OutreachAccordion.test.tsx",
+      "src/components/tailor/SignInCard.test.tsx",
+      "src/components/tailor/StudioContainer.test.tsx",
+      "src/components/tailor/TailorActionBar.test.tsx",
+      "src/components/tailor/TailorCalibrationModal.test.tsx",
+      "src/components/tailor/TemplatePreviewModal.test.tsx",
+      "src/components/theme-provider.test.tsx",
+      "src/components/tracker/tracker.test.tsx",
+      "src/components/ui/agent-copilot-drawer.test.tsx",
+      "src/components/ui/agent-tool-step-badge.test.tsx",
+      "src/components/ui/components.test.tsx",
+      "src/components/ui/hitl-approval-banner.test.tsx",
+      "src/components/ui/memory-fact-pill.test.tsx",
+      "src/components/ui/split-workbench.test.tsx",
+      "src/components/ui/surface.test.tsx",
+      "src/components/ui/workbench-section.test.tsx",
+      "src/components/workspace/WorkspaceSettingsMenu.test.tsx",
+      "src/components/workspace/WorkspaceSidebarClient.test.tsx",
+      "src/components/workspace/workspace.test.tsx",
+      "src/hooks/agent/use-agent-storage.test.ts",
+      "src/hooks/agent/use-memory-facts.test.ts",
+      "src/hooks/agent/use-workbench-adapters.test.ts",
+      "src/hooks/use-agent-chat.test.ts",
+      "src/lib/ai/agent-tools.test.ts",
+      "src/lib/ai/ats-prompt.test.ts",
+      "src/lib/ai/prompts/interview-prep.test.ts",
+      "src/lib/ai/prompts/outreach.test.ts",
+      "src/lib/ai/prompts/resume-parser.test.ts",
+      "src/lib/ai/provider-client.test.ts",
+      "src/lib/ai/provider-models.test.ts",
+      "src/lib/ai/tailor-prompt.test.ts",
+      "src/lib/ats/scoring.test.ts",
+      "src/lib/auth/account-linking.test.ts",
+      "src/lib/auth/callback-url.test.ts",
+      "src/lib/auth/email-verification.test.ts",
+      "src/lib/auth/password-reset.test.ts",
+      "src/lib/auth/require-session.test.ts",
+      "src/lib/crypto.test.ts",
+      "src/lib/db/analytics.test.ts",
+      "src/lib/db/applications.test.ts",
+      "src/lib/db/career-prep.test.ts",
+      "src/lib/db/job-postings.test.ts",
+      "src/lib/db/parsed-resumes.test.ts",
+      "src/lib/db/profiles.test.ts",
+      "src/lib/db/provider-settings.test.ts",
+      "src/lib/db/repository.test.ts",
+      "src/lib/db/tailored-resumes.test.ts",
+      "src/lib/db/verify-runtime.test.ts",
+      "src/lib/email/send-email.test.ts",
+      "src/lib/health/rules.test.ts",
+      "src/lib/i18n/get-dictionary.test.ts",
+      "src/lib/kanban-utils.test.ts",
+      "src/lib/parsing/extract.test.ts",
+      "src/lib/pdf/arabic-shaping.test.ts",
+      "src/lib/pdf/fonts.test.ts",
+      "src/lib/pdf/render.test.ts",
+      "src/lib/pdf/templates.test.ts",
+      "src/lib/prisma.test.ts",
+      "src/lib/skills/classifier.ts",
+      "src/lib/telemetry/rate-limiter.test.ts",
+      "src/lib/text/action-verbs.test.ts",
+      "src/lib/text/normalize-digits.test.ts",
+      "src/lib/validations/auth.test.ts",
+      "src/lib/validations/career-prep.test.ts",
+      "src/lib/validations/profile-management.test.ts",
+      "src/lib/validations/tailor.test.ts",
+      "src/lib/validations/tailored-resume.test.ts",
+      "src/lib/validations/telemetry.test.ts",
+      "test-preferences.json",
+      "vitest.config.mts"
+    ]
+  },
+  "docs_metadata": {
+    "docs/architecture/careercraft-ai-blueprint.md": {
+      "headings": [
+        "# CareerCraft-AI Full-Stack Architecture Blueprint (7-Layer)",
+        "## Layer 1 \u00b7 System Context & Container Architecture (C4 L1/L2)",
+        "## Layer 2 \u00b7 Frontend Client & Rendering Architecture",
+        "### Component & Rendering Boundary",
+        "### 3-Tier State Management Taxonomy (as implemented)",
+        "### Production Folder Topology",
+        "## Layer 3 \u00b7 Backend, API & AI Pipeline Architecture (C4 L3)",
+        "### Edge middleware \u2192 Request pipeline (actual behavior)",
+        "### AI / LLM Pipeline (two sub-pipelines, both inline)",
+        "### Core API Contract Specification",
+        "## Layer 4 \u00b7 Database, Vector & Storage Architecture",
+        "### Entity-Relationship Diagram (strict Mermaid \u2014 mirrors `schema.prisma`)",
+        "### Indexing, Cascade & Concurrency Strategy",
+        "### Caching & Object Storage Topology \u2014 Current State",
+        "## Layer 5 \u00b7 Critical Runtime Sequence Flows",
+        "### Flow 1 \u2014 Tailor Streaming Pipeline (live generation)",
+        "### Flow 2 \u2014 Resume Upload \u2192 Parse \u2192 Commit to Profile",
+        "## Layer 6 \u00b7 Security, Observability & Deployment Topology",
+        "### Security & Trust Boundaries (actual configuration)",
+        "### Observability (actual \u2014 gaps marked)",
+        "### Deployment & Packaging Topology",
+        "## Layer 7 \u00b7 Architecture Decision Records & Scaling Bottlenecks",
+        "### ADR Matrix",
+        "### Scale & Failure Bottleneck Analysis (1x \u2192 10x \u2192 100x)",
+        "### Summary Verdict"
+      ],
+      "status": []
+    },
+    "docs/specs/0014-base-resume-health-audit/index.md": {
+      "headings": [
+        "# 0014. Base resume health audit and improvements",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "### Data model sketch",
+        "### Scoring rules",
+        "### Issue generation",
+        "### UI composition",
+        "### AI rewrite",
+        "### State transitions",
+        "### API surface",
+        "### Value sourcing",
+        "### Key invariants",
+        "### Security model",
+        "### Configuration required",
+        "### Critical test scenarios",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/scope/scope.md": {
+      "headings": [
+        "# Scope: CareerCraft AI",
+        "## At a glance",
+        "## Foundations",
+        "### 1. Stack & architecture \u00b7 done",
+        "### 2. Coding standards & tooling \u00b7 done",
+        "### 3. Data model \u00b7 done",
+        "### 4. Design system & bilingual UI foundation \u00b7 done",
+        "### 5. AI provider configuration (BYOK) \u00b7 done",
+        "## Slice 1: Core resume tailoring thread",
+        "### 6. Core resume tailoring thread \u00b7 done",
+        "## Slice 2: Resume parsing and ingestion",
+        "### 7. Resume parsing and ingestion \u00b7 done",
+        "## Slice 3: ATS resume engine and PDF export",
+        "### 8. ATS resume engine and PDF export \u00b7 done",
+        "## Slice 4: Career outreach and interview prep",
+        "### 9. Career outreach and interview prep \u00b7 done",
+        "## Slice 5: Job application kanban tracker",
+        "### 10. Job application kanban tracker \u00b7 done",
+        "## Slice 6: Public showcase and landing page",
+        "### 11. Public showcase and landing page \u00b7 done",
+        "### 12. Account access and session controls \u00b7 done",
+        "### 13. Workspace shell and navigation \u00b7 done",
+        "### 14. Landing refinement and palette unification \u00b7 done",
+        "## Slice 8: Workspace refinement and modular career tools",
+        "### 15. Candidate profile and photo management \u00b7 done",
+        "### 16. Base resume health audit and improvements \u00b7 done",
+        "### 17. Streamlined tailor studio and outreach \u00b7 done",
+        "### 18. Dedicated career prep and STAR hub \u00b7 in-progress",
+        "## Slice 9: UI clean code architecture and 3 tier design system",
+        "### 19. 3 tier tokens and editorial layout primitives \u00b7 done",
+        "### 20. Agentic UI foundation and tool calling \u00b7 done",
+        "### 21. Tailor studio monolith deconstruction \u00b7 done",
+        "### 22. Candidate profile and ingestion clean code \u00b7 done",
+        "### 23. Design system showcase and visual QA \u00b7 done",
+        "## Deferred",
+        "## Legend"
+      ],
+      "status": []
+    },
+    "docs/specs/0002-data-model/index.md": {
+      "headings": [
+        "# 0002. Core Relational and Structured JSON Schema for CareerCraft AI",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0016-career-prep-star-hub/index.md": {
+      "headings": [
+        "# 0016. Dedicated career prep and STAR hub",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Feature design",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: In Progress"]
+    },
+    "docs/specs/0003-design-system-and-bilingual-ui/index.md": {
+      "headings": [
+        "# 0003. Design System and Bilingual UI Foundation for CareerCraft AI",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "### Design tokens and semantic color scale",
+        "### Typography and Google Fonts configuration",
+        "### Locale routing and middleware",
+        "### Layout hierarchy and Radix DirectionProvider",
+        "### Translation dictionary contract",
+        "### Bidirectional icon mirroring helper",
+        "### Component inventory",
+        "### Value sourcing",
+        "### Key invariants",
+        "### Security model",
+        "### Configuration required",
+        "### Critical test scenarios",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0007-ats-resume-engine-pdf-export/index.md": {
+      "headings": [
+        "# 0007. ATS resume engine and PDF export",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0004-ai-provider-configuration/index.md": {
+      "headings": [
+        "# 0004. AI Provider Configuration (BYOK)",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0006-resume-parsing-and-ingestion/index.md": {
+      "headings": [
+        "# 0006. Resume parsing and ingestion",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0013-candidate-profile-and-photo-management/index.md": {
+      "headings": [
+        "# 0013. Candidate profile and photo management",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0017-three-tier-tokens-and-editorial-primitives/index.md": {
+      "headings": [
+        "# 0017. Three tier tokens and editorial layout primitives",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "### 1. Three tier token dictionary (`globals.css`)",
+        "### 2. Component contracts and TypeScript interfaces",
+        "### 3. State transitions and SSR hydration architecture",
+        "### 4. RTL and LTR bidirectional animation keyframes",
+        "### 5. API surface",
+        "### 6. Value sourcing",
+        "### 7. Key invariants",
+        "### 8. Security model",
+        "### 9. Configuration required",
+        "### 10. Critical test scenarios",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0018-agentic-ui-foundation-and-tool-calling/index.md": {
+      "headings": [
+        "# 0018. Agentic UI foundation and tool calling",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "### 1. Data model and client contracts",
+        "### 2. State transitions",
+        "#### Tool execution lifecycle",
+        "#### Human in the loop approval flow",
+        "#### Memory fact lifecycle",
+        "### 3. API surface",
+        "### 4. Value sourcing",
+        "### 5. Key invariants",
+        "### 6. Security model",
+        "### 7. Configuration required",
+        "### 8. Critical test scenarios",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up",
+        "## Workbench integration"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0009-job-application-kanban-tracker/index.md": {
+      "headings": [
+        "# 0009. Job application kanban tracker",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0015-streamlined-tailor-studio-and-outreach/index.md": {
+      "headings": [
+        "# 0015. Streamlined Tailor Studio and Outreach",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "## Build plan",
+        "## Consequences",
+        "## Migration plan",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0005-core-resume-tailoring-thread/index.md": {
+      "headings": [
+        "# 0005. Core Resume Tailoring Thread",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0008-career-outreach-and-interview-prep/0008-interview-prep.md": {
+      "headings": [
+        "# 0008. Interview prep (Child spec)",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "## Build plan"
+      ],
+      "status": []
+    },
+    "docs/specs/0008-career-outreach-and-interview-prep/0008-career-outreach.md": {
+      "headings": [
+        "# 0008. Career outreach (Child spec)",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Feature design",
+        "## Build plan"
+      ],
+      "status": []
+    },
+    "README.md": {
+      "headings": [
+        "# CareerCraft AI (\u0628\u064f\u0648\u0635\u0644\u0629 Bosla AI)",
+        "## Highlights",
+        "## Technical Stack",
+        "## Quick Start",
+        "### 1. Prerequisites",
+        "### 2. Clone and Install",
+        "### 3. Configure Environment",
+        "### 4. Start Database and Apply Migrations",
+        "# Start PostgreSQL 16 container in background",
+        "# Apply schema migrations and seed initial demo data",
+        "### 5. Start Development Server",
+        "## NPM Scripts",
+        "# Start Next.js development server",
+        "# Run full Vitest test suite",
+        "# Type check TypeScript files without emitting",
+        "# Check code against ESLint rules",
+        "# Verify code formatting against Prettier",
+        "# Format all files automatically with Prettier",
+        "# Build production bundle with Webpack",
+        "# Start production server",
+        "## Project Structure",
+        "## In Depth Documentation",
+        "## License"
+      ],
+      "status": []
+    },
+    "design.md": {
+      "headings": [
+        "# Bosla AI: Design System Reference",
+        "## 1. Visual Language and Aesthetic",
+        "## 2. Semantic Color Scale",
+        "## 3. Typography and Bilingual Directionality",
+        "## 4. Base Component Conventions",
+        "## 5. Art Direction and Reference Principles",
+        "## 6. Motion Architecture and Micro Interactions",
+        "## 7. Visual QA and Screenshot Testing",
+        "## 8. Redesign Execution Modes"
+      ],
+      "status": []
+    },
+    "docs/reviews/2026-10-25-main.md": {
+      "headings": [
+        "# Review, main, 2026-10-25",
+        "## Summary",
+        "## Blockers",
+        "### \ud83d\udd34 ParsedResume model requires non null rawText and parsedPayload during initial processing state, `docs/specs/0006-resume-parsing-and-ingestion/index.md:62`",
+        "## Major",
+        "### \ud83d\udfe0 Missing Next.js Server Action body size limit configuration for 10MB file uploads, `docs/specs/0006-resume-parsing-and-ingestion/index.md:20` & `docs/specs/0006-resume-parsing-and-ingestion/index.md:93`",
+        "### \ud83d\udfe0 Mandatory targetProfileId blocks first time users with no existing profile, `docs/specs/0006-resume-parsing-and-ingestion/index.md:95` & `docs/specs/0006-resume-parsing-and-ingestion/index.md:107`",
+        "### \ud83d\udfe0 Undefined merge semantics for scalar profile fields and duplicate child entities, `docs/specs/0006-resume-parsing-and-ingestion/index.md:23` & `docs/specs/0006-resume-parsing-and-ingestion/index.md:108`",
+        "## Minor",
+        "### \ud83d\udfe1 DOCX files lack native page boundaries for the 10 page limit, `docs/specs/0006-resume-parsing-and-ingestion/index.md:20` & `docs/specs/0006-resume-parsing-and-ingestion/index.md:21`",
+        "### \ud83d\udfe1 Build plan specifies **tests** folder violating repository testing rules, `docs/specs/0006-resume-parsing-and-ingestion/index.md:147`",
+        "### \ud83d\udfe1 Unclear boundary between non retryable extraction errors and retryable AI failures, `docs/specs/0006-resume-parsing-and-ingestion/index.md:94` & `docs/specs/0006-resume-parsing-and-ingestion/index.md:119`",
+        "## Nits"
+      ],
+      "status": [
+        "**Status**: Resolved. Made `rawText` and `parsedPayload` nullable and added `updatedAt` in spec 0006.",
+        "**Status**: Resolved. Added Next.js serverActions bodySizeLimit 10mb configuration to AC-1, configuration required, and build plan.",
+        "**Status**: Resolved. Made `targetProfileId` optional and specified automated default profile creation for first time users in AC-5 and commit logic.",
+        "**Status**: Resolved. Added detailed merge semantics section covering scalar replace or skip rules, collection append sortOrder offsets, and skill name deduplication.",
+        "**Status**: Resolved. Clarified PDF 10 page inspection via unpdf and DOCX 50,000 character volume boundary in AC-1 and build plan.",
+        "**Status**: Resolved. Colocated all proposed test files beside implementation files in build plan step 8.",
+        "**Status**: Resolved. Added distinct `errorCode` values (`EXTRACTION_FAILED` vs `AI_PROVIDER_ERROR`) to state transitions, schema, and API tables."
+      ]
+    },
+    "docs/specs/0011-account-access-and-workspace-shell/index.md": {
+      "headings": [
+        "# 0011. Account access and workspace shell",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up and Best Practice Hardening Plan"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "src/components/AGENTS.md": {
+      "headings": [
+        "# Components Context (src/components)",
+        "## Architecture",
+        "## Structure",
+        "## 6 Clean-Code UI Refactor Rules",
+        "## Rules & Constraints",
+        "## Specs",
+        "## Quality Assurance & Visual QA"
+      ],
+      "status": []
+    },
+    "docs/reviews/2026-10-24-main.md": {
+      "headings": [
+        "# Review, main, 2026-10-24",
+        "## Summary",
+        "## Major",
+        "### \ud83d\udfe0 Overbroad regex in middleware hijacks valid 2-letter application routes, `src/middleware.ts:37`",
+        "### \ud83d\udfe0 Untested middleware routing logic and interactive foundation components, `src/middleware.ts:1` & `src/components/ui/components.test.tsx:1`",
+        "## Minor",
+        "### \ud83d\udfe1 Accept-Language parser ignores RFC 9110 quality weights and matches invalid language tags, `src/middleware.ts:17`",
+        "### \ud83d\udfe1 Root path (`/`) redirect includes trailing slash causing secondary redirect, `src/middleware.ts:43`",
+        "### \ud83d\udfe1 LanguageSwitcher drops query parameters and URL hash fragments, `src/components/ui/language-switcher.tsx:49`",
+        "### \ud83d\udfe1 Prettier code formatting check fails across 6 repository files, `src/app/[lang]/design-system/page.tsx:1`",
+        "## Nits",
+        "## Strengths",
+        "## Test coverage"
+      ],
+      "status": []
+    },
+    "docs/specs/0010-public-showcase-and-landing-page/index.md": {
+      "headings": [
+        "# 0010. Public showcase and landing page",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up",
+        "## Rationale"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    ".agents/skills/rtl-document-translation/README.md": {
+      "headings": [
+        "# RTL Document Translation Skill",
+        "## What This Skill Does",
+        "## When to Use",
+        "## Quick Start",
+        "### Installation",
+        "### Dependencies",
+        "### Basic Usage",
+        "## Key Features",
+        "### 1. Three-Level RTL Formatting",
+        "### 2. Robust Translation Matching",
+        "### 3. Visual Fidelity",
+        "### 4. Automated Verification",
+        "## File Structure",
+        "## Examples",
+        "### Example 1: Financial Document",
+        "### Example 2: Feasibility Analysis",
+        "## Advanced Usage",
+        "### Custom Special Cases",
+        "# Skill will handle automatically if you provide gaps",
+        "### Font Selection by Document Type",
+        "# Financial/Business",
+        "# Academic/Formal",
+        "# Technical",
+        "### Batch Translation",
+        "## Common Issues & Solutions",
+        "### Issue: \"No translation found\" warnings",
+        "# Add to translation dictionary:",
+        "### Issue: Background colors missing",
+        "### Issue: Text invisible on red backgrounds",
+        "### Issue: Multi-line cells split into rows",
+        "## Performance",
+        "## Limitations",
+        "## Contributing",
+        "## License",
+        "## Credits",
+        "## Support",
+        "## Version History"
+      ],
+      "status": []
+    },
+    "docs/specs/0008-career-outreach-and-interview-prep/index.md": {
+      "headings": [
+        "# 0008. Career outreach and interview prep",
+        "## Summary",
+        "## Structure",
+        "### Cross child contract",
+        "## Requirements",
+        "## Decision",
+        "## Rationale",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0014-base-resume-health-audit/rationale.md": {
+      "headings": [
+        "# 0014 Rationale: Base resume health audit and improvements",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Deterministic audit with profile owned cards and on demand AI (chosen)",
+        "### Option 2: AI first audit in one pass",
+        "### Option 3: Client only audit with no persistence",
+        "### Option 4: Extend the job specific ATS engine with a synthetic target",
+        "## Rationale",
+        "## Evidence: existing surfaces reused"
+      ],
+      "status": []
+    },
+    "docs/reviews/2026-10-22-main.md": {
+      "headings": [
+        "# Review, main, 2026-10-22",
+        "## Summary",
+        "## Major",
+        "### \ud83d\udfe0 Overbroad regex in middleware hijacks valid 2-letter routes, `src/middleware.ts:37`",
+        "### \ud83d\udfe0 Untested middleware routing and interactive foundation components, `src/middleware.ts:1` & `src/components/ui/components.test.tsx:1`",
+        "## Minor",
+        "### \ud83d\udfe1 Trailing slash on root path redirect triggers secondary redirect, `src/middleware.ts:43`",
+        "### \ud83d\udfe1 Overbroad language tag matching in Accept-Language parser, `src/middleware.ts:17`",
+        "### \ud83d\udfe1 Language switcher drops query parameters and URL hashes, `src/components/ui/language-switcher.tsx:49`",
+        "### \ud83d\udfe1 Prettier formatting check failure across 4 files, `src/app/[lang]/design-system/page.tsx:1`",
+        "## Nits",
+        "## Strengths",
+        "## Test coverage"
+      ],
+      "status": []
+    },
+    "docs/architecture/overview.md": {
+      "headings": [
+        "# System Architecture Overview",
+        "## System Topology",
+        "## Directory Structure and Domain Boundaries",
+        "## Core Architectural Patterns",
+        "### 1. Tenant Scoped Isolation",
+        "### 2. Server Components by Default",
+        "### 3. Bring Your Own Key (BYOK) Multi Provider AI",
+        "### 4. Zero Hallucination Guardrails",
+        "### 5. In Memory Headless Vector PDF"
+      ],
+      "status": []
+    },
+    "docs/specs/0001-stack-and-architecture/index.md": {
+      "headings": [
+        "# 0001. Adopt Next.js App Router, PostgreSQL, Prisma, Auth.js, and Vercel AI SDK for Core Foundation",
+        "## Summary",
+        "## Decision",
+        "## Proposed stack",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0016-career-prep-star-hub/rationale.md": {
+      "headings": [
+        "# 0016 rationale \u00b7 Dedicated career prep and STAR hub",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Reuse the engine, hub over the existing payload, extend the payload to version 2 for custom questions (chosen)",
+        "### Option 2: Hub with its own storage (new tables for prep documents)",
+        "### Option 3: Read only hub, editing stays in the tailor studio",
+        "### Option 4: Deep link auto generation",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/specs/0010-public-showcase-and-landing-page/rationale.md": {
+      "headings": [
+        "# 0010. Public showcase and landing page: Rationale",
+        "## Context",
+        "## Visual Reference Analysis",
+        "## Generic Pattern Audit of the Original Page",
+        "## Options Considered",
+        "### Option 1: Static Marketing Page with Marketing Illustrations",
+        "### Option 2: Interactive Product Benchmark Studio",
+        "### Option 3: Heavy 3D WebGL Canvas Hero",
+        "### Option 4: One Role Walkthrough (Selected)",
+        "## Decision and Rationale",
+        "## References"
+      ],
+      "status": []
+    },
+    "docs/specs/0018-agentic-ui-foundation-and-tool-calling/rationale.md": {
+      "headings": [
+        "# 0018. Agentic UI foundation and tool calling: Rationale",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Client centric primitives with tiered human in the loop approvals and decoupled workbench adapters (Chosen)",
+        "### Option 2: Full server side persistence with database audit logging",
+        "### Option 3: Page specific copilot tightly coupled to the Tailor Studio",
+        "## Rationale",
+        "## Persistence decision"
+      ],
+      "status": []
+    },
+    "docs/architecture/resume-health-and-ats.md": {
+      "headings": [
+        "# Resume Health Audit and ATS Scoring Architecture",
+        "## Base Resume Health Audit",
+        "### Scoring Dimensions and Weights",
+        "### Score Bands",
+        "### Deterministic Rule Engine",
+        "## Issue Generation and Categorization",
+        "## Interactive Lifecycle and Undo Transactions",
+        "### 1. One Click Accept",
+        "### 2. 10 Second Undo Window",
+        "### 3. Dismiss and Restore",
+        "## Profile Language Change Reactivity",
+        "## ATS Match Scoring Engine"
+      ],
+      "status": []
+    },
+    ".agents/skills/ux-writing-arabic/README.md": {
+      "headings": [
+        "# ux-writing-arabic",
+        "## \u0645\u0627 \u0647\u0648 \u0647\u0630\u0627 \u0627\u0644\u0645\u0634\u0631\u0648\u0639\u061f \u00b7 What is this?",
+        "## \u0627\u0644\u062a\u062b\u0628\u064a\u062a \u00b7 Installation",
+        "### \u0627\u0644\u0623\u0645\u0631 \u0627\u0644\u0635\u062d\u064a\u062d \u00b7 The correct command",
+        "### \u0627\u064a\u0647 \u0627\u0644\u0644\u064a \u0628\u064a\u062d\u0635\u0644 \u0644\u0645\u0627 \u062a\u0634\u063a\u0651\u0644 \u0627\u0644\u0623\u0645\u0631 \u00b7 What happens when you run it",
+        "### \u0627\u0644\u0640 agents \u0627\u0644\u0645\u062f\u0639\u0648\u0645\u0629 \u0648\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u062a\u062b\u0628\u064a\u062a \u00b7 Supported agents & how they connect",
+        "### \u0644\u0648 \u0638\u0647\u0631\u0644\u0643 prompt \u0627\u0644\u062a\u062d\u062f\u064a\u062f (\u0628\u062f\u0648\u0646 `--yes`) \u00b7 If the agent-selector prompt appears",
+        "### \u0627\u0633\u062a\u062f\u0639\u0627\u0621 \u0627\u0644\u0645\u0647\u0627\u0631\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u062b\u0628\u064a\u062a \u00b7 Using the skill after installation",
+        "## \u0645\u062d\u062a\u0648\u0649 \u0627\u0644\u0645\u0647\u0627\u0631\u0629 \u00b7 Skill Contents",
+        "## \u0627\u0644\u062c\u0645\u0647\u0648\u0631 \u0627\u0644\u0645\u0633\u062a\u0647\u062f\u0641 \u00b7 Audience"
+      ],
+      "status": []
+    },
+    "docs/specs/0015-streamlined-tailor-studio-and-outreach/rationale.md": {
+      "headings": [
+        "# 0015. Streamlined Tailor Studio and Outreach (Rationale)",
+        "## Context",
+        "## Options considered",
+        "### Option 1: In place refactor with decoupled profile state, lazy loaded outreach accordion, and unified handoff action bar (Chosen)",
+        "### Option 2: Multi step wizard modal",
+        "### Option 3: Retain existing tabs layout with minor styling cleanup",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/specs/0002-data-model/rationale.md": {
+      "headings": [
+        "# Rationale: Core Relational and Structured JSON Schema for CareerCraft AI",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Hybrid relational tables with structured JSON columns in PostgreSQL via Prisma ORM",
+        "### Option 2: Pure fully normalized relational schema",
+        "### Option 3: Document model with single JSONB column per domain entity",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/architecture/bilingual-rtl.md": {
+      "headings": [
+        "# Bilingual and Right to Left Architecture",
+        "## Foundational Philosophy",
+        "## Locale Routing and Direction Handling",
+        "### Locale Negotiation Workflow",
+        "## Typographic Pairing",
+        "## CSS Logical Properties",
+        "## Directional Icon Mirroring",
+        "## Arabic Vector PDF Generation and BiDi Shaping",
+        "### Two Pass Shaping Pipeline"
+      ],
+      "status": []
+    },
+    "docs/specs/0001-stack-and-architecture/rationale.md": {
+      "headings": [
+        "# 0001 Rationale: Adopt Next.js App Router, PostgreSQL, Prisma, Auth.js, and Vercel AI SDK for Core Foundation",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Full stack Next.js 15 App Router with PostgreSQL, Prisma ORM, Auth.js v5, and Vercel AI SDK",
+        "### Option 2: Split React Vite frontend with Fastify Node.js API backend and Drizzle ORM",
+        "### Option 3: Remix or React Router v7 with SQLite and custom JWT sessions",
+        "### Option 4: Full stack Nuxt 3 with Nitro server and Supabase managed backend",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/specs/0007-ats-resume-engine-pdf-export/rationale.md": {
+      "headings": [
+        "# 0007. ATS resume engine and PDF export: Rationale",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Hybrid ATS engine with zero hallucination Google XYZ rewriting and server side React PDF with text shaping",
+        "### Option 2: Headless browser rendering (Puppeteer or Playwright) converting HTML and CSS to PDF",
+        "### Option 3: Client side browser print dialog (window.print) with CSS print stylesheets",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/specs/0006-resume-parsing-and-ingestion/verify.md": {
+      "headings": [
+        "# Verify: resume parsing and ingestion \u00b7 spec 0006 \u00b7 updated 2026-10-25",
+        "## UI / manual",
+        "## Commands",
+        "## Value sourcing verification",
+        "## Acceptance-criteria coverage"
+      ],
+      "status": []
+    },
+    "docs/specs/0004-ai-provider-configuration/rationale.md": {
+      "headings": [
+        "# 0004. AI Provider Configuration (BYOK) \u2014 Rationale",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Client side form calling Route Handlers",
+        "### Option 2: Server Actions with RSC shell and Client Component island (chosen)",
+        "### Option 3: Client side direct calls to provider APIs",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/specs/0013-candidate-profile-and-photo-management/rationale.md": {
+      "headings": [
+        "# 0013. Candidate profile and photo management: Rationale",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Dedicated master profile hub with native HTML5 Canvas crop and REST endpoints (Chosen)",
+        "### Option 2: Monolithic single form with external npm image cropping library",
+        "### Option 3: Lightweight identity only card without resume sections",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/specs/0012-palette-unification-and-landing-refinement/index.md": {
+      "headings": [
+        "# 0012. Palette unification and landing refinement",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0014-base-resume-health-audit/verify.md": {
+      "headings": [
+        "# Verify: Base resume health audit and improvements \u00b7 spec 0014 \u00b7 updated 2026-10-29",
+        "## UI / manual",
+        "## Commands",
+        "## Acceptance-criteria coverage"
+      ],
+      "status": []
+    },
+    "docs/specs/0005-core-resume-tailoring-thread/rationale.md": {
+      "headings": [
+        "# Rationale: Core Resume Tailoring Thread",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Unified studio route handler with Vercel AI SDK text streaming and post stream JSON persistence (Recommended)",
+        "### Option 2: Multi step wizard with Server Action streamable UI values",
+        "### Option 3: Ephemeral client side streaming with manual user save button",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/guides/development-workflow.md": {
+      "headings": [
+        "# Developer Workflow and Contribution Guide",
+        "## Prerequisites",
+        "## Initial Setup",
+        "### 1. Clone the Repository and Install Dependencies",
+        "### 2. Configure Environment Variables",
+        "### 3. Start Local PostgreSQL Database",
+        "### 4. Run Prisma Migrations and Seed Database",
+        "### 5. Launch Development Server",
+        "## Available Scripts",
+        "## Testing Philosophy and Conventions",
+        "### Testing Stack",
+        "### Writing Component Tests",
+        "## Database Migrations",
+        "## Git and Branching Conventions"
+      ],
+      "status": []
+    },
+    "docs/specs/0003-design-system-and-bilingual-ui/rationale.md": {
+      "headings": [
+        "# 0003. Rationale: Design System and Bilingual UI Foundation",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Tailwind CSS v4 tokens with Radix UI primitives, next-themes, and Next.js subpath routing (Chosen)",
+        "### Option 2: Full next-intl framework integration with message compiler and navigation wrappers",
+        "### Option 3: Single route tree with header and cookie detection and custom HTML components",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/architecture/ai-engine-and-prompts.md": {
+      "headings": [
+        "# Multi Provider AI Engine and Prompt Architecture",
+        "## Bring Your Own Key (BYOK) Philosophy",
+        "## Supported Providers and Model Selection",
+        "## Symmetric Credential Encryption (AES-256-GCM)",
+        "## Real Time Streaming with Vercel AI SDK",
+        "## Anti Hallucination Guardrails and Google XYZ Formulas",
+        "### 1. Grounded Bullet Optimization",
+        "### 2. Validation Guard on Server Action",
+        "## Rate Limiting and Telemetry"
+      ],
+      "status": []
+    },
+    "docs/specs/0009-job-application-kanban-tracker/rationale.md": {
+      "headings": [
+        "# 0009. Job application kanban tracker: Decision record",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Modular `@dnd-kit` kanban board with fractional indexing and slide over drawer",
+        "### Option 2: Table and list view with status dropdowns and full page detail routes",
+        "### Option 3: Heavy enterprise kanban board with custom dynamic columns and tag engines",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/specs/0008-career-outreach-and-interview-prep/rationale.md": {
+      "headings": [
+        "# 0008. Career outreach and interview prep (Rationale)",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Decoupled umbrella specification with dedicated child specs and modular Server Actions",
+        "### Option 2: Monolithic single specification combining outreach and interview prep",
+        "### Option 3: Separate top level specifications splitting the project scope into Slice 4a and Slice 4b",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/specs/0007-ats-resume-engine-pdf-export/verify.md": {
+      "headings": [
+        "# Verify: ATS resume engine and PDF export \u00b7 spec 0007 \u00b7 updated 2026-10-25",
+        "## UI / manual",
+        "## Commands",
+        "## Value sourcing verification",
+        "## Acceptance criteria coverage"
+      ],
+      "status": []
+    },
+    "AGENTS.md": {
+      "headings": [
+        "## This is NOT the Next.js you know",
+        "## Build approach",
+        "## Stack",
+        "## Commands",
+        "# Install dependencies",
+        "# Dev server",
+        "# Build",
+        "# Test",
+        "# Lint and format",
+        "# Local database (PostgreSQL 16)",
+        "## Specs",
+        "## Rules",
+        "## Agent skills",
+        "## Context files",
+        "## Next.js upgrade reminders"
+      ],
+      "status": []
+    },
+    "docs/specs/0017-three-tier-tokens-and-editorial-primitives/rationale.md": {
+      "headings": [
+        "# 0017. Three tier tokens and editorial layout primitives (Rationale)",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Three tier CSS custom properties with Radix UI compound primitives and tonal surfaces",
+        "### Option 2: Utility classes and manual component wrappers with standard cards",
+        "### Option 3: Heavy drag to resize split panes library with hardcoded theme classes",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/specs/0006-resume-parsing-and-ingestion/rationale.md": {
+      "headings": [
+        "# 0006. Resume parsing and ingestion: Rationale",
+        "## Context",
+        "## Options considered",
+        "### Option 1: Two step local text extraction with unpdf and mammoth followed by Vercel AI SDK generateObject (Recommended)",
+        "### Option 2: Direct multimodal binary document upload to cloud AI models",
+        "### Option 3: Full background queue with Redis and standalone OCR service",
+        "## Rationale"
+      ],
+      "status": []
+    },
+    "docs/specs/0003-design-system-and-bilingual-ui/verify.md": {
+      "headings": [
+        "# Verify: Design System and Bilingual UI Foundation \u00b7 spec 0003 \u00b7 updated 2026-10-22",
+        "## UI / manual",
+        "## Commands",
+        "## Acceptance-criteria coverage",
+        "## Value sourcing verification"
+      ],
+      "status": []
+    },
+    "docs/specs/0005-core-resume-tailoring-thread/verify.md": {
+      "headings": [
+        "# Verify: Core Resume Tailoring Thread \u00b7 spec 0005 \u00b7 updated 2026-10-25",
+        "## UI / manual",
+        "## Commands",
+        "## Acceptance-criteria coverage"
+      ],
+      "status": []
+    },
+    "docs/specs/0017-three-tier-tokens-and-editorial-primitives/verify.md": {
+      "headings": [
+        "# Verify: 3 tier tokens and editorial layout primitives \u00b7 spec 0017 \u00b7 updated 2026-11-10",
+        "## UI / manual",
+        "## Commands",
+        "## Acceptance-criteria coverage"
+      ],
+      "status": []
+    },
+    "docs/specs/0018-agentic-ui-foundation-and-tool-calling/verify.md": {
+      "headings": [
+        "# Verification: Agentic UI foundation and tool calling",
+        "## Automated checks",
+        "## Acceptance scenarios",
+        "## Browser and database checks",
+        "## Deployment"
+      ],
+      "status": []
+    },
+    "docs/specs/0015-streamlined-tailor-studio-and-outreach/verify.md": {
+      "headings": [
+        "# Verify: Streamlined tailor studio and outreach \u00b7 spec 0015 \u00b7 updated 2026-10-29",
+        "## UI / manual",
+        "## Commands",
+        "## Acceptance-criteria coverage"
+      ],
+      "status": []
+    },
+    "docs/specs/0019-tailor-studio-deconstruction/index.md": {
+      "headings": [
+        "# 0019. Tailor studio monolith deconstruction",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Feature design",
+        "## Migration plan",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up",
+        "## Rationale"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0009-job-application-kanban-tracker/verify.md": {
+      "headings": [
+        "# Verify: Job application kanban tracker \u00b7 spec 0009 \u00b7 updated 2026-10-26",
+        "## UI / manual",
+        "## Commands",
+        "## Acceptance criteria coverage"
+      ],
+      "status": []
+    },
+    "docs/specs/0013-candidate-profile-and-photo-management/verify.md": {
+      "headings": [
+        "# Verify: Candidate profile and photo management \u00b7 spec 0013 \u00b7 updated 2026-10-28",
+        "## UI / manual",
+        "## Commands",
+        "## Acceptance-criteria coverage"
+      ],
+      "status": []
+    },
+    "docs/specs/0002-data-model/verify.md": {
+      "headings": [
+        "# Verify: Data model \u00b7 spec 0002 \u00b7 updated 2026-10-22",
+        "## Commands",
+        "## Logical / Value Sourcing",
+        "## Acceptance-criteria coverage"
+      ],
+      "status": []
+    },
+    "docs/specs/0010-public-showcase-and-landing-page/verify.md": {
+      "headings": [
+        "# Verify: Public showcase and landing page \u00b7 spec 0010 \u00b7 updated 2026-10-27",
+        "## UI / manual",
+        "## Commands",
+        "## Acceptance criteria coverage"
+      ],
+      "status": []
+    },
+    ".agents/skills/arabic-rtl-mobile/README.md": {
+      "headings": [
+        "# \u0645\u0647\u0627\u0631\u0629 `arabic-rtl-mobile`",
+        "## \u0645\u0627\u0630\u0627 \u062a\u0641\u0639\u0644 \u0627\u0644\u0645\u0647\u0627\u0631\u0629\u061f",
+        "## \u0627\u0644\u0641\u0643\u0631\u0629 \u0627\u0644\u0623\u0633\u0627\u0633\u064a\u0629",
+        "## \u0645\u062a\u0649 \u062a\u0633\u062a\u062e\u062f\u0645\u0647\u0627\u061f",
+        "## \u0645\u062b\u0627\u0644 \u0627\u0633\u062a\u062e\u062f\u0627\u0645",
+        "## \u0645\u062d\u062a\u0648\u064a\u0627\u062a \u0627\u0644\u0645\u0633\u062a\u0648\u062f\u0639",
+        "## \u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u062a\u062b\u0628\u064a\u062a",
+        "## \u0645\u0644\u0627\u062d\u0638\u0627\u062a"
+      ],
+      "status": []
+    },
+    "docs/specs/0021-design-system-showcase/index.md": {
+      "headings": [
+        "# 0021. Design system showcase and visual QA",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Feature design",
+        "## Migration plan",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up",
+        "## Rationale"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0020-profile-ingestion-cleanup/index.md": {
+      "headings": [
+        "# 0020. Candidate profile and ingestion clean code",
+        "## Summary",
+        "## Requirements",
+        "## Decision",
+        "## Feature design",
+        "## Migration plan",
+        "## Build plan",
+        "## Consequences",
+        "## Follow-up",
+        "## Rationale"
+      ],
+      "status": ["**Status**: Accepted"]
+    },
+    "docs/specs/0008-career-outreach-and-interview-prep/verify.md": {
+      "headings": [
+        "# Verify: Career outreach and interview prep \u00b7 spec 0008 \u00b7 updated 2026-10-26",
+        "## UI / manual",
+        "## Commands",
+        "## Acceptance-criteria coverage"
+      ],
+      "status": []
+    },
+    "docs/specs/0004-ai-provider-configuration/verify.md": {
+      "headings": [
+        "# Verify: AI Provider Configuration (BYOK) \u00b7 spec 0004",
+        "## Acceptance criteria coverage",
+        "## Observable evidence ledger"
+      ],
+      "status": []
+    },
+    "docs/specs/0011-account-access-and-workspace-shell/verify.md": {
+      "headings": [
+        "# Verify: Account access and workspace shell \u00b7 spec 0011 \u00b7 updated 2026-10-28",
+        "## UI / manual",
+        "## Commands",
+        "## Acceptance-criteria coverage"
+      ],
+      "status": []
+    },
+    "docs/specs/0021-design-system-showcase/verify.md": {
+      "headings": ["# Workbench verification", "## What to inspect"],
+      "status": []
+    },
+    "docs/specs/0001-stack-and-architecture/verify.md": {
+      "headings": [
+        "# Verify: Stack & architecture \u00b7 spec 0001 \u00b7 updated 2026-10-22",
+        "## UI / manual",
+        "## Commands",
+        "## Acceptance-criteria coverage"
+      ],
+      "status": []
+    },
+    "src/hooks/agent/AGENTS.md": {
+      "headings": ["# Agent hooks", "## Rules"],
+      "status": []
+    },
+    "docs/specs/0021-design-system-showcase/rationale.md": {
+      "headings": [
+        "# Design system showcase and visual QA",
+        "## Context",
+        "## Options considered",
+        "## Rationale",
+        "## References"
+      ],
+      "status": []
+    },
+    "docs/specs/0019-tailor-studio-deconstruction/rationale.md": {
+      "headings": [
+        "# Tailor studio monolith deconstruction",
+        "## Context",
+        "## Options considered",
+        "## Rationale",
+        "## References"
+      ],
+      "status": []
+    },
+    "docs/specs/0020-profile-ingestion-cleanup/rationale.md": {
+      "headings": [
+        "# Candidate profile and ingestion clean code",
+        "## Context",
+        "## Options considered",
+        "## Rationale",
+        "## References"
+      ],
+      "status": []
+    },
+    "CLAUDE.md": {
+      "headings": ["# CLAUDE.md"],
+      "status": []
+    },
+    "src/components/CLAUDE.md": {
+      "headings": ["# CLAUDE.md"],
+      "status": []
+    },
+    "src/hooks/agent/CLAUDE.md": {
+      "headings": ["# CLAUDE.md"],
+      "status": []
+    },
+    "PRODUCT.md": {
+      "headings": [
+        "# Product",
+        "## Platform",
+        "## Users",
+        "## Product Purpose",
+        "## Positioning",
+        "## Operating Context",
+        "## Capabilities and Constraints",
+        "## Brand Commitments",
+        "## Evidence on Hand",
+        "## Product Principles",
+        "## Accessibility & Inclusion"
+      ],
+      "status": []
+    }
+  }
+}

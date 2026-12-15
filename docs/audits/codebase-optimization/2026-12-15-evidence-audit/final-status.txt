@@ -1,0 +1,37 @@
+ M .env.example
+ M AGENTS.md
+ M docs/scope/scope.md
+ M package-lock.json
+ M package.json
+ M prisma.config.ts
+ M scripts/visual-qa.sh
+ M src/app/[lang]/design-system/page.tsx
+ M src/components/profile/ExperienceCard.test.tsx
+ M src/components/profile/ExperienceCard.tsx
+ M src/components/profile/ImportResumeModal.tsx
+ M src/components/profile/profile-components.test.tsx
+ M src/components/tailor/AdaptiveStudioWizard.tsx
+ M src/components/tailor/StudioContainer.tsx
+ M src/components/ui/agent-showcase.tsx
+ M src/components/ui/language-switcher.tsx
+ M src/components/ui/theme-switcher.tsx
+ M src/hooks/agent/use-agent-showcase.ts
+ M src/lib/crypto.test.ts
+ D src/middleware.test.ts
+ D src/middleware.ts
+?? .nvmrc
+?? docs/audits/
+?? docs/specs/0019-tailor-studio-deconstruction/
+?? docs/specs/0020-profile-ingestion-cleanup/
+?? docs/specs/0021-design-system-showcase/
+?? scripts/visual-qa.mjs
+?? src/app/[lang]/design-system/page.test.tsx
+?? src/components/design-system/
+?? src/components/profile/experience/
+?? src/components/profile/resume-import/
+?? src/components/tailor/studio/
+?? src/components/ui/agent-showcase.test.tsx
+?? src/hooks/profile/
+?? src/hooks/tailor/
+?? src/proxy.test.ts
+?? src/proxy.ts

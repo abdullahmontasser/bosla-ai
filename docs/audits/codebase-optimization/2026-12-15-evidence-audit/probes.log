@@ -1,0 +1,4 @@
+{"probe":"OPT-007 relation ownership","result":"REPRODUCED: foreign IDs reach create and included synthetic relations are returned without ownership queries","calls":["application.findUnique","application.create"]}
+{"probe":"OPT-005 / OPT-006 PDF grounding","result":"REPRODUCED: all generated bullets assigned to first employer, second retains original; missing date becomes 2021","experienceBulletCounts":[2,1]}
+{"probe":"OPT-006 snapshot attribution","result":"REPRODUCED: a flat response changing bullet counts moves a B-labelled rewrite into employer A"}
+{"probe":"OPT-008 URL policy (no requests)","checks":[{"url":"http://127.0.0.1:8080","valid":true},{"url":"http://[::ffff:169.254.169.254]:8080","valid":true},{"url":"https://synthetic-redirect.example","valid":true}]}

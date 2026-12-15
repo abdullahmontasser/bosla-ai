@@ -1,0 +1,119 @@
+{
+  "purpose": "Owner-requested expansion of the existing read-only audit",
+  "route_entry_paths": [
+    "src/app/[lang]/career-prep/page.tsx",
+    "src/app/[lang]/career-prep/print/page.tsx",
+    "src/app/[lang]/design-system/page.tsx",
+    "src/app/[lang]/forgot-password/page.tsx",
+    "src/app/[lang]/login/page.tsx",
+    "src/app/[lang]/page.tsx",
+    "src/app/[lang]/profile/page.tsx",
+    "src/app/[lang]/reset-password/page.tsx",
+    "src/app/[lang]/settings/providers/page.tsx",
+    "src/app/[lang]/signup/page.tsx",
+    "src/app/[lang]/tailor/page.tsx",
+    "src/app/[lang]/tracker/page.tsx",
+    "src/app/[lang]/verify-email/page.tsx"
+  ],
+  "api_route_paths": [
+    "src/app/api/agent/route.ts",
+    "src/app/api/auth/[...nextauth]/route.ts",
+    "src/app/api/profile/avatar/route.ts",
+    "src/app/api/profile/educations/[id]/route.ts",
+    "src/app/api/profile/educations/route.ts",
+    "src/app/api/profile/experiences/[id]/route.ts",
+    "src/app/api/profile/experiences/route.ts",
+    "src/app/api/profile/identity/route.ts",
+    "src/app/api/profile/projects/[id]/route.ts",
+    "src/app/api/profile/projects/route.ts",
+    "src/app/api/profile/reorder/route.ts",
+    "src/app/api/profile/route.ts",
+    "src/app/api/profile/skills/[id]/route.ts",
+    "src/app/api/profile/skills/route.ts",
+    "src/app/api/resumes/[id]/pdf/route.ts",
+    "src/app/api/tailor/route.ts",
+    "src/app/api/telemetry/route.ts"
+  ],
+  "journeys": [
+    {
+      "journey": "Public landing and localization",
+      "inspected": "home metadata/JSON-LD, localized links, mobile navigation, reduced-motion cleanup",
+      "outcome": "No new confirmed landing defect; source-only review of boundaries, not full visual inspection"
+    },
+    {
+      "journey": "Login/signup and account access",
+      "inspected": "public page guards, callback handling, reset/verification helpers, linked accounts",
+      "outcome": "OPT-016, OPT-017; previous OPT-009. OAuth trust, URL host trust and session revocation remain open"
+    },
+    {
+      "journey": "Profile identity and collections",
+      "inspected": "API ownership/schema chains, experience form/list hooks, education/projects/skills persistence and reorder",
+      "outcome": "OPT-022; previous OPT-001/OPT-005/OPT-012. No claim of every form-field branch execution"
+    },
+    {
+      "journey": "Avatar upload and retrieval",
+      "inspected": "canvas conversion, server schema, public data URI MIME response",
+      "outcome": "OPT-019; public avatar availability is intentional in current tests and is not separately called an ownership defect"
+    },
+    {
+      "journey": "Resume ingestion and parsing",
+      "inspected": "review hooks, text extraction, status/commit contracts and fallback categories",
+      "outcome": "Previous OPT-003/OPT-005; no live file upload or parser fuzzing"
+    },
+    {
+      "journey": "Tailor/history and linked navigation",
+      "inspected": "route parameters, initial-data projection, record-keyed sessions and tracker links",
+      "outcome": "OPT-020; previous OPT-005/OPT-006"
+    },
+    {
+      "journey": "ATS workbenches",
+      "inspected": "active hook scoring, accept-all, legacy canonical server engine and displayed results",
+      "outcome": "OPT-018; real-hook synthetic probe, not external ATS validation"
+    },
+    {
+      "journey": "Recruiter outreach",
+      "inspected": "active template hook, localized surrounding views, legacy autosave/service",
+      "outcome": "OPT-026; OPT-005 extended for unsupported fallback claims"
+    },
+    {
+      "journey": "PDF export",
+      "inspected": "GET owner/snapshot projection and POST canvas body mapping",
+      "outcome": "Previous OPT-005/OPT-006; no new live render/performance claim"
+    },
+    {
+      "journey": "Tracker board and scheduling",
+      "inspected": "move/status/detail/add/delete state boundaries, resume links and datetime expressions",
+      "outcome": "OPT-020, OPT-021, OPT-024, OPT-025; previous OPT-007"
+    },
+    {
+      "journey": "Provider settings",
+      "inspected": "exclusive server activation, independent card flags and container refresh ownership",
+      "outcome": "OPT-023; previous OPT-008. No live provider calls"
+    },
+    {
+      "journey": "Health audit",
+      "inspected": "accept/undo claims, stale-target checks, transactional loaders and UI refresh",
+      "outcome": "Previous OPT-012; conditional claims are positive existing controls, not replaced wholesale"
+    },
+    {
+      "journey": "Career prep/rehearsal/print",
+      "inspected": "guarded selection, draft actions, timers, keyboard handlers and print owner lookup",
+      "outcome": "Previous OPT-002/OPT-011; actual keyboard/printing not executed"
+    },
+    {
+      "journey": "Design showcase/shared navigation/telemetry",
+      "inspected": "CSS token parser, client inspector, locale/theme switches, mobile menu and telemetry routing",
+      "outcome": "Previous OPT-013; no new subjective redesign or telemetry performance verdict"
+    }
+  ],
+  "mechanical_source_files": 500,
+  "targeted_semantic_source_files": 171,
+  "browser_run": false,
+  "full_suite": {
+    "files": 131,
+    "tests": 956,
+    "passed": true,
+    "duration_seconds_reported": 33.94
+  },
+  "limits": "Coverage is by journey/entry boundary and selected implementation excerpts, not every source branch or screen."
+}
